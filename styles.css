@@ -244,3 +244,10 @@ a { color: inherit; text-decoration: none; }
   padding-bottom: 3px;
 }
 .photo-empty-state a:hover { color: #fff; border-color: #fff; }
+
+/* LIVE / EVENT gallery */
+.photo-image-link { display:block; color:inherit; text-decoration:none; }
+.photo-image-link img { display:block; width:100%; height:auto; }
+.photo-card { cursor:pointer; }
+.photo-source { z-index:2; text-decoration:none; }
+.photo-overlay { z-index:1; }
