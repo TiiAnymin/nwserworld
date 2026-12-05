@@ -385,63 +385,41 @@ a { color: inherit; text-decoration: none; }
   .video-result-count { margin-left:0; }
 }
 
-/* PHOTO cards now show real era concept photos, linking to the official JYP source page. */
-.source-card-art {
-  aspect-ratio:4 / 5;
-  min-height:260px;
-  padding:22px;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  position:relative;
-  overflow:hidden;
-  isolation:isolate;
-  color:#f7f2f1;
-  background:#17171d;
-}
-.source-card-art::before { display:none; }
-.source-card-art::after {
-  content:"";
-  position:absolute;
-  inset:0;
-  z-index:1;
-  background:linear-gradient(180deg,rgba(0,0,0,.20),transparent 34%,rgba(0,0,0,.10) 58%,rgba(0,0,0,.70));
-  pointer-events:none;
-}
-.source-card-photo {
-  position:absolute;
-  inset:0;
-  z-index:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  transform:scale(1.04);
-  transition:transform .5s ease,filter .35s ease;
-}
-.source-card-open:hover .source-card-photo { transform:scale(1.11); filter:brightness(.88); }
-.source-card-art .source-card-kicker,
-.source-card-art .source-card-title,
-.source-card-art .source-card-open-label,
-.source-card-art strong { position:relative; z-index:2; }
-.source-card-kicker { font-size:9px; letter-spacing:.2em; opacity:.9; }
-.source-card-art strong { font-size:clamp(22px,3vw,34px); line-height:1.05; overflow-wrap:anywhere; text-shadow:0 2px 14px rgba(0,0,0,.55); }
-.source-card-title { max-width:90%; font-size:12px; line-height:1.6; opacity:.95; }
-.source-card-open-label { font-size:10px; letter-spacing:.16em; border-top:1px solid rgba(255,255,255,.55); padding-top:12px; text-shadow:0 2px 8px rgba(0,0,0,.55); }
-.source-card .member-badge { background:rgba(0,0,0,.28); backdrop-filter:blur(8px); }
-.photo-image-unavailable { background:linear-gradient(145deg,#29212a,#6c3d50 52%,#18161d); }
+/* Local PHOTO gallery: real user-provided image files, no gradient placeholders. */
+.local-photo-card { overflow:hidden; background:#17171d; }
+.local-photo-open { display:block; width:100%; padding:0; border:0; background:#111; cursor:zoom-in; position:relative; }
+.local-photo-open img { width:100%; height:100%; aspect-ratio:4/5; object-fit:cover; display:block; transition:transform .35s ease; }
+.local-photo-open:hover img { transform:scale(1.035); }
+.local-photo-zoom { position:absolute; right:12px; bottom:12px; padding:7px 10px; background:rgba(0,0,0,.68); color:#fff; font-size:11px; border-radius:3px; }
+.local-photo-card .photo-overlay { position:static; display:flex; align-items:center; justify-content:space-between; padding:10px 12px; }
+.local-photo-card .photo-source { display:block; padding:0 12px 12px; }
+.photo-lightbox { position:fixed; inset:0; z-index:99999; display:flex; align-items:center; justify-content:center; padding:28px; background:rgba(0,0,0,.92); }
+.photo-lightbox-content { max-width:min(94vw,1200px); max-height:90vh; display:flex; flex-direction:column; align-items:center; }
+.photo-lightbox-content img { max-width:100%; max-height:82vh; object-fit:contain; box-shadow:0 10px 50px rgba(0,0,0,.5); }
+.photo-lightbox-caption { width:100%; display:flex; justify-content:space-between; gap:16px; padding-top:12px; color:#eee; font-size:13px; }
+.photo-lightbox-caption a { color:#f3a0ad; }
+.photo-lightbox-close { position:absolute; top:18px; right:24px; border:0; background:transparent; color:#fff; font-size:38px; cursor:pointer; }
+.video-card-embedded { display:flex; flex-direction:column; background:#17171d; overflow:hidden; }
+.video-cover-embedded { width:100%; aspect-ratio:16/9; background:#050505; position:relative; }
+.video-cover-embedded iframe { width:100%; height:100%; border:0; display:block; }
+.video-card-embedded .video-meta { padding:14px 16px 18px; }
+.video-card-embedded .video-meta a { color:#f39aa9; text-decoration:none; }
+.video-card-embedded .video-meta p { font-size:11px; letter-spacing:.12em; }
 
-/* VIDEO cards always use the corresponding era's official M/V thumbnail. */
-.video-cover-mv { background:#17171d; }
-.video-cover-mv img { width:100%; height:100%; display:block; object-fit:cover; }
-.video-cover-tag {
-  position:absolute;
-  right:10px;
-  bottom:10px;
-  color:rgba(255,255,255,.82);
-  font:8px "DM Mono",monospace;
-  letter-spacing:.12em;
-  text-shadow:0 1px 6px #000;
-}
-.video-cover-mv .video-platform { bottom:10px; }
-.video-cover-mv .video-cover-tag { bottom:10px; }
-.video-cover-mv .video-platform { bottom:27px; }
+/* Final PHOTO / VIDEO image-first archive */
+.photo-grid { columns:4 230px; column-gap:14px; }
+.photo-card { border-radius:2px; }
+.local-photo-open { overflow:hidden; }
+.local-photo-open img { min-height:180px; max-height:520px; object-fit:cover; }
+.local-photo-card .photo-overlay { position:static; padding:9px 11px 6px; opacity:1; transform:none; background:rgba(10,10,14,.92); }
+.photo-card-links { display:flex; gap:14px; padding:0 11px 11px; background:rgba(10,10,14,.92); }
+.photo-card-links a { color:rgba(255,255,255,.58); font:9px "DM Mono","Microsoft YaHei",monospace; text-decoration:none; }
+.photo-card-links a:hover { color:#ffabb5; }
+.video-cover { aspect-ratio:16/9; background:#08080b; }
+.video-cover-link { display:block; color:inherit; text-decoration:none; }
+.video-cover .video-thumb { width:100%; height:100%; object-fit:cover; display:block; }
+.video-platform { padding:4px 7px; background:rgba(0,0,0,.45); }
+.video-cover.cover-unavailable::after { content:"封面暂时无法加载"; position:absolute; inset:0; display:grid; place-items:center; color:rgba(255,255,255,.72); background:rgba(0,0,0,.35); font-size:11px; letter-spacing:.04em; }
+.video-meta>span a { color:#f39aa9; text-decoration:none; }
+@media(max-width:1000px){.photo-grid{columns:3 190px}}
+@media(max-width:650px){.photo-grid{columns:2 135px}.local-photo-open img{min-height:150px}.photo-card-links{gap:9px;padding:0 7px 8px}.photo-card-links a{font-size:8px}}
