@@ -53,18 +53,46 @@
               <button class="filter-chip" data-era="STRANGE MUSE">STRANGE MUSE</button>
             </div></div>
           <div class="filter-row member-filter"><span class="filter-label">成员</span><div class="filter-options" id="member-options"><button class="filter-chip selected" data-member="ALL">全部</button><button class="filter-chip" data-member="LILY">LILY</button><button class="filter-chip" data-member="HAEWON">HAEWON</button><button class="filter-chip" data-member="SULLYOON">SULLYOON</button><button class="filter-chip" data-member="BAE">BAE</button><button class="filter-chip" data-member="JIWOO">JIWOO</button><button class="filter-chip" data-member="KYUJIN">KYUJIN</button><button class="filter-chip" data-member="GROUP">多人 / 团体</button></div></div>
-          <div class="filter-bottom"><span id="photo-count">0 张专辑时期照片</span><span>以专辑海报、概念照和宣传图为主 · 仅收藏，不提供下载</span></div>
+          <div class="filter-bottom"><span id="photo-count">77 个时期图库入口</span><span>按11个时期整理团体与个人概念照入口 · 仅收藏，不提供下载</span></div>
         </div>
         <div class="photo-grid" id="photo-grid"></div>
         <div class="pagination" id="photo-pagination"></div>
-        <p class="source-note">PHOTO 页面以11个专辑时期为唯一分类主线。后续只加入能够明确对应具体时期的海报图、概念照和宣传图；不再混入无法对应专辑时期的机场、演唱会及媒体活动照片。当前图库正在重新整理，图片将逐批补充。</p>
+        <p class="source-note">本页按11个专辑时期整理图库入口，每个时期都包含团体入口和六名成员的个人概念照入口。点击卡片将在新窗口打开原发布页面，图片继续由原发布方提供；NSWERworld 不复制或托管这些图片。收藏记录保存在当前浏览器。本页不提供下载，也不开放用户上传。</p>
       </section>
 
       <section class="content-page page-view" id="video" aria-label="视频页面">
         <div class="page-heading"><div><p class="eyebrow">OFFICIAL CONTENT</p><h1>VIDEO <span>ARCHIVE</span></h1></div><p class="page-description">从官方频道回看 NMIXX 的舞台与日常</p></div>
-        <div class="video-toolbar"><label class="video-search"><span>⌕</span><input id="video-search" type="search" placeholder="搜索视频标题 / 关键词" autocomplete="off"></label><a class="official-channel" href="https://search.bilibili.com/zh-Hans/all?keyword=NMIXX" target="_blank" rel="noopener">前往 NMIXX 官方账号主页 ↗</a></div>
+        <div class="video-toolbar">
+          <label class="video-search"><span>⌕</span><input id="video-search" type="search" placeholder="搜索 MV / 练习室 / 歌曲名称" autocomplete="off"></label>
+          <a class="official-channel" href="https://space.bilibili.com/2115962425/video" target="_blank" rel="noopener noreferrer">前往 NMIXX 官方账号主页 ↗</a>
+        </div>
+        <div class="video-filter-bar">
+          <div class="video-kind-filters" role="group" aria-label="视频类型筛选">
+            <button class="filter-chip selected" type="button" data-video-kind="ALL">全部</button>
+            <button class="filter-chip" type="button" data-video-kind="MV">MV</button>
+            <button class="filter-chip" type="button" data-video-kind="DANCE PRACTICE">DANCE PRACTICE</button>
+          </div>
+          <label class="video-era-select">
+            <span>时期</span>
+            <select id="video-era-filter">
+              <option value="ALL">全部时期</option>
+              <option value="AD MARE">AD MARE</option>
+              <option value="ENTWURF">ENTWURF</option>
+              <option value="FGC">FGC</option>
+              <option value="EXPERGO">EXPERGO</option>
+              <option value="PARTY O'CLOCK">PARTY O'CLOCK</option>
+              <option value="FE3O4:BREAK">FE3O4:BREAK</option>
+              <option value="FE3O4:STICK OUT">FE3O4:STICK OUT</option>
+              <option value="FE3O4:FORWARD">FE3O4:FORWARD</option>
+              <option value="BLUE VALENTINE">BLUE VALENTINE</option>
+              <option value="HEAVY SERENADE">HEAVY SERENADE</option>
+              <option value="STRANGE MUSE">STRANGE MUSE</option>
+            </select>
+          </label>
+          <span class="video-result-count" id="video-result-count"></span>
+        </div>
         <div class="video-grid" id="video-grid"></div>
-        <p class="source-note">视频卡片分别跳转至对应的 B 站视频。部署到 Vercel 后，页面会通过服务端接口读取视频标题与 B 站原始封面；直接双击打开本地 HTML 时，动态封面接口不可用。</p>
+        <p class="source-note">本页只收录各时期正式 MV 与官方舞蹈练习室 / Stage Practice，不展示幕后、采访、预告、舞台表演或其他视频。能确认具体 Bilibili 视频编号的卡片直接跳转并读取 B 站原始封面；暂未核实到直达编号的项目会打开 NMIXX 官方账号主页供查找，不伪造视频链接。</p>
       </section>
 
       <section class="placeholder-page page-view" id="game"><div class="placeholder-card"><p class="eyebrow">COMING NEXT</p><h1>GAME</h1><p>游戏专区将在后续开发阶段开放</p></div></section>

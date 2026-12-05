@@ -1,6 +1,6 @@
 # NSWERworld — 清理版项目
 
-这是 NSWERworld 的静态前端项目，保留首页、PHOTO、VIDEO、GAME 和 SHOPPING 页面框架，并包含 EdgeOne / Vercel 可用的健康检查与 Bilibili 元数据接口。
+这是 NSWERworld 的静态前端项目，保留首页、PHOTO 按11个专辑时期整理为 77 个图库入口；每个时期都有团体入口和六名成员的个人概念照入口；支持本地收藏，不复制或托管原图。
 
 ## 本版本调整
 
@@ -65,3 +65,12 @@ nwserworld-main/
         ├── health.js
         └── bilibili.js
 ```
+
+
+## VIDEO 页面更新
+
+- 覆盖11个时期，仅展示正式 MV 与 Dance Practice / Stage Practice。
+- 新增视频类型筛选、时期筛选、关键词搜索。
+- 有已核实 BVID 的视频直接跳转并读取 Bilibili 原始封面；未核实到 BVID 的条目跳转至 NMIXX 官方账号主页，不伪造直达链接。
+- 不收录幕后、采访、预告、Highlight Medley、Performance Video、Live 或音乐节目舞台。
+- 详见 `VIDEO-SOURCES.md`。

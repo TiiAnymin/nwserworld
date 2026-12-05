@@ -20,7 +20,89 @@ document.querySelectorAll('[data-action]').forEach(button => button.addEventList
 // PHOTO gallery: only Wikimedia Commons files whose file pages specify a Creative Commons license.
 // All records are editorial/event photos, therefore they are grouped under LIVE / EVENT,
 // not incorrectly assigned to album-concept eras.
-const photos = [];
+// Click-through concept-photo archive. Images stay on their original publishers' pages;
+// NSWERworld does not mirror or download the copyrighted image files.
+// Click-through concept-photo archive. Each card points to the original official page.
+// NSWERworld does not mirror or download the copyrighted image files.
+const photos = [
+{id:1,era:"AD MARE",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:2,era:"AD MARE",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:3,era:"AD MARE",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:4,era:"AD MARE",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:5,era:"AD MARE",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:6,era:"AD MARE",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:7,era:"AD MARE",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
+{id:8,era:"ENTWURF",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:9,era:"ENTWURF",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:10,era:"ENTWURF",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:11,era:"ENTWURF",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:12,era:"ENTWURF",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:13,era:"ENTWURF",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:14,era:"ENTWURF",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=43"},
+{id:15,era:"FGC",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:16,era:"FGC",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:17,era:"FGC",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:18,era:"FGC",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:19,era:"FGC",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:20,era:"FGC",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:21,era:"FGC",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=40"},
+{id:22,era:"EXPERGO",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:23,era:"EXPERGO",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:24,era:"EXPERGO",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:25,era:"EXPERGO",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:26,era:"EXPERGO",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:27,era:"EXPERGO",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:28,era:"EXPERGO",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=37"},
+{id:29,era:"PARTY O'CLOCK",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:30,era:"PARTY O'CLOCK",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:31,era:"PARTY O'CLOCK",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:32,era:"PARTY O'CLOCK",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:33,era:"PARTY O'CLOCK",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:34,era:"PARTY O'CLOCK",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:35,era:"PARTY O'CLOCK",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=29"},
+{id:36,era:"FE3O4:BREAK",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:37,era:"FE3O4:BREAK",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:38,era:"FE3O4:BREAK",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:39,era:"FE3O4:BREAK",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:40,era:"FE3O4:BREAK",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:41,era:"FE3O4:BREAK",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:42,era:"FE3O4:BREAK",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=23"},
+{id:43,era:"FE3O4:STICK OUT",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:44,era:"FE3O4:STICK OUT",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:45,era:"FE3O4:STICK OUT",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:46,era:"FE3O4:STICK OUT",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:47,era:"FE3O4:STICK OUT",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:48,era:"FE3O4:STICK OUT",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:49,era:"FE3O4:STICK OUT",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=17"},
+{id:50,era:"FE3O4:FORWARD",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:51,era:"FE3O4:FORWARD",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:52,era:"FE3O4:FORWARD",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:53,era:"FE3O4:FORWARD",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:54,era:"FE3O4:FORWARD",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:55,era:"FE3O4:FORWARD",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:56,era:"FE3O4:FORWARD",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/Mobile/NoticeList?PgIndex=12"},
+{id:57,era:"BLUE VALENTINE",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:58,era:"BLUE VALENTINE",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:59,era:"BLUE VALENTINE",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:60,era:"BLUE VALENTINE",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:61,era:"BLUE VALENTINE",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:62,era:"BLUE VALENTINE",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:63,era:"BLUE VALENTINE",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=5"},
+{id:64,era:"HEAVY SERENADE",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:65,era:"HEAVY SERENADE",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:66,era:"HEAVY SERENADE",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:67,era:"HEAVY SERENADE",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:68,era:"HEAVY SERENADE",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:69,era:"HEAVY SERENADE",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:70,era:"HEAVY SERENADE",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/discography/dru5zt6g"},
+{id:71,era:"STRANGE MUSE",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"},
+{id:72,era:"STRANGE MUSE",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"},
+{id:73,era:"STRANGE MUSE",member:"HAEWON",type:"member",title:"HAEWON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"},
+{id:74,era:"STRANGE MUSE",member:"SULLYOON",type:"member",title:"SULLYOON · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"},
+{id:75,era:"STRANGE MUSE",member:"BAE",type:"member",title:"BAE · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"},
+{id:76,era:"STRANGE MUSE",member:"JIWOO",type:"member",title:"JIWOO · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"},
+{id:77,era:"STRANGE MUSE",member:"KYUJIN",type:"member",title:"KYUJIN · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=3"}
+];
 const FAVORITES_KEY = 'nswerworld-photo-favorites-v1';
 let savedPhotoIds = new Set();
 try {
@@ -34,7 +116,7 @@ const photoGrid = document.getElementById('photo-grid');
 
 function updatePhotoCount() {
   const visible = photoGrid.querySelectorAll('.photo-card').length;
-  document.getElementById('photo-count').textContent = `${visible} 张专辑时期照片`;
+  document.getElementById('photo-count').textContent = `${visible} 个时期图库入口`;
 }
 
 function filteredPhotos() {
@@ -50,25 +132,29 @@ function renderPhotos() {
   const list = filteredPhotos();
   if (!list.length) {
     photoGrid.innerHTML = `<div class="empty-state photo-empty-state">
-      <p class="photo-empty-title">这个筛选条件下暂时没有照片</p>
-      <p>图库正在重新整理，后续优先加入对应专辑时期的官方海报、概念照和宣传图。</p>
-      <span class="photo-empty-hint">暂不混入无法确认所属时期的机场、演唱会和媒体活动照片。</span>
+      <p class="photo-empty-title">这个筛选条件下暂时没有图集入口</p>
+      <p>可以切换时期或成员筛选。</p>
     </div>`;
-    document.getElementById('photo-count').textContent = '0 张照片';
+    document.getElementById('photo-count').textContent = '0 个时期图库入口';
     document.getElementById('photo-pagination').innerHTML = '';
     return;
   }
 
   photoGrid.innerHTML = list.map(photo => `
-    <article class="photo-card" data-id="${photo.id}">
-      <a class="photo-image-link" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer" aria-label="查看图片原出处">
-        <img loading="lazy" src="${photo.src}" alt="NMIXX ${photo.member} · ${photo.date}" onerror="this.closest('.photo-card').remove();updatePhotoCount()">
+    <article class="photo-card source-card" data-id="${photo.id}">
+      <a class="source-card-open" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer" aria-label="打开${photo.era}官方概念照">
+        <div class="source-card-art era-${photo.id % 6}">
+          <span class="source-card-kicker">NSWERWORLD · PHOTO ARCHIVE</span>
+          <strong>${photo.era}</strong>
+          <span class="source-card-title"><span class="member-badge">${photo.member === 'GROUP' ? 'GROUP' : photo.member}</span></span>
+          <span class="source-card-open-label">OPEN ORIGINAL ↗</span>
+        </div>
       </a>
       <div class="photo-overlay">
-        <span>${photo.member === 'GROUP' ? 'NMIXX GROUP' : photo.member} · ${photo.date}</span>
-        <div><button class="photo-action favorite ${savedPhotoIds.has(photo.id) ? 'saved' : ''}" data-favorite="${photo.id}" aria-label="收藏" title="收藏">${savedPhotoIds.has(photo.id) ? '★' : '☆'}</button></div>
+        <span>${photo.era}</span>
+        <div><button class="photo-action favorite ${savedPhotoIds.has(photo.id) ? 'saved' : ''}" data-favorite="${photo.id}" aria-label="收藏图集入口" title="收藏">${savedPhotoIds.has(photo.id) ? '★' : '☆'}</button></div>
       </div>
-      <a class="photo-source" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer">${photo.source} · 查看原出处 ↗</a>
+      <a class="photo-source" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer">${photo.source} · 打开原图集 ↗</a>
     </article>
   `).join('');
   updatePhotoCount();
@@ -85,7 +171,7 @@ photoGrid.addEventListener('click', event => {
   try { localStorage.setItem(FAVORITES_KEY, JSON.stringify([...savedPhotoIds])); } catch (error) {}
   button.classList.toggle('saved', savedPhotoIds.has(id));
   button.textContent = savedPhotoIds.has(id) ? '★' : '☆';
-  showToast(savedPhotoIds.has(id) ? '已加入收藏' : '已取消收藏');
+  showToast(savedPhotoIds.has(id) ? '已收藏图集入口' : '已取消收藏');
 });
 
 document.getElementById('era-options').addEventListener('click', event => {
@@ -117,35 +203,123 @@ document.getElementById('member-options').addEventListener('click', event => {
 
 renderPhotos();
 
-const officialChannel='https://space.bilibili.com/2115962425';
-// Verified NMIXX creator-page videos. Every card has its own real BV URL; no generic search redirect.
-const videoItems=[
- {bvid:'BV1wa4y127nK',title:'NMIXX “DASH” M/V',era:'Fe3O4: BREAK',date:'2024.01.15',keywords:'DASH MV'},
- {bvid:'BV1JB4y1J7UZ',title:'NMIXX “DICE” 舞蹈练习室',era:'ENTWURF',date:'2022.09.22',keywords:'DICE Dance Practice'},
- {bvid:'BV1Ri4y1W7Cm',title:'NMIXX “DASH” MV Behind | Making MIXXX',era:'Fe3O4: BREAK',date:'2024.01.24',keywords:'DASH Behind Making MIXXX'},
- {bvid:'BV1YQ4y1j7zE',title:'NMIXX 2nd EP “Fe3O4: BREAK” Highlight Medley | A Cappella ver.',era:'Fe3O4: BREAK',date:'2024.01.10',keywords:'Highlight Medley A Cappella'},
- {bvid:'BV1Aw411H7NW',title:'NMIXX 2nd EP “Fe3O4: BREAK” Motion Poster',era:'Fe3O4: BREAK',date:'2023.11.27',keywords:'Motion Poster'}
+
+const officialChannel = 'https://space.bilibili.com/2115962425/video';
+const videoItems = [{"era":"AD MARE","kind":"MV","title":"NMIXX \"O.O\" M/V","bvid":null,"date":"2022.02.22","keywords":"O.O debut music video","officialSearch":true},
+{"era":"AD MARE","kind":"DANCE PRACTICE","title":"NMIXX \"O.O\" Dance Practice","bvid":null,"date":"2022.02.27","keywords":"O.O practice room","officialSearch":true},
+{"era":"ENTWURF","kind":"MV","title":"NMIXX \"DICE\" M/V","bvid":null,"date":"2022.09.19","keywords":"DICE music video","officialSearch":true},
+{"era":"ENTWURF","kind":"DANCE PRACTICE","title":"NMIXX \"DICE\" Dance Practice","bvid":"BV1JB4y1J7UZ","date":"2022.09.22","keywords":"DICE dance practice moving","officialSearch":false},
+{"era":"FGC","kind":"MV","title":"NMIXX \"Funky Glitter Christmas\" M/V","bvid":"BV1Kd4y1t7TK","date":"2022.11.23","keywords":"Funky Glitter Christmas Christmas single","officialSearch":false},
+{"era":"EXPERGO","kind":"MV","title":"NMIXX \"Young, Dumb, Stupid\" M/V","bvid":"BV1b24y147Zn","date":"2023.03.13","keywords":"Young Dumb Stupid","officialSearch":false},
+{"era":"EXPERGO","kind":"DANCE PRACTICE","title":"NMIXX \"Young, Dumb, Stupid\" Stage Practice","bvid":"BV1ns4y1E7fs","date":"2023.04.04","keywords":"Young Dumb Stupid practice room","officialSearch":false},
+{"era":"EXPERGO","kind":"MV","title":"NMIXX \"Love Me Like This\" M/V","bvid":"BV1ST411677Y","date":"2023.03.20","keywords":"Love Me Like This","officialSearch":false},
+{"era":"EXPERGO","kind":"DANCE PRACTICE","title":"NMIXX \"Love Me Like This\" Dance Practice","bvid":"BV18M4y1B7bR","date":"2023.03.23","keywords":"Love Me Like This dance practice","officialSearch":false},
+{"era":"PARTY O'CLOCK","kind":"MV","title":"NMIXX \"Roller Coaster\" M/V","bvid":"BV1fF41197QQ","date":"2023.07.03","keywords":"Roller Coaster","officialSearch":false},
+{"era":"PARTY O'CLOCK","kind":"MV","title":"NMIXX \"Party O’Clock\" M/V","bvid":null,"date":"2023.07.11","keywords":"Party O'Clock music video","officialSearch":true},
+{"era":"PARTY O'CLOCK","kind":"DANCE PRACTICE","title":"NMIXX \"Roller Coaster\" Stage Practice","bvid":"BV1tN411S77b","date":"2023.07.06","keywords":"Roller Coaster practice room","officialSearch":false},
+{"era":"PARTY O'CLOCK","kind":"DANCE PRACTICE","title":"NMIXX \"Party O’Clock\" Stage Practice","bvid":"BV1994y1B7K1","date":"2023.07.14","keywords":"Party O'Clock practice room","officialSearch":false},
+{"era":"FE3O4:BREAK","kind":"MV","title":"NMIXX \"Soñar (Breaker)\" M/V","bvid":"BV1Ug4y1f7pk","date":"2023.12.04","keywords":"Sonar Breaker","officialSearch":false},
+{"era":"FE3O4:BREAK","kind":"MV","title":"NMIXX \"DASH\" M/V","bvid":"BV1wa4y127nK","date":"2024.01.15","keywords":"DASH","officialSearch":false},
+{"era":"FE3O4:BREAK","kind":"DANCE PRACTICE","title":"NMIXX \"DASH\" Dance Practice","bvid":"BV1vb4y1P7Rk","date":"2024.01.19","keywords":"DASH dance practice","officialSearch":false},
+{"era":"FE3O4:BREAK","kind":"DANCE PRACTICE","title":"NMIXX 'Run For Roses' Stage Practice","bvid":null,"date":"2024.01.29","keywords":"Run For Roses practice room","officialSearch":true},
+{"era":"FE3O4:BREAK","kind":"DANCE PRACTICE","title":"NMIXX 'Soñar (Breaker)' Dance Practice (Moving ver.)","bvid":null,"date":"2023.12.05","keywords":"Sonar Breaker dance practice","officialSearch":true},
+{"era":"FE3O4:STICK OUT","kind":"MV","title":"NMIXX \"蜚蜚 (FEIFEI)\" M/V","bvid":null,"date":"2024.07.31","keywords":"FEIFEI Chinese music video","officialSearch":true},
+{"era":"FE3O4:STICK OUT","kind":"MV","title":"NMIXX \"별별별 (See that?)\" M/V","bvid":null,"date":"2024.08.19","keywords":"See that music video","officialSearch":true},
+{"era":"FE3O4:STICK OUT","kind":"DANCE PRACTICE","title":"NMIXX \"별별별 (See that?)\" Dance Practice","bvid":null,"date":"2024.08.23","keywords":"See that dance practice","officialSearch":true},
+{"era":"FE3O4:FORWARD","kind":"MV","title":"NMIXX \"KNOW ABOUT ME\" M/V","bvid":"BV1n1QBY7E6R","date":"2025.03.17","keywords":"Know About Me","officialSearch":false},
+{"era":"FE3O4:FORWARD","kind":"DANCE PRACTICE","title":"NMIXX \"KNOW ABOUT ME\" Dance Practice","bvid":null,"date":"2025.03.20","keywords":"Know About Me dance practice","officialSearch":false},
+{"era":"FE3O4:FORWARD","kind":"DANCE PRACTICE","title":"NMIXX \"High Horse\" Dance Practice (Moving ver.)","bvid":"BV1XS9dYsEph","date":"2025.03.05","keywords":"High Horse dance practice","officialSearch":false},
+{"era":"BLUE VALENTINE","kind":"MV","title":"NMIXX \"Blue Valentine\" M/V","bvid":"BV1CB4yzJEaH","date":"2025.10.13","keywords":"Blue Valentine","officialSearch":false},
+{"era":"BLUE VALENTINE","kind":"DANCE PRACTICE","title":"NMIXX \"Blue Valentine\" Dance Practice (Blue Character Ver.)","bvid":"BV1Dm4izgERd","date":"2025.10.15","keywords":"Blue Valentine dance practice","officialSearch":false},
+{"era":"HEAVY SERENADE","kind":"MV","title":"NMIXX \"Heavy Serenade\" M/V","bvid":null,"date":"2026.05.11","keywords":"Heavy Serenade music video","officialSearch":true},
+{"era":"HEAVY SERENADE","kind":"MV","title":"NMIXX \"Crescendo\" M/V","bvid":"BV1zY9rBJEBb","date":"2026.04.28","keywords":"Crescendo","officialSearch":false},
+{"era":"HEAVY SERENADE","kind":"DANCE PRACTICE","title":"NMIXX \"Heavy Serenade\" Dance Practice (Romance Serenade Ver.)","bvid":"BV1rL5S6jE4W","date":"2026.05.14","keywords":"Heavy Serenade dance practice","officialSearch":false},
+{"era":"HEAVY SERENADE","kind":"DANCE PRACTICE","title":"NMIXX \"Crescendo\" Dance Practice","bvid":"BV1dSRMBpELJ","date":"2026.05.01","keywords":"Crescendo dance practice","officialSearch":false},
+{"era":"STRANGE MUSE","kind":"MV","title":"NMIXX \"긴 소원 (Birthday Wish)\" M/V","bvid":"BV1Ben76vEwK","date":"2026.10.19","keywords":"Birthday Wish","officialSearch":false},
+{"era":"STRANGE MUSE","kind":"DANCE PRACTICE","title":"NMIXX \"긴 소원 (Birthday Wish)\" Stage Practice","bvid":"BV1eGnv6CEaD","date":"2026.10.21","keywords":"Birthday Wish practice room","officialSearch":false}
 ];
-function renderVideos(query=''){
- const filtered=videoItems.filter(v=>(v.title+' '+v.era+' '+v.keywords).toLowerCase().includes(query.toLowerCase()));
- document.getElementById('video-grid').innerHTML=filtered.map(v=>`<a class="video-card" href="https://www.bilibili.com/video/${v.bvid}/" target="_blank" rel="noopener"><div class="video-cover"><img data-bvid="${v.bvid}" alt="${v.title} - B站封面" loading="lazy" referrerpolicy="no-referrer"><span class="play-mark">▶</span><span class="video-platform">BILIBILI</span></div><div class="video-meta"><p>${v.era}</p><h2>${v.title}</h2><span>${v.date}</span></div></a>`).join('')||'<p class="empty-state">没有找到相关视频</p>';
- loadBilibiliCovers();
+let selectedVideoEra = 'ALL';
+let selectedVideoKind = 'ALL';
+
+function renderVideos(query = '') {
+  const normalized = query.trim().toLowerCase();
+  const filtered = videoItems.filter(video => {
+    const matchesQuery = `${video.title} ${video.era} ${video.kind} ${video.keywords}`.toLowerCase().includes(normalized);
+    const matchesEra = selectedVideoEra === 'ALL' || video.era === selectedVideoEra;
+    const matchesKind = selectedVideoKind === 'ALL' || video.kind === selectedVideoKind;
+    return matchesQuery && matchesEra && matchesKind;
+  });
+
+  const grid = document.getElementById('video-grid');
+  const count = document.getElementById('video-result-count');
+  if (count) count.textContent = `${filtered.length} 条视频`;
+
+  grid.innerHTML = filtered.map(video => {
+    const direct = Boolean(video.bvid);
+    const href = direct
+      ? `https://www.bilibili.com/video/${video.bvid}/`
+      : officialChannel;
+    const cover = direct
+      ? `<img data-bvid="${video.bvid}" alt="${video.title} · Bilibili 封面" loading="lazy" referrerpolicy="no-referrer">`
+      : `<div class="video-official-placeholder"><span> NMIXX OFFICIAL </span><strong>${video.era}</strong><small>请在官方账号内查找此视频</small></div>`;
+    const linkLabel = direct ? 'BILIBILI' : 'OFFICIAL ACCOUNT';
+    return `<a class="video-card" href="${href}" target="_blank" rel="noopener noreferrer">
+      <div class="video-cover ${direct ? '' : 'video-cover-search'}">
+        ${cover}
+        <span class="play-mark">▶</span>
+        <span class="video-platform">${linkLabel}</span>
+      </div>
+      <div class="video-meta">
+        <p>${video.era} · ${video.kind}</p>
+        <h2>${video.title}</h2>
+        <span>${video.date}${direct ? '' : ' · 官方账号内查找'}</span>
+      </div>
+    </a>`;
+  }).join('') || '<p class="empty-state">没有找到符合条件的 MV 或练习室视频</p>';
+
+  loadBilibiliCovers();
 }
-async function loadBilibiliCovers(){
- const imgs=[...document.querySelectorAll('.video-cover img[data-bvid]')];
- await Promise.all(imgs.map(async img=>{
-  const bvid=img.dataset.bvid;
-  try{
-   const endpoint=location.protocol==='file:'?`https://api.bilibili.com/x/web-interface/view?bvid=${bvid}`:`/api/bilibili?bvid=${bvid}`;
-   const res=await fetch(endpoint,{headers:{'Accept':'application/json'}});
-   if(!res.ok)throw new Error('metadata unavailable');
-   const json=await res.json();
-   if(json.code!==undefined&&json.code!==0)throw new Error(json.message||'B站暂时无法返回视频信息');
-   const data=json.data||json;
-   if(data.pic){img.src=data.pic.replace(/^http:/,'https:');img.dataset.loaded='true';}
-   if(data.title){const heading=img.closest('.video-card')?.querySelector('.video-meta h2');if(heading)heading.textContent=data.title;}
-  }catch(_){img.closest('.video-cover').classList.add('cover-unavailable');img.alt='B站封面暂时无法加载，请点击进入视频查看';}
- }));
+
+async function loadBilibiliCovers() {
+  const imgs = [...document.querySelectorAll('.video-cover img[data-bvid]')];
+  await Promise.all(imgs.map(async img => {
+    const bvid = img.dataset.bvid;
+    try {
+      const endpoint = location.protocol === 'file:'
+        ? `https://api.bilibili.com/x/web-interface/view?bvid=${bvid}`
+        : `/api/bilibili?bvid=${bvid}`;
+      const response = await fetch(endpoint, { headers: { 'Accept': 'application/json' } });
+      if (!response.ok) throw new Error('metadata unavailable');
+      const payload = await response.json();
+      if (payload.code !== undefined && payload.code !== 0) throw new Error(payload.message || 'Bilibili unavailable');
+      const data = payload.data || payload;
+      if (data.pic) img.src = data.pic.replace(/^http:/, 'https:');
+      if (data.title) {
+        const heading = img.closest('.video-card')?.querySelector('.video-meta h2');
+        if (heading) heading.textContent = data.title;
+      }
+    } catch (_) {
+      img.closest('.video-cover')?.classList.add('cover-unavailable');
+      img.style.display = 'none';
+      img.alt = '封面暂时无法加载，点击查看 Bilibili 视频';
+    }
+  }));
 }
-document.querySelector('.official-channel').href=officialChannel;
-document.getElementById('video-search').addEventListener('input',e=>renderVideos(e.target.value));renderVideos();
+
+document.querySelector('.official-channel').href = officialChannel;
+document.getElementById('video-search').addEventListener('input', event => renderVideos(event.target.value));
+
+document.querySelectorAll('[data-video-kind]').forEach(button => {
+  button.addEventListener('click', () => {
+    selectedVideoKind = button.dataset.videoKind;
+    document.querySelectorAll('[data-video-kind]').forEach(item => item.classList.toggle('selected', item === button));
+    renderVideos(document.getElementById('video-search').value);
+  });
+});
+
+document.getElementById('video-era-filter').addEventListener('change', event => {
+  selectedVideoEra = event.target.value;
+  renderVideos(document.getElementById('video-search').value);
+});
+
+renderVideos();
