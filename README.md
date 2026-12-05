@@ -74,3 +74,12 @@ nwserworld-main/
 - 有已核实 BVID 的视频直接跳转并读取 Bilibili 原始封面；未核实到 BVID 的条目跳转至 NMIXX 官方账号主页，不伪造直达链接。
 - 不收录幕后、采访、预告、Highlight Medley、Performance Video、Live 或音乐节目舞台。
 - 详见 `VIDEO-SOURCES.md`。
+
+
+## 图片封面更新
+
+- PHOTO：77个入口改为直接展示真实时期概念照/宣传图，点击仍跳转到 JYP 官方原始页面；图片源失败时回退到该时期封面。
+- VIDEO：所有卡片统一使用该时期正式 MV 封面，舞蹈练习室卡片不再显示渐变占位图。
+
+- PHOTO 图片卡片通过原图地址直接显示，点击跳转 JYP 官方原始页面；图片外链失败时尝试备用图。
+- VIDEO 所有视频条目（含练习室）统一使用所属时期正式 MV 封面。

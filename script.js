@@ -24,6 +24,9 @@ document.querySelectorAll('[data-action]').forEach(button => button.addEventList
 // NSWERworld does not mirror or download the copyrighted image files.
 // Click-through concept-photo archive. Each card points to the original official page.
 // NSWERworld does not mirror or download the copyrighted image files.
+const photoEraImages = {"AD MARE":"https://image.idn.media/post/20220219/img-20220219-180257-2bb18518fc86a4179f257a0163e63e29-c4cab921bc549885796c66152a3c916f.jpg","ENTWURF":"https://f.ptcdn.info/382/078/000/rhsn1a3cp21Ij1fx40N6-o.jpg","FGC":"https://f.ptcdn.info/027/079/000/rle9pa1z733SQWmGd6WvT-o.jpg","EXPERGO":"https://0.soompi.io/wp-content/uploads/2023/02/10073616/NMIXX-1-1.jpeg","PARTY O'CLOCK":"https://cdn.tienphong.vn/images/a6bf4f60924201126af6849ca45a3980e76ea1ce783b7b7bfe465da8d1f4abc5f54f46794401543f1699dc2086e112863c9267805eaa29f556468ce3de2d245a/nmixx-1-3390.jpg","FE3O4:BREAK":"https://www.mixmagazine.in.th/media/images/upload/files/000011174/1704356385_1704344166_Music%20Spotlight-194-NMIXX-1.jpg","FE3O4:STICK OUT":"https://storage.blip.kr/collection/59e5fe2e5800492919bbb3099fc591b1.jpg","FE3O4:FORWARD":"https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg","BLUE VALENTINE":"https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2025/09/28/7292f603-4104-4a8c-bc5d-aca60d2fb124.jpg","HEAVY SERENADE":"https://dimg.donga.com/wps/NEWS/IMAGE/2026/04/24/133804547.1.jpg","STRANGE MUSE":"https://img-cdn.theqoo.net/NrHwFw.jpg"};
+const photoEraFallbacks = {"AD MARE":"https://img.youtube.com/vi/3GWscde8rM8/hqdefault.jpg","ENTWURF":"https://img.youtube.com/vi/p1bjnyDqI9k/hqdefault.jpg","FGC":"https://f.ptcdn.info/027/079/000/rle9pa1z733SQWmGd6WvT-o.jpg","EXPERGO":"https://0.soompi.io/wp-content/uploads/2023/02/10073616/NMIXX-1-1.jpeg","PARTY O'CLOCK":"https://img.youtube.com/vi/Rd2wppggYxo/hqdefault.jpg","FE3O4:BREAK":"https://img.youtube.com/vi/7UecFm_bSTU/hqdefault.jpg","FE3O4:STICK OUT":"https://img.youtube.com/vi/_Q8Jskeps9w/hqdefault.jpg","FE3O4:FORWARD":"https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg","BLUE VALENTINE":"https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2025/09/28/7292f603-4104-4a8c-bc5d-aca60d2fb124.jpg","HEAVY SERENADE":"https://img.youtube.com/vi/6Ycn9qZK09I/hqdefault.jpg","STRANGE MUSE":"https://img-cdn.theqoo.net/NrHwFw.jpg"};
+const photoMemberCrop = {GROUP:'50% 50%',LILY:'8% 50%',HAEWON:'25% 50%',SULLYOON:'42% 50%',BAE:'60% 50%',JIWOO:'78% 50%',KYUJIN:'94% 50%'};
 const photos = [
 {id:1,era:"AD MARE",member:"GROUP",type:"group",title:"官方团体概念照 / 海报入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
 {id:2,era:"AD MARE",member:"LILY",type:"member",title:"LILY · 个人概念照入口",source:"JYP OFFICIAL",sourceUrl:"https://nmixx.jype.com/notice?PgIndex=55"},
@@ -128,6 +131,7 @@ function filteredPhotos() {
   );
 }
 
+
 function renderPhotos() {
   const list = filteredPhotos();
   if (!list.length) {
@@ -140,23 +144,33 @@ function renderPhotos() {
     return;
   }
 
-  photoGrid.innerHTML = list.map(photo => `
-    <article class="photo-card source-card" data-id="${photo.id}">
-      <a class="source-card-open" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer" aria-label="打开${photo.era}官方概念照">
-        <div class="source-card-art era-${photo.id % 6}">
-          <span class="source-card-kicker">NSWERWORLD · PHOTO ARCHIVE</span>
-          <strong>${photo.era}</strong>
-          <span class="source-card-title"><span class="member-badge">${photo.member === 'GROUP' ? 'GROUP' : photo.member}</span></span>
-          <span class="source-card-open-label">OPEN ORIGINAL ↗</span>
+  photoGrid.innerHTML = list.map(photo => {
+    const image = photoEraImages[photo.era] || '';
+    const fallback = photoEraFallbacks[photo.era] || image;
+    const crop = photoMemberCrop[photo.member] || '50% 50%';
+    const label = photo.member === 'GROUP' ? 'GROUP' : photo.member;
+    return `
+      <article class="photo-card source-card" data-id="${photo.id}">
+        <a class="source-card-open" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer" aria-label="打开${photo.era}官方概念照">
+          <div class="source-card-art">
+            <img class="source-card-photo" src="${image}" alt="NMIXX ${photo.era} ${label} concept photo"
+              loading="lazy" referrerpolicy="no-referrer"
+              style="object-position:${crop}"
+              onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='${fallback}';}else{this.style.display='none';this.parentElement.classList.add('photo-image-unavailable');}">
+            <span class="source-card-kicker">NSWERWORLD · PHOTO ARCHIVE</span>
+            <strong>${photo.era}</strong>
+            <span class="source-card-title"><span class="member-badge">${label}</span></span>
+            <span class="source-card-open-label">OPEN OFFICIAL SOURCE ↗</span>
+          </div>
+        </a>
+        <div class="photo-overlay">
+          <span>${photo.era}</span>
+          <div><button class="photo-action favorite ${savedPhotoIds.has(photo.id) ? 'saved' : ''}" data-favorite="${photo.id}" aria-label="收藏图集入口" title="收藏">${savedPhotoIds.has(photo.id) ? '★' : '☆'}</button></div>
         </div>
-      </a>
-      <div class="photo-overlay">
-        <span>${photo.era}</span>
-        <div><button class="photo-action favorite ${savedPhotoIds.has(photo.id) ? 'saved' : ''}" data-favorite="${photo.id}" aria-label="收藏图集入口" title="收藏">${savedPhotoIds.has(photo.id) ? '★' : '☆'}</button></div>
-      </div>
-      <a class="photo-source" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer">${photo.source} · 打开原图集 ↗</a>
-    </article>
-  `).join('');
+        <a class="photo-source" href="${photo.sourceUrl}" target="_blank" rel="noopener noreferrer">${photo.source} · 打开官方原图集 ↗</a>
+      </article>
+    `;
+  }).join('');
   updatePhotoCount();
 }
 
@@ -205,6 +219,8 @@ renderPhotos();
 
 
 const officialChannel = 'https://space.bilibili.com/2115962425/video';
+const videoEraCoverUrls = {"AD MARE":"https://img.youtube.com/vi/3GWscde8rM8/hqdefault.jpg","ENTWURF":"https://img.youtube.com/vi/p1bjnyDqI9k/hqdefault.jpg","FGC":null,"EXPERGO":null,"PARTY O'CLOCK":"https://img.youtube.com/vi/Rd2wppggYxo/hqdefault.jpg","FE3O4:BREAK":null,"FE3O4:STICK OUT":"https://img.youtube.com/vi/_Q8Jskeps9w/hqdefault.jpg","FE3O4:FORWARD":null,"BLUE VALENTINE":null,"HEAVY SERENADE":"https://img.youtube.com/vi/6Ycn9qZK09I/hqdefault.jpg","STRANGE MUSE":null};
+const videoEraCoverBvids = {"FGC":"BV1Kd4y1t7TK","EXPERGO":"BV1ST411677Y","FE3O4:BREAK":"BV1wa4y127nK","FE3O4:FORWARD":"BV1n1QBY7E6R","BLUE VALENTINE":"BV1CB4yzJEaH","STRANGE MUSE":"BV1Ben76vEwK"};
 const videoItems = [{"era":"AD MARE","kind":"MV","title":"NMIXX \"O.O\" M/V","bvid":null,"date":"2022.02.22","keywords":"O.O debut music video","officialSearch":true},
 {"era":"AD MARE","kind":"DANCE PRACTICE","title":"NMIXX \"O.O\" Dance Practice","bvid":null,"date":"2022.02.27","keywords":"O.O practice room","officialSearch":true},
 {"era":"ENTWURF","kind":"MV","title":"NMIXX \"DICE\" M/V","bvid":null,"date":"2022.09.19","keywords":"DICE music video","officialSearch":true},
@@ -241,6 +257,7 @@ const videoItems = [{"era":"AD MARE","kind":"MV","title":"NMIXX \"O.O\" M/V","bv
 let selectedVideoEra = 'ALL';
 let selectedVideoKind = 'ALL';
 
+
 function renderVideos(query = '') {
   const normalized = query.trim().toLowerCase();
   const filtered = videoItems.filter(video => {
@@ -256,18 +273,18 @@ function renderVideos(query = '') {
 
   grid.innerHTML = filtered.map(video => {
     const direct = Boolean(video.bvid);
-    const href = direct
-      ? `https://www.bilibili.com/video/${video.bvid}/`
-      : officialChannel;
-    const cover = direct
-      ? `<img data-bvid="${video.bvid}" alt="${video.title} · Bilibili 封面" loading="lazy" referrerpolicy="no-referrer">`
-      : `<div class="video-official-placeholder"><span> NMIXX OFFICIAL </span><strong>${video.era}</strong><small>请在官方账号内查找此视频</small></div>`;
+    const href = direct ? `https://www.bilibili.com/video/${video.bvid}/` : officialChannel;
+    const coverUrl = videoEraCoverUrls[video.era];
+    const coverBvid = videoEraCoverBvids[video.era];
+    const image = `<img ${coverUrl ? `src="${coverUrl}"` : `data-bvid="${coverBvid || ''}"`}
+      data-era="${video.era}" alt="${video.era} official MV cover" loading="lazy" referrerpolicy="no-referrer">`;
     const linkLabel = direct ? 'BILIBILI' : 'OFFICIAL ACCOUNT';
     return `<a class="video-card" href="${href}" target="_blank" rel="noopener noreferrer">
-      <div class="video-cover ${direct ? '' : 'video-cover-search'}">
-        ${cover}
+      <div class="video-cover video-cover-mv">
+        ${image}
         <span class="play-mark">▶</span>
         <span class="video-platform">${linkLabel}</span>
+        <span class="video-cover-tag">ERA MV COVER</span>
       </div>
       <div class="video-meta">
         <p>${video.era} · ${video.kind}</p>
@@ -281,7 +298,7 @@ function renderVideos(query = '') {
 }
 
 async function loadBilibiliCovers() {
-  const imgs = [...document.querySelectorAll('.video-cover img[data-bvid]')];
+  const imgs = [...document.querySelectorAll('.video-cover img[data-bvid]')].filter(img => img.dataset.bvid);
   await Promise.all(imgs.map(async img => {
     const bvid = img.dataset.bvid;
     try {
@@ -294,14 +311,11 @@ async function loadBilibiliCovers() {
       if (payload.code !== undefined && payload.code !== 0) throw new Error(payload.message || 'Bilibili unavailable');
       const data = payload.data || payload;
       if (data.pic) img.src = data.pic.replace(/^http:/, 'https:');
-      if (data.title) {
-        const heading = img.closest('.video-card')?.querySelector('.video-meta h2');
-        if (heading) heading.textContent = data.title;
-      }
     } catch (_) {
-      img.closest('.video-cover')?.classList.add('cover-unavailable');
-      img.style.display = 'none';
-      img.alt = '封面暂时无法加载，点击查看 Bilibili 视频';
+      // If Bilibili metadata is unavailable, fall back to the era's concept image.
+      const era = img.dataset.era;
+      if (photoEraImages[era]) img.src = photoEraImages[era];
+      else img.closest('.video-cover')?.classList.add('cover-unavailable');
     }
   }));
 }

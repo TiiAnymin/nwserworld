@@ -48,3 +48,10 @@ https://space.bilibili.com/2115962425/video
 - 不收录幕后、采访、预告、Highlight Medley、Performance Video、Live、音乐节目舞台或其他内容。
 - BVID 未核实的项目不使用猜测编号。
 - 日期及时期归类根据官方发行信息和对应视频发布时间整理；个别时期含同一专辑期内的多支正式 MV。
+
+
+## 本次封面显示更新
+
+- 所有视频卡片统一显示所属时期的正式 MV 封面；Dance Practice 卡片也使用同一时期 MV 封面，不再显示渐变占位卡。
+- MV / Dance Practice 的标题、筛选、搜索和点击跳转逻辑保持不变。
+- O.O、DICE、Party O'Clock、See that?、Heavy Serenade 使用 JYP 官方 YouTube 缩略图；其余时期通过对应 MV 的 Bilibili 视频元数据读取封面。

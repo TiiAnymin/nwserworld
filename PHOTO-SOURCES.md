@@ -101,3 +101,22 @@
 - BAE 个人概念照入口：https://nmixx.jype.com/notice?PgIndex=3
 - JIWOO 个人概念照入口：https://nmixx.jype.com/notice?PgIndex=3
 - KYUJIN 个人概念照入口：https://nmixx.jype.com/notice?PgIndex=3
+
+
+## 本次图片显示更新
+
+- 77个时期/成员入口现在直接显示对应时期的真实概念照或宣传照片，不再使用纯渐变文字占位卡。
+- 点击卡片仍打开原有 JYP 官方 Notice / Discography 页面；收藏和成员/时期筛选保留。
+- 图片通过公开图片源热链显示，若图片源阻止外链，会尝试使用对应时期的 MV 封面作后备图。
+- 各时期图片来源（展示图）：
+  - AD MARE: https://image.idn.media/post/20220219/img-20220219-180257-2bb18518fc86a4179f257a0163e63e29-c4cab921bc549885796c66152a3c916f.jpg
+  - ENTWURF: https://f.ptcdn.info/382/078/000/rhsn1a3cp21Ij1fx40N6-o.jpg
+  - FGC: https://f.ptcdn.info/027/079/000/rle9pa1z733SQWmGd6WvT-o.jpg
+  - EXPERGO: https://0.soompi.io/wp-content/uploads/2023/02/10073616/NMIXX-1-1.jpeg
+  - PARTY O'CLOCK: https://cdn.tienphong.vn/images/a6bf4f60924201126af6849ca45a3980e76ea1ce783b7b7bfe465da8d1f4abc5f54f46794401543f1699dc2086e112863c9267805eaa29f556468ce3de2d245a/nmixx-1-3390.jpg
+  - FE3O4:BREAK: https://www.mixmagazine.in.th/media/images/upload/files/000011174/1704356385_1704344166_Music%20Spotlight-194-NMIXX-1.jpg
+  - FE3O4:STICK OUT: https://storage.blip.kr/collection/59e5fe2e5800492919bbb3099fc591b1.jpg
+  - FE3O4:FORWARD: https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg
+  - BLUE VALENTINE: https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2025/09/28/7292f603-4104-4a8c-bc5d-aca60d2fb124.jpg
+  - HEAVY SERENADE: https://dimg.donga.com/wps/NEWS/IMAGE/2026/04/24/133804547.1.jpg
+  - STRANGE MUSE: https://img-cdn.theqoo.net/NrHwFw.jpg
