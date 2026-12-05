@@ -4,14 +4,14 @@
  * Proxies only image files from the project's explicit host allowlist.
  */
 const ALLOWED_HOSTS = new Set([
-  'legacy.kpopping.com',
-  'pbs.twimg.com',
-  'i.pinimg.com',
-  'image.xportsnews.com',
+  'd1al7qj7ydfbpt.cloudfront.net',
+  'm.cn.thejypshop.com',
   'hips.hearstapps.com',
-  'archive.myvibrary.com',
-  'talkimg.imbc.com',
-  'cgeimage.commutil.kr'
+  'www.nme.com',
+  'cdn.tienphong.vn',
+  'dispatch.cdnser.be',
+  'images.khan.co.kr',
+  'www.allkpop.com'
 ]);
 const MAX_BYTES = 20 * 1024 * 1024;
 const MAX_REDIRECTS = 3;
@@ -49,7 +49,7 @@ async function fetchAllowedImage(initialUrl) {
       redirect: 'manual',
       headers: {
         'user-agent': 'Mozilla/5.0 (compatible; NSWERworld/1.0)',
-        'referer': 'https://www.bilibili.com/'
+        'referer': current.hostname === 'd1al7qj7ydfbpt.cloudfront.net' ? 'https://nmixx.jype.com/' : `${current.origin}/`
       }
     });
 
