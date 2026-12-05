@@ -11,23 +11,23 @@ function setPage(name) {
 links.forEach(link => link.addEventListener('click', e => { e.preventDefault(); setPage(link.dataset.page); }));
 document.querySelectorAll('[data-action]').forEach(button => button.addEventListener('click', () => showToast(button.dataset.action === 'personal' ? '个人中心将在后续开发阶段开放' : '信息通知将在后续开发阶段开放')));
 
-// Publicly indexed NMIXX promotional / behind-the-scenes images. Each record keeps its source attribution.
+// Existing PHOTO preview records. Era labels follow the user's album-era taxonomy; verify each image's reuse permission before public redistribution.
 const photos = [
- {id:1,era:'DICE',member:'LILY',type:'solo',src:'https://legacy.kpopping.com/49/1/NMIXX-2nd-Single-ENTWURF-DICE-M-V-Behind-Photo-NMIXX-Lily-documents-4.jpeg',source:'kpopping · DICE behind photo'},
- {id:2,era:'DICE',member:'HAEWON',type:'solo',src:'https://pbs.twimg.com/media/Fb3xCaAUUAA5IOw.jpg',source:'NMIXX official X · ENTWURF'},
- {id:3,era:'DICE',member:'SULLYOON',type:'solo',src:'https://pbs.twimg.com/media/Ff-i0E4VEAYU0IS.jpg',source:'NMIXX official X · DICE behind'},
- {id:4,era:'DICE',member:'BAE',type:'solo',src:'https://pbs.twimg.com/media/Fbya6sjVEAEPL6c.jpg',source:'NMIXX official X · ENTWURF'},
- {id:5,era:'DICE',member:'KYUJIN',type:'solo',src:'https://i.pinimg.com/736x/47/a1/92/47a19227d91f280795cafb1752172158.jpg',source:'DICE concept photo'},
- {id:6,era:'DICE',member:'GROUP',type:'group',src:'https://image.xportsnews.com/contents/images/upload/article/2022/0923/1663918423615973.jpg',source:'Xports News · DICE behind'},
- {id:7,era:'DICE',member:'GROUP',type:'group',src:'https://hips.hearstapps.com/hmg-prod/images/nmixx-entwurf-3-1668108810.jpg?crop=0.8888888888888888xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A',source:'ELLE · ENTWURF'},
- {id:8,era:'DICE',member:'GROUP',type:'group',src:'https://hips.hearstapps.com/hmg-prod/images/nmixx-entwurf-1-1668109061.jpg',source:'ELLE · ENTWURF'},
- {id:9,era:'DASH',member:'HAEWON',type:'solo',src:'https://pbs.twimg.com/media/GDP1vuWbUAA4Ydf.jpg',source:'NMIXX official X · Fe3O4: BREAK'},
- {id:10,era:'DASH',member:'SULLYOON',type:'solo',src:'https://archive.myvibrary.com/original/1716261964919_283dff81a1.jpeg',source:'Vibrary · Fe3O4: BREAK'},
- {id:11,era:'DASH',member:'BAE',type:'solo',src:'https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2024/01/07/2c442ebd-9004-468a-87cf-a1879aa83559.jpg',source:'iMBC · Fe3O4: BREAK'},
- {id:12,era:'DASH',member:'JIWOO',type:'solo',src:'https://pbs.twimg.com/media/GDKs9YibMAApFYP.jpg',source:'NMIXX official X · Fe3O4: BREAK'},
- {id:13,era:'DASH',member:'KYUJIN',type:'solo',src:'https://pbs.twimg.com/media/GDP2AADa0AAxYhK.jpg',source:'NMIXX official X · Fe3O4: BREAK'},
- {id:14,era:'DASH',member:'GROUP',type:'group',src:'https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?idx=999&nmt=29&pp=002&simg=2024011815494901884d3244b4fed1121692734.jpg',source:'Global Epic · Fe3O4: BREAK'},
- {id:15,era:'DASH',member:'GROUP',type:'group',src:'https://pbs.twimg.com/media/GDaKibqaAAA_vtC?format=jpg&name=4096x4096',source:'DASH concept photo'}
+ {id:1,era:'ENTWURF',member:'LILY',type:'solo',src:'https://legacy.kpopping.com/49/1/NMIXX-2nd-Single-ENTWURF-DICE-M-V-Behind-Photo-NMIXX-Lily-documents-4.jpeg',source:'kpopping · DICE behind photo'},
+ {id:2,era:'ENTWURF',member:'HAEWON',type:'solo',src:'https://pbs.twimg.com/media/Fb3xCaAUUAA5IOw.jpg',source:'NMIXX official X · ENTWURF'},
+ {id:3,era:'ENTWURF',member:'SULLYOON',type:'solo',src:'https://pbs.twimg.com/media/Ff-i0E4VEAYU0IS.jpg',source:'NMIXX official X · DICE behind'},
+ {id:4,era:'ENTWURF',member:'BAE',type:'solo',src:'https://pbs.twimg.com/media/Fbya6sjVEAEPL6c.jpg',source:'NMIXX official X · ENTWURF'},
+ {id:5,era:'ENTWURF',member:'KYUJIN',type:'solo',src:'https://i.pinimg.com/736x/47/a1/92/47a19227d91f280795cafb1752172158.jpg',source:'DICE concept photo'},
+ {id:6,era:'ENTWURF',member:'GROUP',type:'group',src:'https://image.xportsnews.com/contents/images/upload/article/2022/0923/1663918423615973.jpg',source:'Xports News · DICE behind'},
+ {id:7,era:'ENTWURF',member:'GROUP',type:'group',src:'https://hips.hearstapps.com/hmg-prod/images/nmixx-entwurf-3-1668108810.jpg?crop=0.8888888888888888xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A',source:'ELLE · ENTWURF'},
+ {id:8,era:'ENTWURF',member:'GROUP',type:'group',src:'https://hips.hearstapps.com/hmg-prod/images/nmixx-entwurf-1-1668109061.jpg',source:'ELLE · ENTWURF'},
+ {id:9,era:'FE3O4:BREAK',member:'HAEWON',type:'solo',src:'https://pbs.twimg.com/media/GDP1vuWbUAA4Ydf.jpg',source:'NMIXX official X · Fe3O4: BREAK'},
+ {id:10,era:'FE3O4:BREAK',member:'SULLYOON',type:'solo',src:'https://archive.myvibrary.com/original/1716261964919_283dff81a1.jpeg',source:'Vibrary · Fe3O4: BREAK'},
+ {id:11,era:'FE3O4:BREAK',member:'BAE',type:'solo',src:'https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2024/01/07/2c442ebd-9004-468a-87cf-a1879aa83559.jpg',source:'iMBC · Fe3O4: BREAK'},
+ {id:12,era:'FE3O4:BREAK',member:'JIWOO',type:'solo',src:'https://pbs.twimg.com/media/GDKs9YibMAApFYP.jpg',source:'NMIXX official X · Fe3O4: BREAK'},
+ {id:13,era:'FE3O4:BREAK',member:'KYUJIN',type:'solo',src:'https://pbs.twimg.com/media/GDP2AADa0AAxYhK.jpg',source:'NMIXX official X · Fe3O4: BREAK'},
+ {id:14,era:'FE3O4:BREAK',member:'GROUP',type:'group',src:'https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?idx=999&nmt=29&pp=002&simg=2024011815494901884d3244b4fed1121692734.jpg',source:'Global Epic · Fe3O4: BREAK'},
+ {id:15,era:'FE3O4:BREAK',member:'GROUP',type:'group',src:'https://pbs.twimg.com/media/GDaKibqaAAA_vtC?format=jpg&name=4096x4096',source:'DASH concept photo'}
 ];
 const memberNames = ['LILY','HAEWON','SULLYOON','BAE','JIWOO','KYUJIN'];
 let selectedEra = 'ALL'; let selectedMembers = new Set(); let photoPage = 1; const perPage = 24;
@@ -64,7 +64,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-download-s
 function renderPhotos(){
  const list=filteredPhotos(); const totalPages=Math.max(1,Math.ceil(list.length/perPage)); photoPage=Math.min(photoPage,totalPages); const start=(photoPage-1)*perPage;
  document.getElementById('photo-count').textContent=`${list.length} 张照片`;
- grid.innerHTML=list.slice(start,start+perPage).map(p=>`<article class="photo-card" data-id="${p.id}"><img loading="lazy" src="${p.src}" alt="NMIXX ${p.era} ${p.member}" onerror="this.closest('.photo-card').classList.add('image-error');this.remove()"><div class="photo-overlay"><span>${p.era} · ${p.member==='GROUP'?'多人 / 团体':p.member}</span><div><button class="photo-action favorite" aria-label="收藏" title="收藏">☆</button><a class="photo-action download" href="${p.src}" data-download-src="${p.src}" title="下载原图">↓</a></div></div><span class="photo-source">${p.source}</span></article>`).join('');
+ grid.innerHTML=list.length ? list.slice(start,start+perPage).map(p=>`<article class="photo-card" data-id="${p.id}"><img loading="lazy" src="${p.src}" alt="NMIXX ${p.era} ${p.member}" onerror="this.closest('.photo-card').classList.add('image-error');this.remove()"><div class="photo-overlay"><span>${p.era} · ${p.member==='GROUP'?'多人 / 团体':p.member}</span><div><button class="photo-action favorite" aria-label="收藏" title="收藏">☆</button><a class="photo-action download" href="${p.src}" data-download-src="${p.src}" title="下载原图">↓</a></div></div><span class="photo-source">${p.source}</span></article>`).join('') : '<p class="empty-state">这个时期的照片正在整理，敬请期待。</p>';
  document.getElementById('photo-pagination').innerHTML=totalPages>1?`<button ${photoPage===1?'disabled':''} data-step="-1">上一页</button><span>${photoPage} / ${totalPages}</span><button ${photoPage===totalPages?'disabled':''} data-step="1">下一页</button>`:'';
  grid.querySelectorAll('.photo-card img').forEach(img=>img.addEventListener('dblclick',()=>openModal(img.src,img.alt)));
  grid.querySelectorAll('.favorite').forEach(btn=>btn.addEventListener('click',e=>{e.stopPropagation();btn.classList.toggle('saved');btn.textContent=btn.classList.contains('saved')?'★':'☆';}));
