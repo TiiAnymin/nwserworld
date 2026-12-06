@@ -37,6 +37,7 @@ function json(data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=UTF-8', 'cache-control': 'no-store' } });
 }
 function refererFor(host) {
+  if (host === 'megapx-assets.dcard.tw') return 'https://www.dcard.tw/';
   if (host.endsWith('cloudfront.net')) return 'https://nmixx.jype.com/';
   if (host === 'pbs.twimg.com') return 'https://x.com/';
   if (host === '0.soompi.io') return 'https://www.soompi.com/';
