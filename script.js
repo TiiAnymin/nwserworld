@@ -60,7 +60,7 @@ function photoProxyUrl(source) {
 }
 
 function photoImageCandidates(photo) {
-  const sources = [photo.src, ...(Array.isArray(photo.fallbackSrcs) ? photo.fallbackSrcs : [])].filter(Boolean);
+  const sources = [photo.localSrc, photo.src, ...(Array.isArray(photo.fallbackSrcs) ? photo.fallbackSrcs : [])].filter(Boolean);
   const candidates = [];
   sources.forEach(source => {
     if (/^https?:\/\//i.test(source)) {
@@ -113,7 +113,7 @@ function openPhotoModal(photo) {
       <img data-photo-modal-image alt="NMIXX ${photo.era} ${photoMemberLabel(photo)}">
       <div class="photo-lightbox-caption">
         <span>${photo.era} · ${photoMemberLabel(photo)}</span>
-        <a href="${photo.src}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a> <a href="${photoSourceFor(photo)}" target="_blank" rel="noopener noreferrer">来源 ↗</a>
+        <a href="${photo.localSrc || photo.src}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a> <a href="${photoSourceFor(photo)}" target="_blank" rel="noopener noreferrer">来源 ↗</a>
       </div>
     </div>`;
   document.body.appendChild(modal);
@@ -144,7 +144,7 @@ function renderPhotos() {
         <button class="photo-action favorite ${savedPhotoIds.has(photo.id) ? 'saved' : ''}" data-favorite="${photo.id}" aria-label="收藏照片" title="收藏">${savedPhotoIds.has(photo.id) ? '★' : '☆'}</button>
       </div>
       <div class="photo-card-links">
-        <a href="${photo.src}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a>
+        <a href="${photo.localSrc || photo.src}" target="_blank" rel="noopener noreferrer">打开原图 ↗</a>
         <a href="${photoSourceFor(photo)}" target="_blank" rel="noopener noreferrer">图片来源 ↗</a>
       </div>
     </article>
@@ -262,31 +262,66 @@ function renderVideos(query = '') {
   loadVideoThumbnails(filtered);
 }
 
+async function loadBilibiliVideoCover(video, img, cover) {
+  try {
+    const response = await fetch(`/api/bilibili?bvid=${encodeURIComponent(video.bvid)}`);
+    if (!response.ok) throw new Error('cover api unavailable');
+    const data = await response.json();
+    if (!data.pic) throw new Error('cover missing');
+    img.onerror = () => cover.classList.add('cover-unavailable');
+    img.src = data.pic;
+  } catch (_) {
+    cover.classList.add('cover-unavailable');
+  }
+}
+
 async function loadVideoThumbnails(items) {
   const grid = document.getElementById('video-grid');
+  let localCovers = {};
+  try {
+    const response = await fetch('/assets/video/covers.json', { cache: 'no-store' });
+    if (response.ok) localCovers = await response.json();
+  } catch (_) {
+    localCovers = {};
+  }
+
   const cards = [...grid.querySelectorAll('.video-card')];
   await Promise.all(cards.map(async (card, index) => {
     const video = items[index];
     const img = card.querySelector('.video-thumb');
     const cover = card.querySelector('.video-cover');
-    if (!video || !img || video.youtubeId) {
-      if (img) img.addEventListener('error', () => cover.classList.add('cover-unavailable'), {once:true});
+    if (!video || !img || !cover) return;
+
+    const coverKey = video.youtubeId || video.bvid;
+    const localCover = coverKey ? localCovers[coverKey] : null;
+
+    if (localCover) {
+      img.onerror = async () => {
+        img.onerror = null;
+        if (video.youtubeId) {
+          img.onerror = () => cover.classList.add('cover-unavailable');
+          img.src = `https://i.ytimg.com/vi/${video.youtubeId}/hqdefault.jpg`;
+        } else if (video.bvid) {
+          await loadBilibiliVideoCover(video, img, cover);
+        } else {
+          cover.classList.add('cover-unavailable');
+        }
+      };
+      img.src = localCover;
       return;
     }
+
+    if (video.youtubeId) {
+      img.onerror = () => cover.classList.add('cover-unavailable');
+      return;
+    }
+
     if (!video.bvid) {
       cover.classList.add('cover-unavailable');
       return;
     }
-    try {
-      const response = await fetch(`/api/bilibili?bvid=${encodeURIComponent(video.bvid)}`);
-      if (!response.ok) throw new Error('cover api unavailable');
-      const data = await response.json();
-      if (data.pic) img.src = data.pic;
-      else throw new Error('cover missing');
-    } catch (_) {
-      cover.classList.add('cover-unavailable');
-    }
-    img.addEventListener('error', () => cover.classList.add('cover-unavailable'), {once:true});
+
+    await loadBilibiliVideoCover(video, img, cover);
   }));
 }
 
