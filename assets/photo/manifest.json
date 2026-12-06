@@ -391,27 +391,6 @@
       "sourceUrl": "https://www.pttweb.cc/bbs/NMIXX/M.1704553226.A.9C2"
     },
     {
-      "id": 31,
-      "era": "FE3O4:STICK OUT",
-      "member": "GROUP",
-      "type": "group",
-      "title": "FE3O4:STICK OUT · OUT SIMULATION 全员团体照",
-      "src": "https://legacy.kpopping.com/f8/1/NMIXX-3rd-EP-Fe3O4-STICK-OUT-Concept-Photos-documents-1%285%29.jpeg",
-      "source": "kpopping · Fe3O4: STICK OUT concept photo archive",
-      "sourceUrl": "https://kpopping.com/kpics/NMIXX-3rd-EP-Fe3O4-STICK-OUT-Concept-Photos",
-      "members": [
-        "LILY",
-        "HAEWON",
-        "SULLYOON",
-        "BAE",
-        "JIWOO",
-        "KYUJIN"
-      ],
-      "fallbackSrcs": [
-        "https://megapx-assets.dcard.tw/images/2be57154-b63a-4552-9e91-663d05079176/1280.jpeg"
-      ]
-    },
-    {
       "id": 32,
       "era": "FE3O4:STICK OUT",
       "member": "GROUP",
@@ -455,27 +434,6 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
-    },
-    {
-      "id": 35,
-      "era": "FE3O4:FORWARD",
-      "member": "GROUP",
-      "type": "group",
-      "title": "FE3O4:FORWARD · 全员团体概念照（替换原缺图）",
-      "src": "https://legacy.kpopping.com/40/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-2%282%29.jpeg",
-      "source": "kpopping · Fe3O4: FORWARD concept photo archive",
-      "sourceUrl": "https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo",
-      "members": [
-        "LILY",
-        "HAEWON",
-        "SULLYOON",
-        "BAE",
-        "JIWOO",
-        "KYUJIN"
-      ],
-      "fallbackSrcs": [
-        "https://megapx-assets.dcard.tw/images/0717c4ab-b837-4f03-8993-a0e87f045f2c/1280.jpeg"
       ]
     },
     {
