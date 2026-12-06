@@ -1,6 +1,6 @@
 # NSWERworld PHOTO 图片来源清单
 
-当前 manifest 收录 83 张图片，覆盖 11 个时期。成员归类已按用户核对结果更新；多人照片保留 members 数组，选择任一成员时会显示包含该成员的团体照或单元照。ID 59 因核对时图片未显示，已从图库移除。图片通过本站 /api/photo 同源代理优先加载，失败时回退原图直链。
+当前 manifest 收录 81 张图片，覆盖 11 个时期。成员归类已按用户核对结果更新；多人照片保留 members 数组，选择任一成员时会显示包含该成员的团体照或单元照。ID 59 因核对时图片未显示，已从图库移除。图片通过本站 /api/photo 同源代理优先加载，失败时回退原图直链。
 
 成员代号：1=LILY、2=HAEWON、3=SULLYOON、5=BAE、6=JIWOO、7=KYUJIN。
 
@@ -64,7 +64,6 @@
 - **ID 30 · KYUJIN**：[图片](https://i.imgur.com/GswMdW1.jpg) · 来源：[PTT / NMIXX concept photo ](https://www.pttweb.cc/bbs/NMIXX/M.1704553226.A.9C2) · Fe3O4: BREAK · DASH · KYUJIN
 
 ## FE3O4:STICK OUT
-- **ID 31 · GROUP（全员）**：[图片](https://legacy.kpopping.com/f8/1/NMIXX-3rd-EP-Fe3O4-STICK-OUT-Concept-Photos-documents-1%285%29.jpeg) · 来源：[kpopping · STICK OUT 概念照档案](https://kpopping.com/kpics/NMIXX-3rd-EP-Fe3O4-STICK-OUT-Concept-Photos) · FE3O4:STICK OUT · OUT SIMULATION 全员团体照
 - **ID 32 · GROUP（全员）**：[图片](https://cdn.prod.website-files.com/614b943d8daf49fdabd97570/66cf3b68fa7cccbd526734a3_66cf3b1d0fa3376a53d8d8fa_Capture%2520d%25E2%2580%2599e%CC%81cran%25202024-08-28%2520a%CC%80%252015.54.56.png) · 来源：[&ASIAN / JYP concept photo ](https://andasian.com/nmixx-are-ever-fresh-on-ep-fe304-stick-out/) · FE3O4:STICK OUT · 全员团体照
 - **ID 33 · HAEWON**：[图片](https://www.allkpop.com/upload/2024/08/content/061132/1722958338-image.png) · 来源：[allkpop ](https://www.allkpop.com/article/2024/08/nmixx-unveils-new-concept-photos-for-their-comeback-with-fe3o4-stick-out) · FE3O4:STICK OUT · HAEWON
 - **ID 60 · HAEWON**：[图片](https://www.allkpop.com/upload/2024/08/content/071305/1723050334-image.png) · 来源：[allkpop ](https://www.allkpop.com/article/2024/08/nmixx-rolls-out-charismatic-concept-photos-for-their-3rd-ep-fe3o4-stick-out) · FE3O4:STICK OUT · HAEWON
@@ -77,7 +76,6 @@
 
 ## FE3O4:FORWARD
 - **ID 34 · GROUP（全员）**：[图片](https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg) · 来源：[kpopping ](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · 全员团体照
-- **ID 35 · GROUP（全员）**：[图片](https://legacy.kpopping.com/40/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-2%282%29.jpeg) · 来源：[kpopping · FORWARD 概念照档案](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · 全员团体概念照
 - **ID 36 · GROUP（SULLYOON + BAE）**：[图片](https://thumbnews.nateimg.co.kr/view610/news.nateimg.co.kr/orgImg/ss/2025/02/25/202582391740451241.jpg) · 来源：[Nate / JYP concept photo ](https://news.nate.com/view/20250225n20056) · FE3O4:FORWARD · SULLYOON + BAE 单元照
 - **ID 61 · SULLYOON**：[图片](https://legacy.kpopping.com/45/5/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-12.jpeg) · 来源：[kpopping ](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · SULLYOON
 - **ID 62 · LILY**：[图片](https://legacy.kpopping.com/fb/4/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-8%281%29.jpeg) · 来源：[kpopping ](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · LILY

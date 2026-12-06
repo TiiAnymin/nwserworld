@@ -1,6 +1,6 @@
 # NSWERworld PHOTO / VIDEO 图片与视频素材索引
 
-PHOTO 当前 manifest：83 张图片，11 个时期；成员核对已完成。图片优先通过本站同源 `/api/photo` 代理加载，失败时回退原图直链。
+PHOTO 当前 manifest：81 张图片，11 个时期；成员核对已完成。图片优先通过本站同源 `/api/photo` 代理加载，失败时回退原图直链。
 
 ## PHOTO 图片来源
 - AD MARE · GROUP · [YTN / JYP](https://www.ytn.co.kr/_ln/0117_202202080927347487) · [图片直链](https://image.ytn.co.kr/general/jpg/2022/0208/202202080927347487_d.jpg)
@@ -72,7 +72,7 @@ PHOTO 当前 manifest：83 张图片，11 个时期；成员核对已完成。�
 # 2026-12-06 修订交付记录
 
 ## PHOTO
-- manifest 共 83 张，覆盖原有 11 个时期。
+- manifest 共 81 张，覆盖原有 11 个时期。
 - 本次新增 19 张 JYP 官方公告单人构图概念照，覆盖 AD MARE、FGC、EXPERGO、PARTY O'CLOCK、FE3O4:STICK OUT；成员标签已根据官方公告文件名和用户核对结果写入。
 - 所有外部图片优先通过 `/api/photo` 同源图片代理加载，设置来源域名白名单、图片类型校验、8 MB 大小限制和 CDN 缓存；代理失败时前端回退到原图直链。
 - 原图与来源页链接保留。多人照片记录成员组合，按成员筛选时会一并显示包含该成员的团体照或单元照。ID 59 因核对表中无法显示，按用户要求移除；当前无待核对成员记录。
@@ -102,6 +102,7 @@ PHOTO 当前 manifest：83 张图片，11 个时期；成员核对已完成。�
 
 
 ## 2026-12-06 指定缺图修复
+- 用户反馈 FE3O4: FORWARD（原 ID 35）与 FE3O4: STICK OUT（原 ID 31）两张多人照片仍无法显示，已按用户要求从图库及来源清单中删除；其余图片与视频记录保持不变。
 - STRANGE MUSE · LILY（ID 49）：修正 Melon 图片路径，原目录 `2a` 更正为 `2a7`；增加同一官方图文页中的 LILY 第二张概念照作为回退源。
 - FE3O4: FORWARD · GROUP（ID 35）：替换失效/不稳定的 Dcard 图源，改用同一回归时期的另一张六人团体概念照。
 - FE3O4: STICK OUT · GROUP（ID 31）：替换为同一回归时期的 OUT SIMULATION 六人团体概念照；未增加不确定的非官方拼图。
