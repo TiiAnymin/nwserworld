@@ -17,7 +17,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/1.jpg"
     },
     {
       "id": 2,
@@ -27,7 +28,8 @@
       "title": "AD MARE · HAEWON",
       "src": "https://stat.ameba.jp/user_images/20220214/18/iron-hammer-of-justice/3f/e2/j/o1500212115075107527.jpg",
       "source": "NMIXX Official teaser repost",
-      "sourceUrl": "https://nmixx.jype.com/notice?PgIndex=55"
+      "sourceUrl": "https://nmixx.jype.com/notice?PgIndex=55",
+      "localSrc": "/assets/photo/local/2.jpg"
     },
     {
       "id": 3,
@@ -47,7 +49,8 @@
       "title": "AD MARE · BAE",
       "src": "https://i.pinimg.com/736x/91/01/5e/91015ed05b553964344107f32ed1c7d6.jpg",
       "source": "Pinterest / NMIXX Official teaser",
-      "sourceUrl": "https://nmixx.jype.com/notice?PgIndex=55"
+      "sourceUrl": "https://nmixx.jype.com/notice?PgIndex=55",
+      "localSrc": "/assets/photo/local/4.jpg"
     },
     {
       "id": 5,
@@ -85,7 +88,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/7.avif"
     },
     {
       "id": 8,
@@ -163,7 +167,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/14.webp"
     },
     {
       "id": 15,
@@ -173,7 +178,8 @@
       "title": "Funky Glitter Christmas · HAEWON",
       "src": "https://pbs.twimg.com/media/Fh0fVn5aAAAyASv.jpg",
       "source": "NMIXX Official on X",
-      "sourceUrl": "https://x.com/NMIXX_official/status/1593620041634906115"
+      "sourceUrl": "https://x.com/NMIXX_official/status/1593620041634906115",
+      "localSrc": "/assets/photo/local/15.jpg"
     },
     {
       "id": 16,
@@ -183,7 +189,8 @@
       "title": "Funky Glitter Christmas · SULLYOON",
       "src": "https://pbs.twimg.com/media/FhvJWd0acAIswDB.jpg",
       "source": "NMIXX Official on X",
-      "sourceUrl": "https://x.com/NMIXX_official/status/1593257669426413569"
+      "sourceUrl": "https://x.com/NMIXX_official/status/1593257669426413569",
+      "localSrc": "/assets/photo/local/16.jpg"
     },
     {
       "id": 17,
@@ -201,7 +208,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/17.jpg"
     },
     {
       "id": 18,
@@ -219,7 +227,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/18.jpg"
     },
     {
       "id": 19,
@@ -237,7 +246,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/19.webp"
     },
     {
       "id": 20,
@@ -255,7 +265,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/20.webp"
     },
     {
       "id": 21,
@@ -283,7 +294,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/22.jpg"
     },
     {
       "id": 23,
@@ -319,7 +331,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/24.jpg"
     },
     {
       "id": 25,
@@ -397,7 +410,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/31.jpg"
     },
     {
       "id": 33,
@@ -407,7 +421,8 @@
       "title": "FE3O4:STICK OUT · HAEWON",
       "src": "https://www.allkpop.com/upload/2024/08/content/061132/1722958338-image.png",
       "source": "allkpop",
-      "sourceUrl": "https://www.allkpop.com/article/2024/08/nmixx-unveils-new-concept-photos-for-their-comeback-with-fe3o4-stick-out"
+      "sourceUrl": "https://www.allkpop.com/article/2024/08/nmixx-unveils-new-concept-photos-for-their-comeback-with-fe3o4-stick-out",
+      "localSrc": "/assets/photo/local/33.webp"
     },
     {
       "id": 34,
@@ -425,7 +440,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/34.jpg"
     },
     {
       "id": 35,
@@ -443,7 +459,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/35.jpg"
     },
     {
       "id": 37,
@@ -461,7 +478,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/37.avif"
     },
     {
       "id": 38,
@@ -475,7 +493,8 @@
       "members": [
         "LILY",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/38.jpg"
     },
     {
       "id": 39,
@@ -489,7 +508,8 @@
       "members": [
         "HAEWON",
         "JIWOO"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/39.jpg"
     },
     {
       "id": 40,
@@ -503,7 +523,8 @@
       "members": [
         "SULLYOON",
         "BAE"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/40.jpg"
     },
     {
       "id": 41,
@@ -521,7 +542,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/41.png"
     },
     {
       "id": 42,
@@ -531,7 +553,8 @@
       "title": "Heavy Serenade · LILY",
       "src": "https://i.postimg.cc/HLf01Qwc/HGm-Qdcxa-QAAYCXq.jpg",
       "source": "PTT / NMIXX concept photo",
-      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html"
+      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html",
+      "localSrc": "/assets/photo/local/42.jpg"
     },
     {
       "id": 43,
@@ -541,7 +564,8 @@
       "title": "Heavy Serenade · HAEWON",
       "src": "https://i.postimg.cc/N0W8v162/HGm-Qp-Bma-QAAZ6KE.jpg",
       "source": "PTT / NMIXX concept photo",
-      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html"
+      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html",
+      "localSrc": "/assets/photo/local/43.jpg"
     },
     {
       "id": 44,
@@ -551,7 +575,8 @@
       "title": "Heavy Serenade · SULLYOON",
       "src": "https://i.postimg.cc/ZnmrC4sX/HGm-Qw9Bb-MAAK2F1.jpg",
       "source": "PTT / NMIXX concept photo",
-      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html"
+      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html",
+      "localSrc": "/assets/photo/local/44.jpg"
     },
     {
       "id": 45,
@@ -561,7 +586,8 @@
       "title": "Heavy Serenade · BAE",
       "src": "https://i.postimg.cc/t44N3RRg/HGm-RLjibs-AAHe-Hl.jpg",
       "source": "PTT / NMIXX concept photo",
-      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html"
+      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html",
+      "localSrc": "/assets/photo/local/45.jpg"
     },
     {
       "id": 46,
@@ -571,7 +597,8 @@
       "title": "Heavy Serenade · JIWOO",
       "src": "https://i.postimg.cc/Mp3bdkXH/HGm-RQ-8bc-AEZ-c-T.jpg",
       "source": "PTT / NMIXX concept photo",
-      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html"
+      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html",
+      "localSrc": "/assets/photo/local/46.jpg"
     },
     {
       "id": 47,
@@ -581,7 +608,8 @@
       "title": "Heavy Serenade · KYUJIN",
       "src": "https://i.postimg.cc/qvDXjfgm/HGm-RVsea4AAmo-NA.jpg",
       "source": "PTT / NMIXX concept photo",
-      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html"
+      "sourceUrl": "https://www.ptt.cc/bbs/NMIXX/M.1776956835.A.85.html",
+      "localSrc": "/assets/photo/local/47.jpg"
     },
     {
       "id": 48,
@@ -599,7 +627,8 @@
         "BAE",
         "JIWOO",
         "KYUJIN"
-      ]
+      ],
+      "localSrc": "/assets/photo/local/48.jpg"
     },
     {
       "id": 49,
@@ -619,7 +648,8 @@
       "title": "Strange Muse · HAEWON",
       "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/30/b2d/imgUrl20261013013653845.jpg",
       "source": "Melon Magazine / JYP official photo",
-      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313"
+      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313",
+      "localSrc": "/assets/photo/local/50.jpg"
     },
     {
       "id": 51,
@@ -629,7 +659,8 @@
       "title": "Strange Muse · SULLYOON",
       "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/7d/21b/imgUrl20261013013703966.jpg",
       "source": "Melon Magazine / JYP official photo",
-      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313"
+      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313",
+      "localSrc": "/assets/photo/local/51.jpg"
     },
     {
       "id": 52,
@@ -639,7 +670,8 @@
       "title": "Strange Muse · BAE",
       "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/19/12e/imgUrl20261013013714748.jpg",
       "source": "Melon Magazine / JYP official photo",
-      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313"
+      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313",
+      "localSrc": "/assets/photo/local/52.jpg"
     },
     {
       "id": 53,
@@ -649,7 +681,8 @@
       "title": "Strange Muse · JIWOO",
       "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/eb/b24/imgUrl20261013013726890.jpg",
       "source": "Melon Magazine / JYP official photo",
-      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313"
+      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313",
+      "localSrc": "/assets/photo/local/53.jpg"
     },
     {
       "id": 54,
@@ -659,7 +692,8 @@
       "title": "Strange Muse · KYUJIN",
       "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/f0/a12/imgUrl20261013013737739.jpg",
       "source": "Melon Magazine / JYP official photo",
-      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313"
+      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313",
+      "localSrc": "/assets/photo/local/54.jpg"
     },
     {
       "id": 55,
@@ -669,7 +703,8 @@
       "title": "EXPERGO · BAE",
       "src": "https://dispatch.cdnser.be/cms-content/uploads/2023/03/07/ba824f59-8bfe-433f-bfe4-a452d3524132.png",
       "source": "Dispatch / concept teaser",
-      "sourceUrl": "https://www.dipe.co.kr/2241439"
+      "sourceUrl": "https://www.dipe.co.kr/2241439",
+      "localSrc": "/assets/photo/local/55.png"
     },
     {
       "id": 56,
@@ -679,7 +714,8 @@
       "title": "PARTY O'CLOCK · BAE",
       "src": "https://legacy.kpopping.com/41/2/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-7%281%29.jpeg",
       "source": "kpopping",
-      "sourceUrl": "https://kpopping.com/kpics/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo"
+      "sourceUrl": "https://kpopping.com/kpics/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo",
+      "localSrc": "/assets/photo/local/56.jpg"
     },
     {
       "id": 57,
@@ -689,7 +725,8 @@
       "title": "PARTY O'CLOCK · HAEWON",
       "src": "https://legacy.kpopping.com/d4/1/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-5%282%29.jpeg",
       "source": "kpopping",
-      "sourceUrl": "https://kpopping.com/kpics/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo"
+      "sourceUrl": "https://kpopping.com/kpics/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo",
+      "localSrc": "/assets/photo/local/57.jpg"
     },
     {
       "id": 58,
@@ -699,7 +736,8 @@
       "title": "PARTY O'CLOCK · JIWOO",
       "src": "https://dispatch.cdnser.be/cms-content/uploads/2023/06/29/ac93d08d-5785-4039-a7c1-a8928d4865a2.jpeg",
       "source": "Dispatch",
-      "sourceUrl": "https://www.dipe.co.kr/2255572"
+      "sourceUrl": "https://www.dipe.co.kr/2255572",
+      "localSrc": "/assets/photo/local/58.jpg"
     },
     {
       "id": 60,
@@ -709,7 +747,8 @@
       "title": "FE3O4:STICK OUT · HAEWON",
       "src": "https://www.allkpop.com/upload/2024/08/content/071305/1723050334-image.png",
       "source": "allkpop",
-      "sourceUrl": "https://www.allkpop.com/article/2024/08/nmixx-rolls-out-charismatic-concept-photos-for-their-3rd-ep-fe3o4-stick-out"
+      "sourceUrl": "https://www.allkpop.com/article/2024/08/nmixx-rolls-out-charismatic-concept-photos-for-their-3rd-ep-fe3o4-stick-out",
+      "localSrc": "/assets/photo/local/60.webp"
     },
     {
       "id": 61,
@@ -719,7 +758,8 @@
       "title": "FE3O4:FORWARD · SULLYOON",
       "src": "https://legacy.kpopping.com/45/5/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-12.jpeg",
       "source": "kpopping",
-      "sourceUrl": "https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo"
+      "sourceUrl": "https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo",
+      "localSrc": "/assets/photo/local/61.jpg"
     },
     {
       "id": 62,
@@ -729,7 +769,8 @@
       "title": "FE3O4:FORWARD · LILY",
       "src": "https://legacy.kpopping.com/fb/4/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-8%281%29.jpeg",
       "source": "kpopping",
-      "sourceUrl": "https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo"
+      "sourceUrl": "https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo",
+      "localSrc": "/assets/photo/local/62.jpg"
     },
     {
       "id": 63,
@@ -739,7 +780,8 @@
       "title": "BLUE VALENTINE · LILY",
       "src": "https://www.allkpop.com/upload/2025/09/content/271515/1759000511-image.png",
       "source": "allkpop",
-      "sourceUrl": "https://www.allkpop.com/article/2025/09/nmixx-unveils-striking-blue-valentine-teaser-photos"
+      "sourceUrl": "https://www.allkpop.com/article/2025/09/nmixx-unveils-striking-blue-valentine-teaser-photos",
+      "localSrc": "/assets/photo/local/63.webp"
     },
     {
       "id": 64,
@@ -749,7 +791,8 @@
       "title": "BLUE VALENTINE · BAE",
       "src": "https://www.allkpop.com/upload/2025/09/content/271511/1759000282-image.png",
       "source": "allkpop",
-      "sourceUrl": "https://www.allkpop.com/article/2025/09/nmixx-unveils-striking-blue-valentine-teaser-photos"
+      "sourceUrl": "https://www.allkpop.com/article/2025/09/nmixx-unveils-striking-blue-valentine-teaser-photos",
+      "localSrc": "/assets/photo/local/64.webp"
     },
     {
       "id": 65,
@@ -759,7 +802,8 @@
       "title": "BLUE VALENTINE · KYUJIN",
       "src": "https://www.allkpop.com/upload/2025/09/content/271513/1759000430-image.png",
       "source": "allkpop",
-      "sourceUrl": "https://www.allkpop.com/article/2025/09/nmixx-unveils-striking-blue-valentine-teaser-photos"
+      "sourceUrl": "https://www.allkpop.com/article/2025/09/nmixx-unveils-striking-blue-valentine-teaser-photos",
+      "localSrc": "/assets/photo/local/65.webp"
     },
     {
       "era": "AD MARE",
@@ -769,7 +813,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/ztcd5xon?NoticeNumber=33",
       "type": "single",
-      "id": 66
+      "id": 66,
+      "localSrc": "/assets/photo/local/66.jpg"
     },
     {
       "era": "FGC",
@@ -779,7 +824,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/h4eqc8dw?NoticeNumber=138",
       "type": "single",
-      "id": 67
+      "id": 67,
+      "localSrc": "/assets/photo/local/67.jpg"
     },
     {
       "era": "FGC",
@@ -789,7 +835,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/bcyax173?NoticeNumber=136",
       "type": "single",
-      "id": 68
+      "id": 68,
+      "localSrc": "/assets/photo/local/68.jpg"
     },
     {
       "era": "FGC",
@@ -799,7 +846,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/z1wj56wm?NoticeNumber=135",
       "type": "single",
-      "id": 69
+      "id": 69,
+      "localSrc": "/assets/photo/local/69.jpg"
     },
     {
       "era": "EXPERGO",
@@ -809,7 +857,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/y64m5o75?NoticeNumber=216",
       "type": "single",
-      "id": 70
+      "id": 70,
+      "localSrc": "/assets/photo/local/70.jpg"
     },
     {
       "era": "EXPERGO",
@@ -819,7 +868,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/arifqsn8?NoticeNumber=215",
       "type": "single",
-      "id": 71
+      "id": 71,
+      "localSrc": "/assets/photo/local/71.jpg"
     },
     {
       "era": "EXPERGO",
@@ -829,7 +879,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/0vg27yvo?NoticeNumber=214",
       "type": "single",
-      "id": 72
+      "id": 72,
+      "localSrc": "/assets/photo/local/72.jpg"
     },
     {
       "era": "EXPERGO",
@@ -839,7 +890,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/9nxp0n12?NoticeNumber=213",
       "type": "single",
-      "id": 73
+      "id": 73,
+      "localSrc": "/assets/photo/local/73.jpg"
     },
     {
       "era": "EXPERGO",
@@ -849,7 +901,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/tn8o4eoy?NoticeNumber=212",
       "type": "single",
-      "id": 74
+      "id": 74,
+      "localSrc": "/assets/photo/local/74.jpg"
     },
     {
       "era": "EXPERGO",
@@ -859,7 +912,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/fdkvrjsh?NoticeNumber=211",
       "type": "single",
-      "id": 75
+      "id": 75,
+      "localSrc": "/assets/photo/local/75.jpg"
     },
     {
       "era": "PARTY O'CLOCK",
@@ -869,7 +923,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/fn6903ur?NoticeNumber=281",
       "type": "single",
-      "id": 76
+      "id": 76,
+      "localSrc": "/assets/photo/local/76.jpg"
     },
     {
       "era": "PARTY O'CLOCK",
@@ -879,7 +934,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/tdyxvn84?NoticeNumber=280",
       "type": "single",
-      "id": 77
+      "id": 77,
+      "localSrc": "/assets/photo/local/77.jpg"
     },
     {
       "era": "PARTY O'CLOCK",
@@ -889,7 +945,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/exejahoz?NoticeNumber=279",
       "type": "single",
-      "id": 78
+      "id": 78,
+      "localSrc": "/assets/photo/local/78.jpg"
     },
     {
       "era": "FE3O4:STICK OUT",
@@ -899,7 +956,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/9w5auc6v?NoticeNumber=376",
       "type": "single",
-      "id": 79
+      "id": 79,
+      "localSrc": "/assets/photo/local/79.jpg"
     },
     {
       "era": "FE3O4:STICK OUT",
@@ -909,7 +967,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/g42u018b?NoticeNumber=375",
       "type": "single",
-      "id": 80
+      "id": 80,
+      "localSrc": "/assets/photo/local/80.jpg"
     },
     {
       "era": "FE3O4:STICK OUT",
@@ -919,7 +978,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/pof1kuyt?NoticeNumber=374",
       "type": "single",
-      "id": 81
+      "id": 81,
+      "localSrc": "/assets/photo/local/81.jpg"
     },
     {
       "era": "FE3O4:STICK OUT",
@@ -929,7 +989,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/bfzs9bco?NoticeNumber=373",
       "type": "single",
-      "id": 82
+      "id": 82,
+      "localSrc": "/assets/photo/local/82.jpg"
     },
     {
       "era": "FE3O4:STICK OUT",
@@ -939,7 +1000,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/rkdokeqm?NoticeNumber=372",
       "type": "single",
-      "id": 83
+      "id": 83,
+      "localSrc": "/assets/photo/local/83.jpg"
     },
     {
       "era": "FE3O4:STICK OUT",
@@ -949,7 +1011,8 @@
       "source": "JYP Entertainment official notice",
       "sourceUrl": "https://nmixx.jype.com/notice/qi4e3vrs?NoticeNumber=371",
       "type": "single",
-      "id": 84
+      "id": 84,
+      "localSrc": "/assets/photo/local/84.jpg"
     }
   ],
   "updatedAt": "2026-12-06"
