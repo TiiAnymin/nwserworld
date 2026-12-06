@@ -34,13 +34,10 @@
       "era": "AD MARE",
       "member": "SULLYOON",
       "type": "member",
-      "title": "AD MARE · SULLYOON 官方概念照",
-      "src": "https://d1meds70430yck.cloudfront.net/artist/bbs/4cd87e0c7da54f8389560ec951d6a3ca-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27N%27%20SULLYOON%28700%29.jpg",
-      "source": "JYP Entertainment official notice",
-      "sourceUrl": "https://nmixx.jype.com/notice/7r7ije69?NoticeNumber=30",
-      "fallbackSrcs": [
-        "https://heynoona.com/wp-content/uploads/2022/08/Biodata-dan-Fakta-Sullyoon-NMIXX-2.jpeg"
-      ]
+      "title": "AD MARE · SULLYOON",
+      "src": "https://heynoona.com/wp-content/uploads/2022/08/Biodata-dan-Fakta-Sullyoon-NMIXX-2.jpeg",
+      "source": "HeyNoona",
+      "sourceUrl": "https://heynoona.com/biodata-lengkap-dan-fakta-menarik-sullyoon-nmixx/"
     },
     {
       "id": 4,
@@ -57,26 +54,20 @@
       "era": "AD MARE",
       "member": "JIWOO",
       "type": "member",
-      "title": "AD MARE · JIWOO 官方概念照",
-      "src": "https://d1meds70430yck.cloudfront.net/artist/bbs/ceef26ea642c48ebb2041f28628935ae-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20JIWOO%28700%29.jpg",
-      "source": "JYP Entertainment official notice",
-      "sourceUrl": "https://nmixx.jype.com/notice/ztbyj8m1?NoticeNumber=34",
-      "fallbackSrcs": [
-        "https://www.dreamers.id/img_editor/62339/images/Jiwoo-nmixx.jpg"
-      ]
+      "title": "AD MARE · JIWOO",
+      "src": "https://www.dreamers.id/img_editor/62339/images/Jiwoo-nmixx.jpg",
+      "source": "Dreamers.id",
+      "sourceUrl": "https://m.dreamers.id/article/103982/profil-member-nmixx-girl-group-baru-jyp-entertainment"
     },
     {
       "id": 6,
       "era": "AD MARE",
       "member": "KYUJIN",
       "type": "member",
-      "title": "AD MARE · KYUJIN 官方概念照",
-      "src": "https://d1meds70430yck.cloudfront.net/artist/bbs/4e10574cc53d4af38e281d7dd7f1c33b-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20KYUJIN%28700%29.jpg",
-      "source": "JYP Entertainment official notice",
-      "sourceUrl": "https://nmixx.jype.com/notice/qs6rf33w?NoticeNumber=35",
-      "fallbackSrcs": [
-        "https://www.wowkeren.com/display/images/photo/2022/02/09/00410445s7.jpg"
-      ]
+      "title": "AD MARE · KYUJIN",
+      "src": "https://www.wowkeren.com/display/images/photo/2022/02/09/00410445s7.jpg",
+      "source": "WowKeren",
+      "sourceUrl": "https://www.wowkeren.com/berita/tampil/00410445.html"
     },
     {
       "id": 7,
@@ -391,14 +382,14 @@
       "sourceUrl": "https://www.pttweb.cc/bbs/NMIXX/M.1704553226.A.9C2"
     },
     {
-      "id": 32,
+      "id": 31,
       "era": "FE3O4:STICK OUT",
       "member": "GROUP",
       "type": "group",
       "title": "FE3O4:STICK OUT · 全员团体照",
-      "src": "https://cdn.prod.website-files.com/614b943d8daf49fdabd97570/66cf3b68fa7cccbd526734a3_66cf3b1d0fa3376a53d8d8fa_Capture%2520d%25E2%2580%2599e%CC%81cran%25202024-08-28%2520a%CC%80%252015.54.56.png",
-      "source": "&ASIAN / JYP concept photo",
-      "sourceUrl": "https://andasian.com/nmixx-are-ever-fresh-on-ep-fe304-stick-out/",
+      "src": "https://megapx-assets.dcard.tw/images/2be57154-b63a-4552-9e91-663d05079176/1280.jpeg",
+      "source": "Dcard / concept photo set",
+      "sourceUrl": "https://www.dcard.tw/f/nmixx/p/256411146",
       "members": [
         "LILY",
         "HAEWON",
@@ -437,17 +428,21 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "era": "FE3O4:FORWARD",
       "member": "GROUP",
       "type": "group",
-      "title": "FE3O4:FORWARD · SULLYOON + BAE 单元照",
-      "src": "https://thumbnews.nateimg.co.kr/view610/news.nateimg.co.kr/orgImg/ss/2025/02/25/202582391740451241.jpg",
-      "source": "Nate / JYP concept photo",
-      "sourceUrl": "https://news.nate.com/view/20250225n20056",
+      "title": "FE3O4:FORWARD · 全员团体照",
+      "src": "https://megapx-assets.dcard.tw/images/0717c4ab-b837-4f03-8993-a0e87f045f2c/1280.jpeg",
+      "source": "Dcard / concept photo set",
+      "sourceUrl": "https://www.dcard.tw/f/entertainer/p/258288023",
       "members": [
+        "LILY",
+        "HAEWON",
         "SULLYOON",
-        "BAE"
+        "BAE",
+        "JIWOO",
+        "KYUJIN"
       ]
     },
     {
@@ -611,13 +606,10 @@
       "era": "STRANGE MUSE",
       "member": "LILY",
       "type": "member",
-      "title": "STRANGE MUSE · LILY 官方概念照",
-      "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/6e/2a7/imgUrl20261013013644037.jpg",
-      "source": "Melon Magazine · JYP official concept photo",
-      "sourceUrl": "https://www.melon.com/musicstory/informView.htm?mstorySeq=17313",
-      "fallbackSrcs": [
-        "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/3a/a19/imgUrl20261013013648521.jpg"
-      ]
+      "title": "Strange Muse · LILY",
+      "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/6e/2a/imgUrl20261013013644037.jpg",
+      "source": "Melon Magazine / JYP official photo",
+      "sourceUrl": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17313"
     },
     {
       "id": 50,
