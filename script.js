@@ -33,17 +33,12 @@ function updatePhotoCount() {
 }
 
 function filteredPhotos() {
-  return photoAssets.filter(photo => {
-    if (selectedEra !== 'ALL' && photo.era !== selectedEra) return false;
-    if (selectedMembers.size === 0) return true;
-    if (photo.member === 'GROUP') {
-      // Selecting GROUP shows every group/unit image; selecting a member also
-      // shows group/unit photos whose members array contains that member.
-      return selectedMembers.has('GROUP') ||
-        (Array.isArray(photo.members) && photo.members.some(member => selectedMembers.has(member)));
-    }
-    return selectedMembers.has(photo.member);
-  });
+  return photoAssets.filter(photo =>
+    (selectedEra === 'ALL' || photo.era === selectedEra) &&
+    (selectedMembers.size === 0 ||
+      selectedMembers.has(photo.member) ||
+      (selectedMembers.has('GROUP') && photo.member === 'GROUP'))
+  );
 }
 
 function photoSourceFor(asset) {
@@ -53,10 +48,7 @@ function photoSourceFor(asset) {
 }
 
 function photoMemberLabel(photo) {
-  if (photo.member === 'GROUP') {
-    const members = Array.isArray(photo.members) ? photo.members : [];
-    return members.length === 6 ? '多人 / 全员' : `多人 / ${members.join(' + ') || '成员组合待补'}`;
-  }
+  if (photo.member === 'GROUP') return '多人 / 团体';
   if (photo.member === 'UNASSIGNED') return photo.type === 'single' ? '单人照 · 成员待核对' : '成员待核对';
   return photo.member;
 }
