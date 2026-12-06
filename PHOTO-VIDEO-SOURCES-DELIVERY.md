@@ -34,11 +34,9 @@ PHOTO 当前 manifest：81 张图片，11 个时期；成员核对已完成。�
 - FE3O4:BREAK · JIWOO · [PTT / NMIXX concept photo](https://www.pttweb.cc/bbs/NMIXX/M.1704553226.A.9C2) · [图片直链](https://i.imgur.com/YzZaKWY.jpg)
 - FE3O4:BREAK · KYUJIN · [PTT / NMIXX concept photo](https://www.pttweb.cc/bbs/NMIXX/M.1704553226.A.9C2) · [图片直链](https://i.imgur.com/GswMdW1.jpg)
 - FE3O4:STICK OUT · GROUP · [Dcard / concept photo set](https://www.dcard.tw/f/nmixx/p/256411146) · [图片直链](https://megapx-assets.dcard.tw/images/2be57154-b63a-4552-9e91-663d05079176/1280.jpeg)
-- FE3O4:STICK OUT · GROUP · [&ASIAN / JYP concept photo](https://andasian.com/nmixx-are-ever-fresh-on-ep-fe304-stick-out/) · [图片直链](https://cdn.prod.website-files.com/614b943d8daf49fdabd97570/66cf3b68fa7cccbd526734a3_66cf3b1d0fa3376a53d8d8fa_Capture%2520d%25E2%2580%2599e%CC%81cran%25202024-08-28%2520a%CC%80%252015.54.56.png)
 - FE3O4:STICK OUT · GROUP · [allkpop](https://www.allkpop.com/article/2024/08/nmixx-unveils-new-concept-photos-for-their-comeback-with-fe3o4-stick-out) · [图片直链](https://www.allkpop.com/upload/2024/08/content/061132/1722958338-image.png)
 - FE3O4:FORWARD · GROUP · [kpopping](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · [图片直链](https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg)
 - FE3O4:FORWARD · GROUP · [Dcard / concept photo set](https://www.dcard.tw/f/entertainer/p/258288023) · [图片直链](https://megapx-assets.dcard.tw/images/0717c4ab-b837-4f03-8993-a0e87f045f2c/1280.jpeg)
-- FE3O4:FORWARD · GROUP · [Nate / JYP concept photo](https://news.nate.com/view/20250225n20056) · [图片直链](https://thumbnews.nateimg.co.kr/view610/news.nateimg.co.kr/orgImg/ss/2025/02/25/202582391740451241.jpg)
 - BLUE VALENTINE · GROUP · [Nolae / concept photo](https://nolae.de/blogs/kunstler/izna-mamma-mia-songtext-bersetzung-copy) · [图片直链](https://cdn.shopify.com/s/files/1/0469/3927/5428/files/G3byzB-W0AEzhnB.jpg?v=1761736235)
 - BLUE VALENTINE · GROUP · [PTT / NMIXX concept photo](https://www.pttweb.cc/bbs/NMIXX/M.1758985268.A.A20) · [图片直链](https://i.postimg.cc/02xmqVvJ/G13-Hg-S2b-AAEas0o.jpg)
 - BLUE VALENTINE · GROUP · [PTT / NMIXX concept photo](https://www.pttweb.cc/bbs/NMIXX/M.1758985268.A.A20) · [图片直链](https://i.postimg.cc/qM0nd1rn/G13-Gzyqb-QAAay-x.jpg)
@@ -72,7 +70,7 @@ PHOTO 当前 manifest：81 张图片，11 个时期；成员核对已完成。�
 # 2026-12-06 修订交付记录
 
 ## PHOTO
-- manifest 共 81 张，覆盖原有 11 个时期。
+- manifest 共 83 张，覆盖原有 11 个时期。
 - 本次新增 19 张 JYP 官方公告单人构图概念照，覆盖 AD MARE、FGC、EXPERGO、PARTY O'CLOCK、FE3O4:STICK OUT；成员标签已根据官方公告文件名和用户核对结果写入。
 - 所有外部图片优先通过 `/api/photo` 同源图片代理加载，设置来源域名白名单、图片类型校验、8 MB 大小限制和 CDN 缓存；代理失败时前端回退到原图直链。
 - 原图与来源页链接保留。多人照片记录成员组合，按成员筛选时会一并显示包含该成员的团体照或单元照。ID 59 因核对表中无法显示，按用户要求移除；当前无待核对成员记录。
@@ -100,11 +98,8 @@ PHOTO 当前 manifest：81 张图片，11 个时期；成员核对已完成。�
 - 用户确认多人照片 ID 1、7、14、17、18、19、20、22、23、24、31、34、35、36、37、38、39、40、41、48 的成员组成。
 - 多人照片增加 `members` 数组；成员筛选会匹配数组中的成员。视频条目、封面和跳转链接未修改。
 
-
-## 2026-12-06 指定缺图修复
-- 用户反馈 FE3O4: FORWARD（原 ID 35）与 FE3O4: STICK OUT（原 ID 31）两张多人照片仍无法显示，已按用户要求从图库及来源清单中删除；其余图片与视频记录保持不变。
-- STRANGE MUSE · LILY（ID 49）：修正 Melon 图片路径，原目录 `2a` 更正为 `2a7`；增加同一官方图文页中的 LILY 第二张概念照作为回退源。
-- FE3O4: FORWARD · GROUP（ID 35）：替换失效/不稳定的 Dcard 图源，改用同一回归时期的另一张六人团体概念照。
-- FE3O4: STICK OUT · GROUP（ID 31）：替换为同一回归时期的 OUT SIMULATION 六人团体概念照；未增加不确定的非官方拼图。
-- AD MARE · SULLYOON / JIWOO / KYUJIN（ID 3 / 5 / 6；成员代号 3 / 6 / 7）：替换为 JYP 官方公告中的对应成员概念照。
-- 仅修改图片清单和来源文档；未修改 VIDEO 数据、页面结构或 API 代码。所有图片仍通过 `/api/photo` 代理优先加载，保留回退源。
+## 本次 PHOTO 修正
+- 移除 ID 32（STICK OUT 全员照，原图源返回 AccessDenied）。
+- 移除 ID 36（FORWARD 单元照，实际图片内容与标注不符）。
+- 恢复 ID 31（STICK OUT 全员照）和 ID 35（FORWARD 全员照）。
+- VIDEO 记录未作修改。

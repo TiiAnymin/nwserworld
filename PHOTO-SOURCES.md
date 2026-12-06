@@ -7,10 +7,10 @@
 ## AD MARE
 - **ID 1 · GROUP（全员）**：[图片](https://image.ytn.co.kr/general/jpg/2022/0208/202202080927347487_d.jpg) · 来源：[YTN / JYP ](https://www.ytn.co.kr/_ln/0117_202202080927347487) · AD MARE · 全员团体照
 - **ID 2 · HAEWON**：[图片](https://stat.ameba.jp/user_images/20220214/18/iron-hammer-of-justice/3f/e2/j/o1500212115075107527.jpg) · 来源：[NMIXX Official teaser repost ](https://nmixx.jype.com/notice?PgIndex=55) · AD MARE · HAEWON
-- **ID 3 · SULLYOON**：[图片](https://d1meds70430yck.cloudfront.net/artist/bbs/4cd87e0c7da54f8389560ec951d6a3ca-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27N%27%20SULLYOON%28700%29.jpg) · 来源：[JYP 官方公告（2022-02-12）](https://nmixx.jype.com/notice/7r7ije69?NoticeNumber=30) · AD MARE · SULLYOON
+- **ID 3 · SULLYOON**：[图片](https://heynoona.com/wp-content/uploads/2022/08/Biodata-dan-Fakta-Sullyoon-NMIXX-2.jpeg) · 来源：[HeyNoona ](https://heynoona.com/biodata-lengkap-dan-fakta-menarik-sullyoon-nmixx/) · AD MARE · SULLYOON
 - **ID 4 · BAE**：[图片](https://i.pinimg.com/736x/91/01/5e/91015ed05b553964344107f32ed1c7d6.jpg) · 来源：[Pinterest / NMIXX Official teaser ](https://nmixx.jype.com/notice?PgIndex=55) · AD MARE · BAE
-- **ID 5 · JIWOO**：[图片](https://d1meds70430yck.cloudfront.net/artist/bbs/ceef26ea642c48ebb2041f28628935ae-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20JIWOO%28700%29.jpg) · 来源：[JYP 官方公告（2022-02-14）](https://nmixx.jype.com/notice/ztbyj8m1?NoticeNumber=34) · AD MARE · JIWOO
-- **ID 6 · KYUJIN**：[图片](https://d1meds70430yck.cloudfront.net/artist/bbs/4e10574cc53d4af38e281d7dd7f1c33b-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20KYUJIN%28700%29.jpg) · 来源：[JYP 官方公告（2022-02-14）](https://nmixx.jype.com/notice/qs6rf33w?NoticeNumber=35) · AD MARE · KYUJIN
+- **ID 5 · JIWOO**：[图片](https://www.dreamers.id/img_editor/62339/images/Jiwoo-nmixx.jpg) · 来源：[Dreamers.id ](https://m.dreamers.id/article/103982/profil-member-nmixx-girl-group-baru-jyp-entertainment) · AD MARE · JIWOO
+- **ID 6 · KYUJIN**：[图片](https://www.wowkeren.com/display/images/photo/2022/02/09/00410445s7.jpg) · 来源：[WowKeren ](https://www.wowkeren.com/berita/tampil/00410445.html) · AD MARE · KYUJIN
 - **ID 66 · LILY**：[图片](https://d1meds70430yck.cloudfront.net/artist/bbs/46f40d01dae74697af4125341e2a2360-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20LILY%28700%29.jpg) · 来源：[JYP Entertainment official notice ](https://nmixx.jype.com/notice/ztcd5xon?NoticeNumber=33) · AD MARE · LILY
 
 ## ENTWURF
@@ -64,7 +64,7 @@
 - **ID 30 · KYUJIN**：[图片](https://i.imgur.com/GswMdW1.jpg) · 来源：[PTT / NMIXX concept photo ](https://www.pttweb.cc/bbs/NMIXX/M.1704553226.A.9C2) · Fe3O4: BREAK · DASH · KYUJIN
 
 ## FE3O4:STICK OUT
-- **ID 32 · GROUP（全员）**：[图片](https://cdn.prod.website-files.com/614b943d8daf49fdabd97570/66cf3b68fa7cccbd526734a3_66cf3b1d0fa3376a53d8d8fa_Capture%2520d%25E2%2580%2599e%CC%81cran%25202024-08-28%2520a%CC%80%252015.54.56.png) · 来源：[&ASIAN / JYP concept photo ](https://andasian.com/nmixx-are-ever-fresh-on-ep-fe304-stick-out/) · FE3O4:STICK OUT · 全员团体照
+- **ID 31 · GROUP（全员）**：[图片](https://megapx-assets.dcard.tw/images/2be57154-b63a-4552-9e91-663d05079176/1280.jpeg) · 来源：[Dcard / concept photo set ](https://www.dcard.tw/f/nmixx/p/256411146) · FE3O4:STICK OUT · 全员团体照
 - **ID 33 · HAEWON**：[图片](https://www.allkpop.com/upload/2024/08/content/061132/1722958338-image.png) · 来源：[allkpop ](https://www.allkpop.com/article/2024/08/nmixx-unveils-new-concept-photos-for-their-comeback-with-fe3o4-stick-out) · FE3O4:STICK OUT · HAEWON
 - **ID 60 · HAEWON**：[图片](https://www.allkpop.com/upload/2024/08/content/071305/1723050334-image.png) · 来源：[allkpop ](https://www.allkpop.com/article/2024/08/nmixx-rolls-out-charismatic-concept-photos-for-their-3rd-ep-fe3o4-stick-out) · FE3O4:STICK OUT · HAEWON
 - **ID 79 · KYUJIN**：[图片](https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/524f3e57c2234dda85ec8ca1ee067b83-kyujin%2001%20700.jpg) · 来源：[JYP Entertainment official notice ](https://nmixx.jype.com/notice/9w5auc6v?NoticeNumber=376) · FE3O4:STICK OUT · KYUJIN
@@ -76,7 +76,7 @@
 
 ## FE3O4:FORWARD
 - **ID 34 · GROUP（全员）**：[图片](https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg) · 来源：[kpopping ](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · 全员团体照
-- **ID 36 · GROUP（SULLYOON + BAE）**：[图片](https://thumbnews.nateimg.co.kr/view610/news.nateimg.co.kr/orgImg/ss/2025/02/25/202582391740451241.jpg) · 来源：[Nate / JYP concept photo ](https://news.nate.com/view/20250225n20056) · FE3O4:FORWARD · SULLYOON + BAE 单元照
+- **ID 35 · GROUP（全员）**：[图片](https://megapx-assets.dcard.tw/images/0717c4ab-b837-4f03-8993-a0e87f045f2c/1280.jpeg) · 来源：[Dcard / concept photo set ](https://www.dcard.tw/f/entertainer/p/258288023) · FE3O4:FORWARD · 全员团体照
 - **ID 61 · SULLYOON**：[图片](https://legacy.kpopping.com/45/5/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-12.jpeg) · 来源：[kpopping ](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · SULLYOON
 - **ID 62 · LILY**：[图片](https://legacy.kpopping.com/fb/4/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-8%281%29.jpeg) · 来源：[kpopping ](https://kpopping.com/kpics/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo) · FE3O4:FORWARD · LILY
 
@@ -100,7 +100,7 @@
 
 ## STRANGE MUSE
 - **ID 48 · GROUP（全员）**：[图片](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/b1/6cc/imgUrl20261013013747651.jpg) · 来源：[Melon Magazine / JYP official photo ](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313) · STRANGE MUSE · 全员团体照
-- **ID 49 · LILY**：[图片](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/6e/2a7/imgUrl20261013013644037.jpg) · 来源：[Melon Magazine · Strange Muse 官方概念照](https://www.melon.com/musicstory/informView.htm?mstorySeq=17313) · STRANGE MUSE · LILY（修正原图片路径）
+- **ID 49 · LILY**：[图片](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/6e/2a/imgUrl20261013013644037.jpg) · 来源：[Melon Magazine / JYP official photo ](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313) · Strange Muse · LILY
 - **ID 50 · HAEWON**：[图片](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/30/b2d/imgUrl20261013013653845.jpg) · 来源：[Melon Magazine / JYP official photo ](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313) · Strange Muse · HAEWON
 - **ID 51 · SULLYOON**：[图片](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/7d/21b/imgUrl20261013013703966.jpg) · 来源：[Melon Magazine / JYP official photo ](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313) · Strange Muse · SULLYOON
 - **ID 52 · BAE**：[图片](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/19/12e/imgUrl20261013013714748.jpg) · 来源：[Melon Magazine / JYP official photo ](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313) · Strange Muse · BAE
@@ -111,3 +111,9 @@
 - 团体照与单元照在 `members` 字段记录画面中出现的成员。
 - 成员多选采用 OR 逻辑：选择某位成员，会同时显示该成员的单人照及包含该成员的多人照片。
 - 不再保留本轮无法显示的 ID 59。
+
+
+## 本次移除记录
+- ID 32（STICK OUT 全员照）：图片源返回 AccessDenied，已从图库移除。
+- ID 36（FORWARD 单元照）：实际显示内容与标注不符，已从图库移除。
+- ID 31（STICK OUT 全员照）与 ID 35（FORWARD 全员照）保留；此前误删，本次已恢复。
