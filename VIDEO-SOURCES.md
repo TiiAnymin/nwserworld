@@ -1,6 +1,6 @@
 # NSWERworld VIDEO 视频清单
 
-当前收录 31 条视频，范围限定为正式 MV 与 Dance Practice / Stage Practice。
+当前收录 49 条视频，范围限定为正式 MV 与 Dance Practice / Stage Practice。
 
 | 时期 | 类型 | 标题 | 播放链接 | 封面来源 | 日期 |
 |---|---|---|---|---|---|
@@ -41,3 +41,34 @@
 - 点击封面或播放链接跳转原平台。
 - YouTube 封面来自对应视频 ID；Bilibili 封面通过现有 `/api/bilibili` 接口读取。
 - 只保留 MV 与 Dance Practice / Stage Practice。
+
+## 本次新增（2026-12-06）
+只追加官方账号标题明确为 M/V、Dance Practice 或 Stage Practice 的视频；原有 31 条记录未改动。
+
+| 时期 | 类型 | 标题 | 日期 | 官方视频 |
+|---|---|---|---|---|
+| AD MARE | DANCE PRACTICE | NMIXX "占 (TANK)" Dance Practice | 2022.03.31 | [播放](https://www.youtube.com/watch?v=kY1zVcDhUSU) |
+| AD MARE | MV | NMIXX "안녕 개비! (Sung by NMIXX)" M/V | 2022.05.02 | [播放](https://www.youtube.com/watch?v=xBrrdxtyWHw) |
+| AD MARE | MV | NMIXX "스프링클 파티 (Sung by NMIXX)" M/V | 2022.05.05 | [播放](https://www.youtube.com/watch?v=0T8d3pRjmi4) |
+| ENTWURF | DANCE PRACTICE | NMIXX SEVENTEEN "아주 나이스 (VERY NICE)" Dance Practice | 2022.11.17 | [播放](https://www.youtube.com/watch?v=NPjZTfNEaLI) |
+| FE3O4:BREAK | MV | NMIXX "蜚蜚 (FEIFEI)" M/V | 2024.07.31 | [播放](https://www.youtube.com/watch?v=zrYC3LEpc6w) |
+| FE3O4:BREAK | DANCE PRACTICE | NMIXX 2023 Music Bank Global Festival Dance Practice | 2023.12.18 | [播放](https://www.youtube.com/watch?v=5hEF_epM8og) |
+| FE3O4:BREAK | DANCE PRACTICE | NMIXX "Soñar (Breaker)" Stage Practice | 2023.12.06 | [播放](https://www.youtube.com/watch?v=4_vzrcxpT4I) |
+| FE3O4:BREAK | DANCE PRACTICE | NMIXX "DASH" Stage Practice | 2024.01.17 | [播放](https://www.youtube.com/watch?v=3SW3yPR4RK0) |
+| FE3O4:BREAK | DANCE PRACTICE | NMIXX 'MIXX UNIVERSITY' Preview Video | 'Run For Roses' Dance Practice | 2023.09.24 | [播放](https://www.youtube.com/watch?v=2Pdepo2oqY4) |
+| FE3O4:BREAK | DANCE PRACTICE | NMIXX "Run For Roses" Stage Practice | 2024.01.29 | [播放](https://www.youtube.com/watch?v=Y9Qs0JnTqMc) |
+| FE3O4:BREAK | DANCE PRACTICE | NMIXX 2nd Anniversary "DASH" Dance Practice Special ver. | 2024.02.22 | [播放](https://www.youtube.com/watch?v=NcK3MoEmw3E) |
+| FE3O4:STICK OUT | DANCE PRACTICE | NMIXX "별별별 (See that?)" Stage Practice | 2024.08.22 | [播放](https://www.youtube.com/watch?v=0M7mayi0cC4) |
+| FE3O4:FORWARD | DANCE PRACTICE | NMIXX "KNOW ABOUT ME" Stage Practice | 2025.03.19 | [播放](https://www.youtube.com/watch?v=nrnx39i0FDs) |
+| BLUE VALENTINE | MV | NMIXX "TIC TIC (feat. Pabllo Vittar)" M/V | 2026.03.23 | [播放](https://www.youtube.com/watch?v=1tkjwhhYIFU) |
+| BLUE VALENTINE | DANCE PRACTICE | NMIXX "Blue Valentine" Stage Practice | 2025.10.15 | [播放](https://www.youtube.com/watch?v=YYTav1uOf-o) |
+| BLUE VALENTINE | DANCE PRACTICE | NMIXX "SPINNIN' ON IT" Stage Practice | 2025.10.07 | [播放](https://www.youtube.com/watch?v=P3oBM3jkNtE) |
+| BLUE VALENTINE | DANCE PRACTICE | NMIXX "SPINNIN' ON IT" Dance Practice (Saja Boys Ver.) | 2025.10.08 | [播放](https://www.youtube.com/watch?v=jNX6IuuTR6k) |
+| BLUE VALENTINE | MV | NMIXX Blue Valentine Core: “SPINNIN’ ON IT” | 2025.10.02 | [播放](https://www.youtube.com/watch?v=RblIsNFR1j4) |
+
+
+### 按筛选规则未收录的相关视频
+- **“Love Is Lonely”**：官方账号标题为 *Special Video*，不是 M/V 或 Dance Practice / Stage Practice，因此未放入本页。
+- **“SICKUHH”**：官方账号标题为 *Visualizer*，不是 M/V 或练习室，因此未放入本页。
+- **“SPINNIN' ON IT” Performance Video**：本次加入的是 Core 正片、Stage Practice 与 Dance Practice (Saja Boys Ver.)，不加入 Performance Video 或 Video Behind。
+- 其他 Performance Video、MV Behind、Making、Teaser、Visualizer、Special Video 均按你的筛选规则排除。

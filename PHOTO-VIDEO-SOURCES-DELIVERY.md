@@ -1,6 +1,6 @@
 # NSWERworld PHOTO / VIDEO 图片与视频素材索引
 
-PHOTO 当前 manifest：54 张图片，11 个时期。图片以原站/公开媒体图片 URL 直显，不把团体图标注为单人照。
+PHOTO 当前 manifest：84 张图片，11 个时期。图片优先通过本站同源 `/api/photo` 代理加载，失败时回退原图直链。
 
 ## PHOTO 图片来源
 - AD MARE · GROUP · [YTN / JYP](https://www.ytn.co.kr/_ln/0117_202202080927347487) · [图片直链](https://image.ytn.co.kr/general/jpg/2022/0208/202202080927347487_d.jpg)
@@ -63,3 +63,32 @@ PHOTO 当前 manifest：54 张图片，11 个时期。图片以原站/公开媒�
 - 有官方 YouTube ID 的条目优先跳转 JYP 官方 YouTube；Bilibili BVID 条目直接跳转对应 B 站视频。
 - YouTube 封面使用 i.ytimg.com 官方缩略图；Bilibili 封面由 /api/bilibili 读取原视频 pic 字段。
 - 视频不再自动嵌入播放器，卡片封面可见，点击后跳转原平台。
+
+
+---
+
+---
+
+# 2026-12-06 修订交付记录
+
+## PHOTO
+- manifest 共 84 张，覆盖原有 11 个时期。
+- 本次新增 19 张 JYP 官方公告单人构图概念照，覆盖 AD MARE、FGC、EXPERGO、PARTY O'CLOCK、FE3O4:STICK OUT。
+- 所有外部图片优先通过 `/api/photo` 同源图片代理加载，设置来源域名白名单、图片类型校验、8 MB 大小限制和 CDN 缓存；代理失败时前端回退到原图直链。
+- 原图与来源页链接保留。30 张暂未分配具体成员标签的照片继续标记为“成员待核对”，详见 `PHOTO-REVIEW-QUEUE.md`。
+
+## VIDEO
+- 原有 31 条视频记录保持原样，本次只追加 18 条，合计 49 条。
+- 新增包含 TANK Dance Practice、Run For Roses Dance Practice / Stage Practice、Soñar Stage Practice、DASH Stage Practice / 2nd Anniversary Dance Practice、See that? Stage Practice、KNOW ABOUT ME Stage Practice、Blue Valentine Stage Practice、SPINNIN' ON IT Stage Practice / Dance Practice，以及 FEIFEI、TIC TIC、Hello Gabby、Sprinkle Party、SPINNIN’ ON IT Core 等官方 MV。
+- 另补充官方频道的 VERY NICE 舞蹈练习和 Music Bank Global Festival Dance Practice。
+- 未将 Love Is Lonely Special Video、SICKUHH Visualizer、Performance Video、MV Behind、Making、Teaser 加入视频区。
+
+## API 部署
+- Vercel 新增 `api/photo.js`。
+- 腾讯云 EdgeOne 新增 `edge-functions/api/photo.js`。
+- 使用 Vercel 时上传 `api/photo.js`；使用 EdgeOne 时上传 `edge-functions/api/photo.js`。两者均提供 `/api/photo?url=...`。
+
+## 验证范围
+- 已完成 JSON 解析、JavaScript 语法检查、文件路径检查和视频 ID 去重检查。
+- 当前工作容器无法访问上游图片 CDN，因此没有对全部远端图源做真实 HTTP 下载验证；部署后图片代理才能完成实际的上游抓取和缓存。
+- 若原始发布方删除图片或其 CDN 永久失效，代理无法恢复已被源站删除的文件；这类条目会回退到原图直链并保留来源页。

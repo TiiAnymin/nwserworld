@@ -1,6 +1,6 @@
 # NSWERworld PHOTO 图片来源清单
 
-当前 manifest 收录 65 张图片，覆盖 11 个时期。图片由原始图片源加载，来源页面保留在每条记录中。
+当前 manifest 收录 84 张图片，覆盖 11 个时期；本次新增 19 张 JYP 官方公告单人构图照片，成员标签暂列待核对。图片优先通过本站 `/api/photo` 同源代理加载并缓存；代理失败时回退原图直链，来源页面保留在每条记录中。
 成员标注规则：来源明确标注成员的照片按成员分类；来源未明确成员的单人照片标记为“UNASSIGNED / 成员待核对”，不猜测姓名。
 
 ## AD MARE
@@ -89,3 +89,25 @@
 - BAE：[Strange Muse · BAE](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/19/12e/imgUrl20261013013714748.jpg) · 来源：[Melon Magazine / JYP official photo](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313)
 - JIWOO：[Strange Muse · JIWOO](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/eb/b24/imgUrl20261013013726890.jpg) · 来源：[Melon Magazine / JYP official photo](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313)
 - KYUJIN：[Strange Muse · KYUJIN](https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/f0/a12/imgUrl20261013013737739.jpg) · 来源：[Melon Magazine / JYP official photo](https://www.melon.com/musicstory/inform.htm?mstorySeq=17313)
+
+## 本次新增：JYP 官方公告个人概念照（2026-12-06）
+以下 19 张新增照片来自 JYP 官方公告页，均为单人构图；为避免仅凭照片判断现实人物身份，统一保留为“成员待核对”。
+- **AD MARE · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/46f40d01dae74697af4125341e2a2360-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20LILY%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/ztcd5xon?NoticeNumber=33)
+- **FGC · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/80a00e7af15842028e6f9dec94840e9a-1_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%B5_teaser%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/h4eqc8dw?NoticeNumber=138)
+- **FGC · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/33ead065685d4e679bfa12f4a64602b9-1_%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AE_teaser%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/bcyax173?NoticeNumber=136)
+- **FGC · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/d3d1a9dbfdf748ee860e0be8522bb1dc-1_%E1%84%80%E1%85%B2%E1%84%8C%E1%85%B5%E1%86%AB_teaser%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/z1wj56wm?NoticeNumber=135)
+- **EXPERGO · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/d757b1356f7445209ffa3cef343fe2a3-%E1%84%80%E1%85%B21.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/y64m5o75?NoticeNumber=216)
+- **EXPERGO · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/2705238fa50d4fe2941bf8e85cb8f9b6-%E1%84%8C%E1%85%B51.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/arifqsn8?NoticeNumber=215)
+- **EXPERGO · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/49241a3ee22f45f39c23e7469090173a-%E1%84%87%E1%85%A21.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/0vg27yvo?NoticeNumber=214)
+- **EXPERGO · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/b1ae2b779d9f409e8d67752e6f5615dc-%E1%84%89%E1%85%A5%E1%86%AF1.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/9nxp0n12?NoticeNumber=213)
+- **EXPERGO · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/aae22440073e4d589e01e2bcf9cadd00-%E1%84%92%E1%85%A21.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/tn8o4eoy?NoticeNumber=212)
+- **EXPERGO · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/1f4a81b8792341438714bab9348da007-%E1%84%85%E1%85%B5%E1%86%AF1.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/fdkvrjsh?NoticeNumber=211)
+- **PARTY O'CLOCK · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/a08b89487f7b4f82a52f4cb8092cddaf-11%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/fn6903ur?NoticeNumber=281)
+- **PARTY O'CLOCK · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/615ea44792c346bb8fb9c811d96ba51a-9%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/tdyxvn84?NoticeNumber=280)
+- **PARTY O'CLOCK · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/df2d7e397328499a9472bd7e8f59b9af-7%28700%29.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/exejahoz?NoticeNumber=279)
+- **FE3O4:STICK OUT · 单人照（成员待核对）**：[原图](https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/524f3e57c2234dda85ec8ca1ee067b83-kyujin%2001%20700.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/9w5auc6v?NoticeNumber=376)
+- **FE3O4:STICK OUT · 单人照（成员待核对）**：[原图](https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/921de170c73a4c0a819936685807ea60-jiwoo%2001%20700.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/g42u018b?NoticeNumber=375)
+- **FE3O4:STICK OUT · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/9911b400516248b9856cf318cb249b27-bae%2001%20700.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/pof1kuyt?NoticeNumber=374)
+- **FE3O4:STICK OUT · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/48c4781ad68541d3bb09993c657d07ca-sullyoon%2001%20700.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/bfzs9bco?NoticeNumber=373)
+- **FE3O4:STICK OUT · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/c3f1710238044e16b3107afcc7dcb118-haewon%2001%20700.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/rkdokeqm?NoticeNumber=372)
+- **FE3O4:STICK OUT · 单人照（成员待核对）**：[原图](https://d1meds70430yck.cloudfront.net/artist/bbs/fcd63513214a48769f1b5fdb7f8652c1-lily%2001%20700.jpg) · [JYP 公告来源](https://nmixx.jype.com/notice/qi4e3vrs?NoticeNumber=371)
