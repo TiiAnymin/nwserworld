@@ -72,10 +72,8 @@ function photoImageCandidates(photo) {
   const candidates = [];
   sources.forEach(source => {
     if (/^https?:\/\//i.test(source)) {
-      // Try the original image URL first. Some CDNs reject server-side proxy requests
-      // but allow a normal browser image request. If it fails, fall back to our relay.
-      candidates.push(source);
       candidates.push(photoProxyUrl(source));
+      candidates.push(source);
     } else {
       candidates.push(source);
     }
@@ -84,8 +82,6 @@ function photoImageCandidates(photo) {
 }
 
 function attachPhotoImageFallback(img, photo) {
-  // Avoid sending the NSWERworld page URL as a hotlink referrer to external image CDNs.
-  img.referrerPolicy = 'no-referrer';
   const candidates = photoImageCandidates(photo);
   let index = 0;
   img.addEventListener('error', () => {
