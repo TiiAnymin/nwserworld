@@ -5,15 +5,15 @@
 ## 当前内容
 
 ### PHOTO
-- 11 个时期，84 张图片。
-- 本次新增 19 张 JYP 官方公告单人构图概念照，新增覆盖 AD MARE、FGC、EXPERGO、PARTY O'CLOCK、FE3O4:STICK OUT；这些新图暂列“成员待核对”，不根据人脸自动标注。
+- 11 个时期，83 张图片。
+- 本次新增 19 张 JYP 官方公告单人构图概念照，覆盖 AD MARE、FGC、EXPERGO、PARTY O'CLOCK、FE3O4:STICK OUT；成员标签已按官方公告文件名核对。
 - 支持时期筛选、成员多选、团体/多人筛选、放大查看和收藏。
 - 图片优先通过同源 `/api/photo` 代理加载，带缓存和原图直链回退；每张图保留原图与来源页链接。
-- 30 张成员标签待核对的照片继续标记为“成员待核对”，见 `PHOTO-REVIEW-QUEUE.md`。
+- 成员核对已完成：多人照片记录成员组合，成员筛选也会显示包含该成员的多人照片；ID 59 因核对表中无法显示，已按用户要求移除。
 
 ### VIDEO
 - 共 49 条正式 MV / Dance Practice / Stage Practice。
-- 原有 31 条记录保持不变；本次追加 17 条官方账号视频。
+- 原有 31 条记录保持不变；本次追加 18 条官方账号视频。
 - 排除 MV Behind、Making、Visualizer、Special Video、Performance Video、预告等非目标内容。
 - YouTube 使用对应视频 ID 封面；Bilibili 条目通过现有 `/api/bilibili` 获取封面。
 
