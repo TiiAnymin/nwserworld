@@ -39,6 +39,7 @@ function isAllowed(url) {
 }
 
 function refererFor(host) {
+  if (host === 'megapx-assets.dcard.tw') return 'https://www.dcard.tw/';
   if (host.endsWith('cloudfront.net')) return 'https://nmixx.jype.com/';
   if (host === 'pbs.twimg.com') return 'https://x.com/';
   if (host === '0.soompi.io') return 'https://www.soompi.com/';
