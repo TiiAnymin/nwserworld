@@ -1,131 +1,131 @@
 ﻿type,id,title,status,local_path,source
-PHOTO,1,AD MARE · 全员团体照,LOCAL_OK,/assets/photo/local/1.jpg,https://image.ytn.co.kr/general/jpg/2022/0208/202202080927347487_d.jpg
-PHOTO,2,AD MARE · HAEWON,LOCAL_OK,/assets/photo/local/2.jpg,https://stat.ameba.jp/user_images/20220214/18/iron-hammer-of-justice/3f/e2/j/o1500212115075107527.jpg
+PHOTO,1,AD MARE · 全员团体照,ALREADY_LOCAL,/assets/photo/local/1.jpg,https://image.ytn.co.kr/general/jpg/2022/0208/202202080927347487_d.jpg
+PHOTO,2,AD MARE · HAEWON,ALREADY_LOCAL,/assets/photo/local/2.jpg,https://stat.ameba.jp/user_images/20220214/18/iron-hammer-of-justice/3f/e2/j/o1500212115075107527.jpg
 PHOTO,3,AD MARE · SULLYOON,REMOTE_ONLY,,https://heynoona.com/wp-content/uploads/2022/08/Biodata-dan-Fakta-Sullyoon-NMIXX-2.jpeg
-PHOTO,4,AD MARE · BAE,LOCAL_OK,/assets/photo/local/4.jpg,https://i.pinimg.com/736x/91/01/5e/91015ed05b553964344107f32ed1c7d6.jpg
+PHOTO,4,AD MARE · BAE,ALREADY_LOCAL,/assets/photo/local/4.jpg,https://i.pinimg.com/736x/91/01/5e/91015ed05b553964344107f32ed1c7d6.jpg
 PHOTO,5,AD MARE · JIWOO,REMOTE_ONLY,,https://www.dreamers.id/img_editor/62339/images/Jiwoo-nmixx.jpg
 PHOTO,6,AD MARE · KYUJIN,REMOTE_ONLY,,https://www.wowkeren.com/display/images/photo/2022/02/09/00410445s7.jpg
-PHOTO,7,ENTWURF · 全员团体照,LOCAL_OK,/assets/photo/local/7.avif,https://hips.hearstapps.com/hmg-prod/images/nmixx-entwurf-2-1668109135.jpg
+PHOTO,7,ENTWURF · 全员团体照,ALREADY_LOCAL,/assets/photo/local/7.avif,https://hips.hearstapps.com/hmg-prod/images/nmixx-entwurf-2-1668109135.jpg
 PHOTO,8,ENTWURF · LILY,REMOTE_ONLY,,https://i.imgur.com/h1M8ZTg.jpg
 PHOTO,9,ENTWURF · HAEWON,REMOTE_ONLY,,https://i.imgur.com/kx6s9CL.jpg
 PHOTO,10,ENTWURF · SULLYOON,REMOTE_ONLY,,https://i.imgur.com/LqlM08n.jpg
 PHOTO,11,ENTWURF · BAE,REMOTE_ONLY,,https://i.imgur.com/hQKT1PZ.jpg
 PHOTO,12,ENTWURF · JIWOO,REMOTE_ONLY,,https://i.imgur.com/O3KPmCV.jpg
 PHOTO,13,ENTWURF · KYUJIN,REMOTE_ONLY,,https://i.imgur.com/3HxTGQd.jpg
-PHOTO,14,FGC · 全员团体照,LOCAL_OK,/assets/photo/local/14.webp,https://assets.teenvogue.com/photos/637e2a55d1278f619c233864/1%3A1/w_4380%2Ch_4380%2Cc_limit/X%2005%201446.jpg
-PHOTO,15,Funky Glitter Christmas · HAEWON,LOCAL_OK,/assets/photo/local/15.jpg,https://pbs.twimg.com/media/Fh0fVn5aAAAyASv.jpg
-PHOTO,16,Funky Glitter Christmas · SULLYOON,LOCAL_OK,/assets/photo/local/16.jpg,https://pbs.twimg.com/media/FhvJWd0acAIswDB.jpg
-PHOTO,17,EXPERGO · 全员团体照,LOCAL_OK,/assets/photo/local/17.jpg,https://0.soompi.io/wp-content/uploads/2023/02/10073616/NMIXX-1-1.jpeg
-PHOTO,18,EXPERGO · 全员团体照,LOCAL_OK,/assets/photo/local/18.jpg,https://cdn.mhns.co.kr/news/photo/202303/549138_668499_3039.jpg
-PHOTO,19,EXPERGO · 全员团体照,LOCAL_OK,/assets/photo/local/19.webp,https://www.allkpop.com/upload/2023/03/content/051134/1678034083-fqbtmviamaemkdu.jpg
-PHOTO,20,PARTY O'CLOCK · 全员团体照,LOCAL_OK,/assets/photo/local/20.webp,https://stat.ameba.jp/user_images/20230711/23/davichiwatcher2/36/9d/p/o0483049315311166483.png
-PHOTO,21,A Midsummer NMIXX's Dream · HAEWON,REMOTE_ONLY,,https://pbs.twimg.com/media/FzmrMP7WcAAeXX6.jpg
-PHOTO,22,PARTY O'CLOCK · 全员团体照,LOCAL_OK,/assets/photo/local/22.jpg,https://legacy.kpopping.com/33/4/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-2.jpeg
+PHOTO,14,FGC · 全员团体照,ALREADY_LOCAL,/assets/photo/local/14.webp,https://assets.teenvogue.com/photos/637e2a55d1278f619c233864/1%3A1/w_4380%2Ch_4380%2Cc_limit/X%2005%201446.jpg
+PHOTO,15,Funky Glitter Christmas · HAEWON,ALREADY_LOCAL,/assets/photo/local/15.jpg,https://pbs.twimg.com/media/Fh0fVn5aAAAyASv.jpg
+PHOTO,16,Funky Glitter Christmas · SULLYOON,ALREADY_LOCAL,/assets/photo/local/16.jpg,https://pbs.twimg.com/media/FhvJWd0acAIswDB.jpg
+PHOTO,17,EXPERGO · 全员团体照,ALREADY_LOCAL,/assets/photo/local/17.jpg,https://0.soompi.io/wp-content/uploads/2023/02/10073616/NMIXX-1-1.jpeg
+PHOTO,18,EXPERGO · 全员团体照,ALREADY_LOCAL,/assets/photo/local/18.jpg,https://cdn.mhns.co.kr/news/photo/202303/549138_668499_3039.jpg
+PHOTO,19,EXPERGO · 全员团体照,ALREADY_LOCAL,/assets/photo/local/19.webp,https://www.allkpop.com/upload/2023/03/content/051134/1678034083-fqbtmviamaemkdu.jpg
+PHOTO,20,PARTY O'CLOCK · 全员团体照,ALREADY_LOCAL,/assets/photo/local/20.webp,https://stat.ameba.jp/user_images/20230711/23/davichiwatcher2/36/9d/p/o0483049315311166483.png
+PHOTO,21,A Midsummer NMIXX's Dream · HAEWON,LOCAL_OK,/assets/photo/local/21.jpg,https://pbs.twimg.com/media/FzmrMP7WcAAeXX6.jpg
+PHOTO,22,PARTY O'CLOCK · 全员团体照,ALREADY_LOCAL,/assets/photo/local/22.jpg,https://legacy.kpopping.com/33/4/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-2.jpeg
 PHOTO,23,FE3O4:BREAK · 全员团体照,REMOTE_ONLY,,https://i.imgur.com/EkINAMm.jpg
-PHOTO,24,FE3O4:BREAK · 全员团体照,LOCAL_OK,/assets/photo/local/24.jpg,https://www.mixmagazine.in.th/media/images/upload/files/000011174/1704356385_1704344166_Music%20Spotlight-194-NMIXX-1.jpg
+PHOTO,24,FE3O4:BREAK · 全员团体照,ALREADY_LOCAL,/assets/photo/local/24.jpg,https://www.mixmagazine.in.th/media/images/upload/files/000011174/1704356385_1704344166_Music%20Spotlight-194-NMIXX-1.jpg
 PHOTO,25,Fe3O4: BREAK · DASH · LILY,REMOTE_ONLY,,https://i.imgur.com/XikgLfW.jpg
 PHOTO,26,Fe3O4: BREAK · DASH · HAEWON,REMOTE_ONLY,,https://i.imgur.com/81km7jO.jpg
 PHOTO,27,Fe3O4: BREAK · DASH · SULLYOON,REMOTE_ONLY,,https://i.imgur.com/0wkl4sA.jpg
 PHOTO,28,Fe3O4: BREAK · DASH · BAE,REMOTE_ONLY,,https://i.imgur.com/tH8liti.jpg
 PHOTO,29,Fe3O4: BREAK · DASH · JIWOO,REMOTE_ONLY,,https://i.imgur.com/YzZaKWY.jpg
 PHOTO,30,Fe3O4: BREAK · DASH · KYUJIN,REMOTE_ONLY,,https://i.imgur.com/GswMdW1.jpg
-PHOTO,31,FE3O4:STICK OUT · 全员团体照,LOCAL_OK,/assets/photo/local/31.jpg,https://megapx-assets.dcard.tw/images/2be57154-b63a-4552-9e91-663d05079176/1280.jpeg
-PHOTO,33,FE3O4:STICK OUT · HAEWON,LOCAL_OK,/assets/photo/local/33.webp,https://www.allkpop.com/upload/2024/08/content/061132/1722958338-image.png
-PHOTO,34,FE3O4:FORWARD · 全员团体照,LOCAL_OK,/assets/photo/local/34.jpg,https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg
-PHOTO,35,FE3O4:FORWARD · 全员团体照,LOCAL_OK,/assets/photo/local/35.jpg,https://megapx-assets.dcard.tw/images/0717c4ab-b837-4f03-8993-a0e87f045f2c/1280.jpeg
-PHOTO,37,BLUE VALENTINE · 全员团体照,LOCAL_OK,/assets/photo/local/37.avif,https://cdn.shopify.com/s/files/1/0469/3927/5428/files/G3byzB-W0AEzhnB.jpg?v=1761736235
-PHOTO,38,BLUE VALENTINE · LILY + KYUJIN 单元照,LOCAL_OK,/assets/photo/local/38.jpg,https://i.postimg.cc/02xmqVvJ/G13-Hg-S2b-AAEas0o.jpg
-PHOTO,39,BLUE VALENTINE · HAEWON + JIWOO 单元照,LOCAL_OK,/assets/photo/local/39.jpg,https://i.postimg.cc/qM0nd1rn/G13-Gzyqb-QAAay-x.jpg
-PHOTO,40,BLUE VALENTINE · SULLYOON + BAE 单元照,LOCAL_OK,/assets/photo/local/40.jpg,https://i.postimg.cc/mrc1SqYq/G13-ITn-ao-AAPIy-O.jpg
-PHOTO,41,HEAVY SERENADE · 全员团体照,LOCAL_OK,/assets/photo/local/41.png,https://mystarroom-public-cdn.makestar.com/public/image/product/P_10560_NMIXX_21_Banner_sub.png_2026-05-12_165103119971.png
-PHOTO,42,Heavy Serenade · LILY,LOCAL_OK,/assets/photo/local/42.jpg,https://i.postimg.cc/HLf01Qwc/HGm-Qdcxa-QAAYCXq.jpg
-PHOTO,43,Heavy Serenade · HAEWON,LOCAL_OK,/assets/photo/local/43.jpg,https://i.postimg.cc/N0W8v162/HGm-Qp-Bma-QAAZ6KE.jpg
-PHOTO,44,Heavy Serenade · SULLYOON,LOCAL_OK,/assets/photo/local/44.jpg,https://i.postimg.cc/ZnmrC4sX/HGm-Qw9Bb-MAAK2F1.jpg
-PHOTO,45,Heavy Serenade · BAE,LOCAL_OK,/assets/photo/local/45.jpg,https://i.postimg.cc/t44N3RRg/HGm-RLjibs-AAHe-Hl.jpg
-PHOTO,46,Heavy Serenade · JIWOO,LOCAL_OK,/assets/photo/local/46.jpg,https://i.postimg.cc/Mp3bdkXH/HGm-RQ-8bc-AEZ-c-T.jpg
-PHOTO,47,Heavy Serenade · KYUJIN,LOCAL_OK,/assets/photo/local/47.jpg,https://i.postimg.cc/qvDXjfgm/HGm-RVsea4AAmo-NA.jpg
-PHOTO,48,STRANGE MUSE · 全员团体照,LOCAL_OK,/assets/photo/local/48.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/b1/6cc/imgUrl20261013013747651.jpg
+PHOTO,31,FE3O4:STICK OUT · 全员团体照,ALREADY_LOCAL,/assets/photo/local/31.jpg,https://megapx-assets.dcard.tw/images/2be57154-b63a-4552-9e91-663d05079176/1280.jpeg
+PHOTO,33,FE3O4:STICK OUT · HAEWON,ALREADY_LOCAL,/assets/photo/local/33.webp,https://www.allkpop.com/upload/2024/08/content/061132/1722958338-image.png
+PHOTO,34,FE3O4:FORWARD · 全员团体照,ALREADY_LOCAL,/assets/photo/local/34.jpg,https://legacy.kpopping.com/81/0/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-1%282%29.jpeg
+PHOTO,35,FE3O4:FORWARD · 全员团体照,ALREADY_LOCAL,/assets/photo/local/35.jpg,https://megapx-assets.dcard.tw/images/0717c4ab-b837-4f03-8993-a0e87f045f2c/1280.jpeg
+PHOTO,37,BLUE VALENTINE · 全员团体照,ALREADY_LOCAL,/assets/photo/local/37.avif,https://cdn.shopify.com/s/files/1/0469/3927/5428/files/G3byzB-W0AEzhnB.jpg?v=1761736235
+PHOTO,38,BLUE VALENTINE · LILY + KYUJIN 单元照,ALREADY_LOCAL,/assets/photo/local/38.jpg,https://i.postimg.cc/02xmqVvJ/G13-Hg-S2b-AAEas0o.jpg
+PHOTO,39,BLUE VALENTINE · HAEWON + JIWOO 单元照,ALREADY_LOCAL,/assets/photo/local/39.jpg,https://i.postimg.cc/qM0nd1rn/G13-Gzyqb-QAAay-x.jpg
+PHOTO,40,BLUE VALENTINE · SULLYOON + BAE 单元照,ALREADY_LOCAL,/assets/photo/local/40.jpg,https://i.postimg.cc/mrc1SqYq/G13-ITn-ao-AAPIy-O.jpg
+PHOTO,41,HEAVY SERENADE · 全员团体照,ALREADY_LOCAL,/assets/photo/local/41.png,https://mystarroom-public-cdn.makestar.com/public/image/product/P_10560_NMIXX_21_Banner_sub.png_2026-05-12_165103119971.png
+PHOTO,42,Heavy Serenade · LILY,ALREADY_LOCAL,/assets/photo/local/42.jpg,https://i.postimg.cc/HLf01Qwc/HGm-Qdcxa-QAAYCXq.jpg
+PHOTO,43,Heavy Serenade · HAEWON,ALREADY_LOCAL,/assets/photo/local/43.jpg,https://i.postimg.cc/N0W8v162/HGm-Qp-Bma-QAAZ6KE.jpg
+PHOTO,44,Heavy Serenade · SULLYOON,ALREADY_LOCAL,/assets/photo/local/44.jpg,https://i.postimg.cc/ZnmrC4sX/HGm-Qw9Bb-MAAK2F1.jpg
+PHOTO,45,Heavy Serenade · BAE,ALREADY_LOCAL,/assets/photo/local/45.jpg,https://i.postimg.cc/t44N3RRg/HGm-RLjibs-AAHe-Hl.jpg
+PHOTO,46,Heavy Serenade · JIWOO,ALREADY_LOCAL,/assets/photo/local/46.jpg,https://i.postimg.cc/Mp3bdkXH/HGm-RQ-8bc-AEZ-c-T.jpg
+PHOTO,47,Heavy Serenade · KYUJIN,ALREADY_LOCAL,/assets/photo/local/47.jpg,https://i.postimg.cc/qvDXjfgm/HGm-RVsea4AAmo-NA.jpg
+PHOTO,48,STRANGE MUSE · 全员团体照,ALREADY_LOCAL,/assets/photo/local/48.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/b1/6cc/imgUrl20261013013747651.jpg
 PHOTO,49,Strange Muse · LILY,REMOTE_ONLY,,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/6e/2a/imgUrl20261013013644037.jpg
-PHOTO,50,Strange Muse · HAEWON,LOCAL_OK,/assets/photo/local/50.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/30/b2d/imgUrl20261013013653845.jpg
-PHOTO,51,Strange Muse · SULLYOON,LOCAL_OK,/assets/photo/local/51.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/7d/21b/imgUrl20261013013703966.jpg
-PHOTO,52,Strange Muse · BAE,LOCAL_OK,/assets/photo/local/52.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/19/12e/imgUrl20261013013714748.jpg
-PHOTO,53,Strange Muse · JIWOO,LOCAL_OK,/assets/photo/local/53.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/eb/b24/imgUrl20261013013726890.jpg
-PHOTO,54,Strange Muse · KYUJIN,LOCAL_OK,/assets/photo/local/54.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/f0/a12/imgUrl20261013013737739.jpg
-PHOTO,55,EXPERGO · BAE,LOCAL_OK,/assets/photo/local/55.png,https://dispatch.cdnser.be/cms-content/uploads/2023/03/07/ba824f59-8bfe-433f-bfe4-a452d3524132.png
-PHOTO,56,PARTY O'CLOCK · BAE,LOCAL_OK,/assets/photo/local/56.jpg,https://legacy.kpopping.com/41/2/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-7%281%29.jpeg
-PHOTO,57,PARTY O'CLOCK · HAEWON,LOCAL_OK,/assets/photo/local/57.jpg,https://legacy.kpopping.com/d4/1/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-5%282%29.jpeg
-PHOTO,58,PARTY O'CLOCK · JIWOO,LOCAL_OK,/assets/photo/local/58.jpg,https://dispatch.cdnser.be/cms-content/uploads/2023/06/29/ac93d08d-5785-4039-a7c1-a8928d4865a2.jpeg
-PHOTO,60,FE3O4:STICK OUT · HAEWON,LOCAL_OK,/assets/photo/local/60.webp,https://www.allkpop.com/upload/2024/08/content/071305/1723050334-image.png
-PHOTO,61,FE3O4:FORWARD · SULLYOON,LOCAL_OK,/assets/photo/local/61.jpg,https://legacy.kpopping.com/45/5/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-12.jpeg
-PHOTO,62,FE3O4:FORWARD · LILY,LOCAL_OK,/assets/photo/local/62.jpg,https://legacy.kpopping.com/fb/4/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-8%281%29.jpeg
-PHOTO,63,BLUE VALENTINE · LILY,LOCAL_OK,/assets/photo/local/63.webp,https://www.allkpop.com/upload/2025/09/content/271515/1759000511-image.png
-PHOTO,64,BLUE VALENTINE · BAE,LOCAL_OK,/assets/photo/local/64.webp,https://www.allkpop.com/upload/2025/09/content/271511/1759000282-image.png
-PHOTO,65,BLUE VALENTINE · KYUJIN,LOCAL_OK,/assets/photo/local/65.webp,https://www.allkpop.com/upload/2025/09/content/271513/1759000430-image.png
-PHOTO,66,AD MARE · LILY,LOCAL_OK,/assets/photo/local/66.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/46f40d01dae74697af4125341e2a2360-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20LILY%28700%29.jpg
-PHOTO,67,FGC · BAE,LOCAL_OK,/assets/photo/local/67.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/80a00e7af15842028e6f9dec94840e9a-1_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%B5_teaser%28700%29.jpg
-PHOTO,68,FGC · JIWOO,LOCAL_OK,/assets/photo/local/68.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/33ead065685d4e679bfa12f4a64602b9-1_%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AE_teaser%28700%29.jpg
-PHOTO,69,FGC · KYUJIN,LOCAL_OK,/assets/photo/local/69.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/d3d1a9dbfdf748ee860e0be8522bb1dc-1_%E1%84%80%E1%85%B2%E1%84%8C%E1%85%B5%E1%86%AB_teaser%28700%29.jpg
-PHOTO,70,EXPERGO · KYUJIN,LOCAL_OK,/assets/photo/local/70.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/d757b1356f7445209ffa3cef343fe2a3-%E1%84%80%E1%85%B21.jpg
-PHOTO,71,EXPERGO · JIWOO,LOCAL_OK,/assets/photo/local/71.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/2705238fa50d4fe2941bf8e85cb8f9b6-%E1%84%8C%E1%85%B51.jpg
-PHOTO,72,EXPERGO · BAE,LOCAL_OK,/assets/photo/local/72.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/49241a3ee22f45f39c23e7469090173a-%E1%84%87%E1%85%A21.jpg
-PHOTO,73,EXPERGO · SULLYOON,LOCAL_OK,/assets/photo/local/73.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/b1ae2b779d9f409e8d67752e6f5615dc-%E1%84%89%E1%85%A5%E1%86%AF1.jpg
-PHOTO,74,EXPERGO · HAEWON,LOCAL_OK,/assets/photo/local/74.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/aae22440073e4d589e01e2bcf9cadd00-%E1%84%92%E1%85%A21.jpg
-PHOTO,75,EXPERGO · LILY,LOCAL_OK,/assets/photo/local/75.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/1f4a81b8792341438714bab9348da007-%E1%84%85%E1%85%B5%E1%86%AF1.jpg
-PHOTO,76,PARTY O'CLOCK · KYUJIN,LOCAL_OK,/assets/photo/local/76.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/a08b89487f7b4f82a52f4cb8092cddaf-11%28700%29.jpg
-PHOTO,77,PARTY O'CLOCK · JIWOO,LOCAL_OK,/assets/photo/local/77.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/615ea44792c346bb8fb9c811d96ba51a-9%28700%29.jpg
-PHOTO,78,PARTY O'CLOCK · BAE,LOCAL_OK,/assets/photo/local/78.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/df2d7e397328499a9472bd7e8f59b9af-7%28700%29.jpg
-PHOTO,79,FE3O4:STICK OUT · KYUJIN,LOCAL_OK,/assets/photo/local/79.jpg,https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/524f3e57c2234dda85ec8ca1ee067b83-kyujin%2001%20700.jpg
-PHOTO,80,FE3O4:STICK OUT · JIWOO,LOCAL_OK,/assets/photo/local/80.jpg,https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/921de170c73a4c0a819936685807ea60-jiwoo%2001%20700.jpg
-PHOTO,81,FE3O4:STICK OUT · BAE,LOCAL_OK,/assets/photo/local/81.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/9911b400516248b9856cf318cb249b27-bae%2001%20700.jpg
-PHOTO,82,FE3O4:STICK OUT · SULLYOON,LOCAL_OK,/assets/photo/local/82.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/48c4781ad68541d3bb09993c657d07ca-sullyoon%2001%20700.jpg
-PHOTO,83,FE3O4:STICK OUT · HAEWON,LOCAL_OK,/assets/photo/local/83.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/c3f1710238044e16b3107afcc7dcb118-haewon%2001%20700.jpg
-PHOTO,84,FE3O4:STICK OUT · LILY,LOCAL_OK,/assets/photo/local/84.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/fcd63513214a48769f1b5fdb7f8652c1-lily%2001%20700.jpg
-VIDEO,3GWscde8rM8,"NMIXX ""O.O"" M/V",LOCAL_OK,/assets/video/covers/3GWscde8rM8.jpg,https://i.ytimg.com/vi/3GWscde8rM8/hqdefault.jpg | https://i.ytimg.com/vi/3GWscde8rM8/maxresdefault.jpg | https://i.ytimg.com/vi/3GWscde8rM8/sddefault.jpg
-VIDEO,DJYYqCl7emc,"NMIXX ""O.O"" Dance Practice",LOCAL_OK,/assets/video/covers/DJYYqCl7emc.jpg,https://i.ytimg.com/vi/DJYYqCl7emc/hqdefault.jpg | https://i.ytimg.com/vi/DJYYqCl7emc/maxresdefault.jpg | https://i.ytimg.com/vi/DJYYqCl7emc/sddefault.jpg
-VIDEO,JNqluYsjzac,"NMIXX ""DICE"" Dance Practice",LOCAL_OK,/assets/video/covers/JNqluYsjzac.jpg,https://i.ytimg.com/vi/JNqluYsjzac/hqdefault.jpg | https://i.ytimg.com/vi/JNqluYsjzac/maxresdefault.jpg | https://i.ytimg.com/vi/JNqluYsjzac/sddefault.jpg
-VIDEO,kL5KKjKWUzY,"NMIXX ""DICE"" Dance Practice (Moving ver.)",LOCAL_OK,/assets/video/covers/kL5KKjKWUzY.jpg,https://i.ytimg.com/vi/kL5KKjKWUzY/hqdefault.jpg | https://i.ytimg.com/vi/kL5KKjKWUzY/maxresdefault.jpg | https://i.ytimg.com/vi/kL5KKjKWUzY/sddefault.jpg
-VIDEO,BV1Kd4y1t7TK,"NMIXX ""Funky Glitter Christmas"" M/V",REMOTE_FALLBACK,,
-VIDEO,BV1b24y147Zn,"NMIXX ""Young, Dumb, Stupid"" M/V",REMOTE_FALLBACK,,
-VIDEO,EDnwWcFpObo,"NMIXX ""Love Me Like This"" M/V",LOCAL_OK,/assets/video/covers/EDnwWcFpObo.jpg,https://i.ytimg.com/vi/EDnwWcFpObo/hqdefault.jpg | https://i.ytimg.com/vi/EDnwWcFpObo/maxresdefault.jpg | https://i.ytimg.com/vi/EDnwWcFpObo/sddefault.jpg
-VIDEO,X28uGaImYNs,"NMIXX ""Love Me Like This"" Dance Practice",LOCAL_OK,/assets/video/covers/X28uGaImYNs.jpg,https://i.ytimg.com/vi/X28uGaImYNs/hqdefault.jpg | https://i.ytimg.com/vi/X28uGaImYNs/maxresdefault.jpg | https://i.ytimg.com/vi/X28uGaImYNs/sddefault.jpg
-VIDEO,JiyfmTqDvjg,"NMIXX ""Young, Dumb, Stupid"" Stage Practice",LOCAL_OK,/assets/video/covers/JiyfmTqDvjg.jpg,https://i.ytimg.com/vi/JiyfmTqDvjg/hqdefault.jpg | https://i.ytimg.com/vi/JiyfmTqDvjg/maxresdefault.jpg | https://i.ytimg.com/vi/JiyfmTqDvjg/sddefault.jpg
-VIDEO,BV1fF41197QQ,"NMIXX ""Roller Coaster"" M/V",REMOTE_FALLBACK,,
-VIDEO,zysUFs8q7JY,"NMIXX ""Roller Coaster"" Stage Practice",LOCAL_OK,/assets/video/covers/zysUFs8q7JY.jpg,https://i.ytimg.com/vi/zysUFs8q7JY/hqdefault.jpg | https://i.ytimg.com/vi/zysUFs8q7JY/maxresdefault.jpg | https://i.ytimg.com/vi/zysUFs8q7JY/sddefault.jpg
-VIDEO,BV1994y1B7K1,"NMIXX ""Party O’Clock"" Stage Practice",REMOTE_FALLBACK,,
-VIDEO,BV1Ug4y1f7pk,"NMIXX ""Soñar (Breaker)"" M/V",REMOTE_FALLBACK,,
-VIDEO,BV1wa4y127nK,"NMIXX ""DASH"" M/V",REMOTE_FALLBACK,,
-VIDEO,BV1vb4y1P7Rk,"NMIXX ""DASH"" Dance Practice",REMOTE_FALLBACK,,
-VIDEO,YI8Vhs5d4_8,"NMIXX ""별별별 (See that?)"" Dance Practice",LOCAL_OK,/assets/video/covers/YI8Vhs5d4_8.jpg,https://i.ytimg.com/vi/YI8Vhs5d4_8/hqdefault.jpg | https://i.ytimg.com/vi/YI8Vhs5d4_8/maxresdefault.jpg | https://i.ytimg.com/vi/YI8Vhs5d4_8/sddefault.jpg
-VIDEO,H7XqQJeHBPk,"NMIXX ""High Horse"" Dance Practice (Moving ver.)",LOCAL_OK,/assets/video/covers/H7XqQJeHBPk.jpg,https://i.ytimg.com/vi/H7XqQJeHBPk/hqdefault.jpg | https://i.ytimg.com/vi/H7XqQJeHBPk/maxresdefault.jpg | https://i.ytimg.com/vi/H7XqQJeHBPk/sddefault.jpg
-VIDEO,aFrQIJ5cbRc,"NMIXX ""KNOW ABOUT ME"" M/V",LOCAL_OK,/assets/video/covers/aFrQIJ5cbRc.jpg,https://i.ytimg.com/vi/aFrQIJ5cbRc/hqdefault.jpg | https://i.ytimg.com/vi/aFrQIJ5cbRc/maxresdefault.jpg | https://i.ytimg.com/vi/aFrQIJ5cbRc/sddefault.jpg
-VIDEO,RBJvu2AEkHA,"NMIXX ""KNOW ABOUT ME"" Dance Practice",LOCAL_OK,/assets/video/covers/RBJvu2AEkHA.jpg,https://i.ytimg.com/vi/RBJvu2AEkHA/hqdefault.jpg | https://i.ytimg.com/vi/RBJvu2AEkHA/maxresdefault.jpg | https://i.ytimg.com/vi/RBJvu2AEkHA/sddefault.jpg
-VIDEO,EmeW6li6bbo,"NMIXX ""Blue Valentine"" M/V",LOCAL_OK,/assets/video/covers/EmeW6li6bbo.jpg,https://i.ytimg.com/vi/EmeW6li6bbo/hqdefault.jpg | https://i.ytimg.com/vi/EmeW6li6bbo/maxresdefault.jpg | https://i.ytimg.com/vi/EmeW6li6bbo/sddefault.jpg
-VIDEO,BV1Dm4izgERd,"NMIXX ""Blue Valentine"" Dance Practice (Blue Character Ver.)",REMOTE_FALLBACK,,
-VIDEO,BV1zY9rBJEBb,"NMIXX ""Crescendo"" M/V",REMOTE_FALLBACK,,
-VIDEO,BV1dSRMBpELJ,"NMIXX ""Crescendo"" Dance Practice",REMOTE_FALLBACK,,
-VIDEO,BV1rL5S6jE4W,"NMIXX ""Heavy Serenade"" Dance Practice (Romance Serenade Ver.)",REMOTE_FALLBACK,,
-VIDEO,BV1Ben76vEwK,"NMIXX ""긴 소원 (Birthday Wish)"" M/V",REMOTE_FALLBACK,,
-VIDEO,BV1eGnv6CEaD,"NMIXX ""긴 소원 (Birthday Wish)"" Stage Practice",REMOTE_FALLBACK,,
-VIDEO,p1bjnyDqI9k,"NMIXX ""DICE"" M/V",LOCAL_OK,/assets/video/covers/p1bjnyDqI9k.jpg,https://i.ytimg.com/vi/p1bjnyDqI9k/hqdefault.jpg | https://i.ytimg.com/vi/p1bjnyDqI9k/maxresdefault.jpg | https://i.ytimg.com/vi/p1bjnyDqI9k/sddefault.jpg
-VIDEO,Rd2wppggYxo,"NMIXX ""Party O’Clock"" M/V",LOCAL_OK,/assets/video/covers/Rd2wppggYxo.jpg,https://i.ytimg.com/vi/Rd2wppggYxo/hqdefault.jpg | https://i.ytimg.com/vi/Rd2wppggYxo/maxresdefault.jpg | https://i.ytimg.com/vi/Rd2wppggYxo/sddefault.jpg
-VIDEO,_Q8Jskeps9w,"NMIXX ""별별별 (See that?)"" M/V",LOCAL_OK,/assets/video/covers/_Q8Jskeps9w.jpg,https://i.ytimg.com/vi/_Q8Jskeps9w/hqdefault.jpg | https://i.ytimg.com/vi/_Q8Jskeps9w/maxresdefault.jpg | https://i.ytimg.com/vi/_Q8Jskeps9w/sddefault.jpg
-VIDEO,6Ycn9qZK09I,"NMIXX ""Heavy Serenade"" M/V",LOCAL_OK,/assets/video/covers/6Ycn9qZK09I.jpg,https://i.ytimg.com/vi/6Ycn9qZK09I/hqdefault.jpg | https://i.ytimg.com/vi/6Ycn9qZK09I/maxresdefault.jpg | https://i.ytimg.com/vi/6Ycn9qZK09I/sddefault.jpg
-VIDEO,_sNvoBDAaP0,"NMIXX ""Soñar (Breaker)"" Dance Practice (Moving ver.)",LOCAL_OK,/assets/video/covers/_sNvoBDAaP0.jpg,https://i.ytimg.com/vi/_sNvoBDAaP0/hqdefault.jpg | https://i.ytimg.com/vi/_sNvoBDAaP0/maxresdefault.jpg | https://i.ytimg.com/vi/_sNvoBDAaP0/sddefault.jpg
-VIDEO,kY1zVcDhUSU,"NMIXX ""占 (TANK)"" Dance Practice",LOCAL_OK,/assets/video/covers/kY1zVcDhUSU.jpg,https://i.ytimg.com/vi/kY1zVcDhUSU/hqdefault.jpg | https://i.ytimg.com/vi/kY1zVcDhUSU/maxresdefault.jpg | https://i.ytimg.com/vi/kY1zVcDhUSU/sddefault.jpg
-VIDEO,xBrrdxtyWHw,"NMIXX ""안녕 개비! (Sung by NMIXX)"" M/V",LOCAL_OK,/assets/video/covers/xBrrdxtyWHw.jpg,https://i.ytimg.com/vi/xBrrdxtyWHw/hqdefault.jpg | https://i.ytimg.com/vi/xBrrdxtyWHw/maxresdefault.jpg | https://i.ytimg.com/vi/xBrrdxtyWHw/sddefault.jpg
-VIDEO,0T8d3pRjmi4,"NMIXX ""스프링클 파티 (Sung by NMIXX)"" M/V",LOCAL_OK,/assets/video/covers/0T8d3pRjmi4.jpg,https://i.ytimg.com/vi/0T8d3pRjmi4/hqdefault.jpg | https://i.ytimg.com/vi/0T8d3pRjmi4/maxresdefault.jpg | https://i.ytimg.com/vi/0T8d3pRjmi4/sddefault.jpg
-VIDEO,NPjZTfNEaLI,"NMIXX SEVENTEEN ""아주 나이스 (VERY NICE)"" Dance Practice",LOCAL_OK,/assets/video/covers/NPjZTfNEaLI.jpg,https://i.ytimg.com/vi/NPjZTfNEaLI/hqdefault.jpg | https://i.ytimg.com/vi/NPjZTfNEaLI/maxresdefault.jpg | https://i.ytimg.com/vi/NPjZTfNEaLI/sddefault.jpg
-VIDEO,zrYC3LEpc6w,"NMIXX ""蜚蜚 (FEIFEI)"" M/V",LOCAL_OK,/assets/video/covers/zrYC3LEpc6w.jpg,https://i.ytimg.com/vi/zrYC3LEpc6w/hqdefault.jpg | https://i.ytimg.com/vi/zrYC3LEpc6w/maxresdefault.jpg | https://i.ytimg.com/vi/zrYC3LEpc6w/sddefault.jpg
-VIDEO,5hEF_epM8og,NMIXX 2023 Music Bank Global Festival Dance Practice,LOCAL_OK,/assets/video/covers/5hEF_epM8og.jpg,https://i.ytimg.com/vi/5hEF_epM8og/hqdefault.jpg | https://i.ytimg.com/vi/5hEF_epM8og/maxresdefault.jpg | https://i.ytimg.com/vi/5hEF_epM8og/sddefault.jpg
-VIDEO,4_vzrcxpT4I,"NMIXX ""Soñar (Breaker)"" Stage Practice",LOCAL_OK,/assets/video/covers/4_vzrcxpT4I.jpg,https://i.ytimg.com/vi/4_vzrcxpT4I/hqdefault.jpg | https://i.ytimg.com/vi/4_vzrcxpT4I/maxresdefault.jpg | https://i.ytimg.com/vi/4_vzrcxpT4I/sddefault.jpg
-VIDEO,3SW3yPR4RK0,"NMIXX ""DASH"" Stage Practice",LOCAL_OK,/assets/video/covers/3SW3yPR4RK0.jpg,https://i.ytimg.com/vi/3SW3yPR4RK0/hqdefault.jpg | https://i.ytimg.com/vi/3SW3yPR4RK0/maxresdefault.jpg | https://i.ytimg.com/vi/3SW3yPR4RK0/sddefault.jpg
-VIDEO,2Pdepo2oqY4,NMIXX 'MIXX UNIVERSITY' Preview Video | 'Run For Roses' Dance Practice,LOCAL_OK,/assets/video/covers/2Pdepo2oqY4.jpg,https://i.ytimg.com/vi/2Pdepo2oqY4/hqdefault.jpg | https://i.ytimg.com/vi/2Pdepo2oqY4/maxresdefault.jpg | https://i.ytimg.com/vi/2Pdepo2oqY4/sddefault.jpg
-VIDEO,Y9Qs0JnTqMc,"NMIXX ""Run For Roses"" Stage Practice",LOCAL_OK,/assets/video/covers/Y9Qs0JnTqMc.jpg,https://i.ytimg.com/vi/Y9Qs0JnTqMc/hqdefault.jpg | https://i.ytimg.com/vi/Y9Qs0JnTqMc/maxresdefault.jpg | https://i.ytimg.com/vi/Y9Qs0JnTqMc/sddefault.jpg
-VIDEO,NcK3MoEmw3E,"NMIXX 2nd Anniversary ""DASH"" Dance Practice Special ver.",LOCAL_OK,/assets/video/covers/NcK3MoEmw3E.jpg,https://i.ytimg.com/vi/NcK3MoEmw3E/hqdefault.jpg | https://i.ytimg.com/vi/NcK3MoEmw3E/maxresdefault.jpg | https://i.ytimg.com/vi/NcK3MoEmw3E/sddefault.jpg
-VIDEO,0M7mayi0cC4,"NMIXX ""별별별 (See that?)"" Stage Practice",LOCAL_OK,/assets/video/covers/0M7mayi0cC4.jpg,https://i.ytimg.com/vi/0M7mayi0cC4/hqdefault.jpg | https://i.ytimg.com/vi/0M7mayi0cC4/maxresdefault.jpg | https://i.ytimg.com/vi/0M7mayi0cC4/sddefault.jpg
-VIDEO,nrnx39i0FDs,"NMIXX ""KNOW ABOUT ME"" Stage Practice",LOCAL_OK,/assets/video/covers/nrnx39i0FDs.jpg,https://i.ytimg.com/vi/nrnx39i0FDs/hqdefault.jpg | https://i.ytimg.com/vi/nrnx39i0FDs/maxresdefault.jpg | https://i.ytimg.com/vi/nrnx39i0FDs/sddefault.jpg
-VIDEO,1tkjwhhYIFU,"NMIXX ""TIC TIC (feat. Pabllo Vittar)"" M/V",LOCAL_OK,/assets/video/covers/1tkjwhhYIFU.jpg,https://i.ytimg.com/vi/1tkjwhhYIFU/hqdefault.jpg | https://i.ytimg.com/vi/1tkjwhhYIFU/maxresdefault.jpg | https://i.ytimg.com/vi/1tkjwhhYIFU/sddefault.jpg
-VIDEO,YYTav1uOf-o,"NMIXX ""Blue Valentine"" Stage Practice",LOCAL_OK,/assets/video/covers/YYTav1uOf-o.jpg,https://i.ytimg.com/vi/YYTav1uOf-o/hqdefault.jpg | https://i.ytimg.com/vi/YYTav1uOf-o/maxresdefault.jpg | https://i.ytimg.com/vi/YYTav1uOf-o/sddefault.jpg
-VIDEO,P3oBM3jkNtE,"NMIXX ""SPINNIN' ON IT"" Stage Practice",LOCAL_OK,/assets/video/covers/P3oBM3jkNtE.jpg,https://i.ytimg.com/vi/P3oBM3jkNtE/hqdefault.jpg | https://i.ytimg.com/vi/P3oBM3jkNtE/maxresdefault.jpg | https://i.ytimg.com/vi/P3oBM3jkNtE/sddefault.jpg
-VIDEO,jNX6IuuTR6k,"NMIXX ""SPINNIN' ON IT"" Dance Practice (Saja Boys Ver.)",LOCAL_OK,/assets/video/covers/jNX6IuuTR6k.jpg,https://i.ytimg.com/vi/jNX6IuuTR6k/hqdefault.jpg | https://i.ytimg.com/vi/jNX6IuuTR6k/maxresdefault.jpg | https://i.ytimg.com/vi/jNX6IuuTR6k/sddefault.jpg
-VIDEO,RblIsNFR1j4,NMIXX Blue Valentine Core: “SPINNIN’ ON IT”,LOCAL_OK,/assets/video/covers/RblIsNFR1j4.jpg,https://i.ytimg.com/vi/RblIsNFR1j4/hqdefault.jpg | https://i.ytimg.com/vi/RblIsNFR1j4/maxresdefault.jpg | https://i.ytimg.com/vi/RblIsNFR1j4/sddefault.jpg
+PHOTO,50,Strange Muse · HAEWON,ALREADY_LOCAL,/assets/photo/local/50.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/30/b2d/imgUrl20261013013653845.jpg
+PHOTO,51,Strange Muse · SULLYOON,ALREADY_LOCAL,/assets/photo/local/51.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/7d/21b/imgUrl20261013013703966.jpg
+PHOTO,52,Strange Muse · BAE,ALREADY_LOCAL,/assets/photo/local/52.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/19/12e/imgUrl20261013013714748.jpg
+PHOTO,53,Strange Muse · JIWOO,ALREADY_LOCAL,/assets/photo/local/53.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/eb/b24/imgUrl20261013013726890.jpg
+PHOTO,54,Strange Muse · KYUJIN,ALREADY_LOCAL,/assets/photo/local/54.jpg,https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/10/f0/a12/imgUrl20261013013737739.jpg
+PHOTO,55,EXPERGO · BAE,ALREADY_LOCAL,/assets/photo/local/55.png,https://dispatch.cdnser.be/cms-content/uploads/2023/03/07/ba824f59-8bfe-433f-bfe4-a452d3524132.png
+PHOTO,56,PARTY O'CLOCK · BAE,ALREADY_LOCAL,/assets/photo/local/56.jpg,https://legacy.kpopping.com/41/2/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-7%281%29.jpeg
+PHOTO,57,PARTY O'CLOCK · HAEWON,ALREADY_LOCAL,/assets/photo/local/57.jpg,https://legacy.kpopping.com/d4/1/NMIXX-3rd-Single-A-Midsummer-NMIXX-s-Dream-Concept-Photo-documents-5%282%29.jpeg
+PHOTO,58,PARTY O'CLOCK · JIWOO,ALREADY_LOCAL,/assets/photo/local/58.jpg,https://dispatch.cdnser.be/cms-content/uploads/2023/06/29/ac93d08d-5785-4039-a7c1-a8928d4865a2.jpeg
+PHOTO,60,FE3O4:STICK OUT · HAEWON,ALREADY_LOCAL,/assets/photo/local/60.webp,https://www.allkpop.com/upload/2024/08/content/071305/1723050334-image.png
+PHOTO,61,FE3O4:FORWARD · SULLYOON,ALREADY_LOCAL,/assets/photo/local/61.jpg,https://legacy.kpopping.com/45/5/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-12.jpeg
+PHOTO,62,FE3O4:FORWARD · LILY,ALREADY_LOCAL,/assets/photo/local/62.jpg,https://legacy.kpopping.com/fb/4/NMIXX-4th-EP-Fe3O4-FORWARD-Concept-Photo-documents-8%281%29.jpeg
+PHOTO,63,BLUE VALENTINE · LILY,ALREADY_LOCAL,/assets/photo/local/63.webp,https://www.allkpop.com/upload/2025/09/content/271515/1759000511-image.png
+PHOTO,64,BLUE VALENTINE · BAE,ALREADY_LOCAL,/assets/photo/local/64.webp,https://www.allkpop.com/upload/2025/09/content/271511/1759000282-image.png
+PHOTO,65,BLUE VALENTINE · KYUJIN,ALREADY_LOCAL,/assets/photo/local/65.webp,https://www.allkpop.com/upload/2025/09/content/271513/1759000430-image.png
+PHOTO,66,AD MARE · LILY,ALREADY_LOCAL,/assets/photo/local/66.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/46f40d01dae74697af4125341e2a2360-NMIXX%201st%20Single%20AD%20MARE%20Concept%20Photo%20%27MIX%27%20LILY%28700%29.jpg
+PHOTO,67,FGC · BAE,ALREADY_LOCAL,/assets/photo/local/67.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/80a00e7af15842028e6f9dec94840e9a-1_%E1%84%87%E1%85%A2%E1%84%8B%E1%85%B5_teaser%28700%29.jpg
+PHOTO,68,FGC · JIWOO,ALREADY_LOCAL,/assets/photo/local/68.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/33ead065685d4e679bfa12f4a64602b9-1_%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AE_teaser%28700%29.jpg
+PHOTO,69,FGC · KYUJIN,ALREADY_LOCAL,/assets/photo/local/69.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/d3d1a9dbfdf748ee860e0be8522bb1dc-1_%E1%84%80%E1%85%B2%E1%84%8C%E1%85%B5%E1%86%AB_teaser%28700%29.jpg
+PHOTO,70,EXPERGO · KYUJIN,ALREADY_LOCAL,/assets/photo/local/70.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/d757b1356f7445209ffa3cef343fe2a3-%E1%84%80%E1%85%B21.jpg
+PHOTO,71,EXPERGO · JIWOO,ALREADY_LOCAL,/assets/photo/local/71.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/2705238fa50d4fe2941bf8e85cb8f9b6-%E1%84%8C%E1%85%B51.jpg
+PHOTO,72,EXPERGO · BAE,ALREADY_LOCAL,/assets/photo/local/72.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/49241a3ee22f45f39c23e7469090173a-%E1%84%87%E1%85%A21.jpg
+PHOTO,73,EXPERGO · SULLYOON,ALREADY_LOCAL,/assets/photo/local/73.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/b1ae2b779d9f409e8d67752e6f5615dc-%E1%84%89%E1%85%A5%E1%86%AF1.jpg
+PHOTO,74,EXPERGO · HAEWON,ALREADY_LOCAL,/assets/photo/local/74.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/aae22440073e4d589e01e2bcf9cadd00-%E1%84%92%E1%85%A21.jpg
+PHOTO,75,EXPERGO · LILY,ALREADY_LOCAL,/assets/photo/local/75.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/1f4a81b8792341438714bab9348da007-%E1%84%85%E1%85%B5%E1%86%AF1.jpg
+PHOTO,76,PARTY O'CLOCK · KYUJIN,ALREADY_LOCAL,/assets/photo/local/76.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/a08b89487f7b4f82a52f4cb8092cddaf-11%28700%29.jpg
+PHOTO,77,PARTY O'CLOCK · JIWOO,ALREADY_LOCAL,/assets/photo/local/77.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/615ea44792c346bb8fb9c811d96ba51a-9%28700%29.jpg
+PHOTO,78,PARTY O'CLOCK · BAE,ALREADY_LOCAL,/assets/photo/local/78.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/df2d7e397328499a9472bd7e8f59b9af-7%28700%29.jpg
+PHOTO,79,FE3O4:STICK OUT · KYUJIN,ALREADY_LOCAL,/assets/photo/local/79.jpg,https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/524f3e57c2234dda85ec8ca1ee067b83-kyujin%2001%20700.jpg
+PHOTO,80,FE3O4:STICK OUT · JIWOO,ALREADY_LOCAL,/assets/photo/local/80.jpg,https://d1al7qj7ydfbpt.cloudfront.net/artist/bbs/921de170c73a4c0a819936685807ea60-jiwoo%2001%20700.jpg
+PHOTO,81,FE3O4:STICK OUT · BAE,ALREADY_LOCAL,/assets/photo/local/81.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/9911b400516248b9856cf318cb249b27-bae%2001%20700.jpg
+PHOTO,82,FE3O4:STICK OUT · SULLYOON,ALREADY_LOCAL,/assets/photo/local/82.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/48c4781ad68541d3bb09993c657d07ca-sullyoon%2001%20700.jpg
+PHOTO,83,FE3O4:STICK OUT · HAEWON,ALREADY_LOCAL,/assets/photo/local/83.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/c3f1710238044e16b3107afcc7dcb118-haewon%2001%20700.jpg
+PHOTO,84,FE3O4:STICK OUT · LILY,ALREADY_LOCAL,/assets/photo/local/84.jpg,https://d1meds70430yck.cloudfront.net/artist/bbs/fcd63513214a48769f1b5fdb7f8652c1-lily%2001%20700.jpg
+VIDEO,3GWscde8rM8,"NMIXX ""O.O"" M/V",ALREADY_LOCAL,/assets/video/covers/3GWscde8rM8.jpg,preserved existing local cover
+VIDEO,DJYYqCl7emc,"NMIXX ""O.O"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/DJYYqCl7emc.jpg,preserved existing local cover
+VIDEO,JNqluYsjzac,"NMIXX ""DICE"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/JNqluYsjzac.jpg,preserved existing local cover
+VIDEO,kL5KKjKWUzY,"NMIXX ""DICE"" Dance Practice (Moving ver.)",ALREADY_LOCAL,/assets/video/covers/kL5KKjKWUzY.jpg,preserved existing local cover
+VIDEO,BV1Kd4y1t7TK,"NMIXX ""Funky Glitter Christmas"" M/V",LOCAL_OK,/assets/video/covers/BV1Kd4y1t7TK.jpg,https://i.ytimg.com/vi/kBwikDvbRbI/hqdefault.jpg | https://i.ytimg.com/vi/kBwikDvbRbI/maxresdefault.jpg | https://i.ytimg.com/vi/kBwikDvbRbI/sddefault.jpg
+VIDEO,BV1b24y147Zn,"NMIXX ""Young, Dumb, Stupid"" M/V",LOCAL_OK,/assets/video/covers/BV1b24y147Zn.jpg,https://i.ytimg.com/vi/5eh6Vj_vVg4/hqdefault.jpg | https://i.ytimg.com/vi/5eh6Vj_vVg4/maxresdefault.jpg | https://i.ytimg.com/vi/5eh6Vj_vVg4/sddefault.jpg
+VIDEO,EDnwWcFpObo,"NMIXX ""Love Me Like This"" M/V",ALREADY_LOCAL,/assets/video/covers/EDnwWcFpObo.jpg,preserved existing local cover
+VIDEO,X28uGaImYNs,"NMIXX ""Love Me Like This"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/X28uGaImYNs.jpg,preserved existing local cover
+VIDEO,JiyfmTqDvjg,"NMIXX ""Young, Dumb, Stupid"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/JiyfmTqDvjg.jpg,preserved existing local cover
+VIDEO,BV1fF41197QQ,"NMIXX ""Roller Coaster"" M/V",LOCAL_OK,/assets/video/covers/BV1fF41197QQ.jpg,https://i.ytimg.com/vi/fqBAzCH4-9g/hqdefault.jpg | https://i.ytimg.com/vi/fqBAzCH4-9g/maxresdefault.jpg | https://i.ytimg.com/vi/fqBAzCH4-9g/sddefault.jpg
+VIDEO,zysUFs8q7JY,"NMIXX ""Roller Coaster"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/zysUFs8q7JY.jpg,preserved existing local cover
+VIDEO,BV1994y1B7K1,"NMIXX ""Party O’Clock"" Stage Practice",LOCAL_OK,/assets/video/covers/BV1994y1B7K1.jpg,https://i.ytimg.com/vi/gfVZj-S8IdE/hqdefault.jpg | https://i.ytimg.com/vi/gfVZj-S8IdE/maxresdefault.jpg | https://i.ytimg.com/vi/gfVZj-S8IdE/sddefault.jpg
+VIDEO,BV1Ug4y1f7pk,"NMIXX ""Soñar (Breaker)"" M/V",LOCAL_OK,/assets/video/covers/BV1Ug4y1f7pk.jpg,https://i.ytimg.com/vi/MMtRxcy8PX0/hqdefault.jpg | https://i.ytimg.com/vi/MMtRxcy8PX0/maxresdefault.jpg | https://i.ytimg.com/vi/MMtRxcy8PX0/sddefault.jpg
+VIDEO,BV1wa4y127nK,"NMIXX ""DASH"" M/V",LOCAL_OK,/assets/video/covers/BV1wa4y127nK.jpg,https://i.ytimg.com/vi/7UecFm_bSTU/hqdefault.jpg | https://i.ytimg.com/vi/7UecFm_bSTU/maxresdefault.jpg | https://i.ytimg.com/vi/7UecFm_bSTU/sddefault.jpg
+VIDEO,BV1vb4y1P7Rk,"NMIXX ""DASH"" Dance Practice",LOCAL_OK,/assets/video/covers/BV1vb4y1P7Rk.jpg,https://i.ytimg.com/vi/TO1QDWLsPAU/hqdefault.jpg | https://i.ytimg.com/vi/TO1QDWLsPAU/maxresdefault.jpg | https://i.ytimg.com/vi/TO1QDWLsPAU/sddefault.jpg
+VIDEO,YI8Vhs5d4_8,"NMIXX ""별별별 (See that?)"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/YI8Vhs5d4_8.jpg,preserved existing local cover
+VIDEO,H7XqQJeHBPk,"NMIXX ""High Horse"" Dance Practice (Moving ver.)",ALREADY_LOCAL,/assets/video/covers/H7XqQJeHBPk.jpg,preserved existing local cover
+VIDEO,aFrQIJ5cbRc,"NMIXX ""KNOW ABOUT ME"" M/V",ALREADY_LOCAL,/assets/video/covers/aFrQIJ5cbRc.jpg,preserved existing local cover
+VIDEO,RBJvu2AEkHA,"NMIXX ""KNOW ABOUT ME"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/RBJvu2AEkHA.jpg,preserved existing local cover
+VIDEO,EmeW6li6bbo,"NMIXX ""Blue Valentine"" M/V",ALREADY_LOCAL,/assets/video/covers/EmeW6li6bbo.jpg,preserved existing local cover
+VIDEO,BV1Dm4izgERd,"NMIXX ""Blue Valentine"" Dance Practice (Blue Character Ver.)",LOCAL_OK,/assets/video/covers/BV1Dm4izgERd.jpg,https://i.ytimg.com/vi/R6QGiMFpq6g/hqdefault.jpg | https://i.ytimg.com/vi/R6QGiMFpq6g/maxresdefault.jpg | https://i.ytimg.com/vi/R6QGiMFpq6g/sddefault.jpg
+VIDEO,BV1zY9rBJEBb,"NMIXX ""Crescendo"" M/V",LOCAL_OK,/assets/video/covers/BV1zY9rBJEBb.jpg,https://i.ytimg.com/vi/-SEKt_0pdHM/hqdefault.jpg | https://i.ytimg.com/vi/-SEKt_0pdHM/maxresdefault.jpg | https://i.ytimg.com/vi/-SEKt_0pdHM/sddefault.jpg
+VIDEO,BV1dSRMBpELJ,"NMIXX ""Crescendo"" Dance Practice",LOCAL_OK,/assets/video/covers/BV1dSRMBpELJ.jpg,https://i.ytimg.com/vi/stmEaIMm49I/hqdefault.jpg | https://i.ytimg.com/vi/stmEaIMm49I/maxresdefault.jpg | https://i.ytimg.com/vi/stmEaIMm49I/sddefault.jpg
+VIDEO,BV1rL5S6jE4W,"NMIXX ""Heavy Serenade"" Dance Practice (Romance Serenade Ver.)",LOCAL_OK,/assets/video/covers/BV1rL5S6jE4W.jpg,https://i.ytimg.com/vi/LPue_feaTTM/hqdefault.jpg | https://i.ytimg.com/vi/LPue_feaTTM/maxresdefault.jpg | https://i.ytimg.com/vi/LPue_feaTTM/sddefault.jpg
+VIDEO,BV1Ben76vEwK,"NMIXX ""긴 소원 (Birthday Wish)"" M/V",LOCAL_OK,/assets/video/covers/BV1Ben76vEwK.jpg,https://i.ytimg.com/vi/roHWN9fL2SM/hqdefault.jpg | https://i.ytimg.com/vi/roHWN9fL2SM/maxresdefault.jpg | https://i.ytimg.com/vi/roHWN9fL2SM/sddefault.jpg
+VIDEO,BV1eGnv6CEaD,"NMIXX ""긴 소원 (Birthday Wish)"" Stage Practice",LOCAL_OK,/assets/video/covers/BV1eGnv6CEaD.jpg,https://i.ytimg.com/vi/QA4DVpNl_8U/hqdefault.jpg | https://i.ytimg.com/vi/QA4DVpNl_8U/maxresdefault.jpg | https://i.ytimg.com/vi/QA4DVpNl_8U/sddefault.jpg
+VIDEO,p1bjnyDqI9k,"NMIXX ""DICE"" M/V",ALREADY_LOCAL,/assets/video/covers/p1bjnyDqI9k.jpg,preserved existing local cover
+VIDEO,Rd2wppggYxo,"NMIXX ""Party O’Clock"" M/V",ALREADY_LOCAL,/assets/video/covers/Rd2wppggYxo.jpg,preserved existing local cover
+VIDEO,_Q8Jskeps9w,"NMIXX ""별별별 (See that?)"" M/V",ALREADY_LOCAL,/assets/video/covers/_Q8Jskeps9w.jpg,preserved existing local cover
+VIDEO,6Ycn9qZK09I,"NMIXX ""Heavy Serenade"" M/V",ALREADY_LOCAL,/assets/video/covers/6Ycn9qZK09I.jpg,preserved existing local cover
+VIDEO,_sNvoBDAaP0,"NMIXX ""Soñar (Breaker)"" Dance Practice (Moving ver.)",ALREADY_LOCAL,/assets/video/covers/_sNvoBDAaP0.jpg,preserved existing local cover
+VIDEO,kY1zVcDhUSU,"NMIXX ""占 (TANK)"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/kY1zVcDhUSU.jpg,preserved existing local cover
+VIDEO,xBrrdxtyWHw,"NMIXX ""안녕 개비! (Sung by NMIXX)"" M/V",ALREADY_LOCAL,/assets/video/covers/xBrrdxtyWHw.jpg,preserved existing local cover
+VIDEO,0T8d3pRjmi4,"NMIXX ""스프링클 파티 (Sung by NMIXX)"" M/V",ALREADY_LOCAL,/assets/video/covers/0T8d3pRjmi4.jpg,preserved existing local cover
+VIDEO,NPjZTfNEaLI,"NMIXX SEVENTEEN ""아주 나이스 (VERY NICE)"" Dance Practice",ALREADY_LOCAL,/assets/video/covers/NPjZTfNEaLI.jpg,preserved existing local cover
+VIDEO,zrYC3LEpc6w,"NMIXX ""蜚蜚 (FEIFEI)"" M/V",ALREADY_LOCAL,/assets/video/covers/zrYC3LEpc6w.jpg,preserved existing local cover
+VIDEO,5hEF_epM8og,NMIXX 2023 Music Bank Global Festival Dance Practice,ALREADY_LOCAL,/assets/video/covers/5hEF_epM8og.jpg,preserved existing local cover
+VIDEO,4_vzrcxpT4I,"NMIXX ""Soñar (Breaker)"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/4_vzrcxpT4I.jpg,preserved existing local cover
+VIDEO,3SW3yPR4RK0,"NMIXX ""DASH"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/3SW3yPR4RK0.jpg,preserved existing local cover
+VIDEO,2Pdepo2oqY4,NMIXX 'MIXX UNIVERSITY' Preview Video | 'Run For Roses' Dance Practice,ALREADY_LOCAL,/assets/video/covers/2Pdepo2oqY4.jpg,preserved existing local cover
+VIDEO,Y9Qs0JnTqMc,"NMIXX ""Run For Roses"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/Y9Qs0JnTqMc.jpg,preserved existing local cover
+VIDEO,NcK3MoEmw3E,"NMIXX 2nd Anniversary ""DASH"" Dance Practice Special ver.",ALREADY_LOCAL,/assets/video/covers/NcK3MoEmw3E.jpg,preserved existing local cover
+VIDEO,0M7mayi0cC4,"NMIXX ""별별별 (See that?)"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/0M7mayi0cC4.jpg,preserved existing local cover
+VIDEO,nrnx39i0FDs,"NMIXX ""KNOW ABOUT ME"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/nrnx39i0FDs.jpg,preserved existing local cover
+VIDEO,1tkjwhhYIFU,"NMIXX ""TIC TIC (feat. Pabllo Vittar)"" M/V",ALREADY_LOCAL,/assets/video/covers/1tkjwhhYIFU.jpg,preserved existing local cover
+VIDEO,YYTav1uOf-o,"NMIXX ""Blue Valentine"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/YYTav1uOf-o.jpg,preserved existing local cover
+VIDEO,P3oBM3jkNtE,"NMIXX ""SPINNIN' ON IT"" Stage Practice",ALREADY_LOCAL,/assets/video/covers/P3oBM3jkNtE.jpg,preserved existing local cover
+VIDEO,jNX6IuuTR6k,"NMIXX ""SPINNIN' ON IT"" Dance Practice (Saja Boys Ver.)",ALREADY_LOCAL,/assets/video/covers/jNX6IuuTR6k.jpg,preserved existing local cover
+VIDEO,RblIsNFR1j4,NMIXX Blue Valentine Core: “SPINNIN’ ON IT”,ALREADY_LOCAL,/assets/video/covers/RblIsNFR1j4.jpg,preserved existing local cover
