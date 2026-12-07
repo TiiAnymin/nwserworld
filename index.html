@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#101014" />
   <meta name="description" content="NSWERworld — NMIXX Fan Community" />
   <title>NSWERworld | NMIXX Fan Community</title>
-  <link rel="stylesheet" href="styles.css?v=home-game-20261207-2" />
+  <link rel="stylesheet" href="styles.css?v=account-20261207-1" />
 </head>
 <body>
   <div class="site-shell">
@@ -161,10 +161,131 @@
         </section>
         <p class="game-disclaimer">NSWERworld 为非官方粉丝网站，与 JYP Entertainment、Dalcomsoft 无隶属关系。游戏名称、商标及相关内容归各自权利方所有。游戏基本免费下载，但商店页面标注可能包含广告及应用内购买，请以官方商店说明为准。</p>
       </section>
+
+      <section class="content-page account-page page-view" id="personal" aria-label="个人中心">
+        <div class="page-heading account-heading">
+          <div><p class="eyebrow">NSWERWORLD MEMBER AREA</p><h1>MY <span>PROFILE</span></h1></div>
+          <p class="page-description">管理个人资料、收藏与账号安全</p>
+        </div>
+        <div class="account-layout">
+          <aside class="account-sidebar">
+            <div class="account-profile-card">
+              <div class="account-avatar-frame"><img id="account-avatar-preview" src="assets/avatars/avatar-01.svg" alt="个人头像"></div>
+              <p class="account-member-label">NSWERWORLD MEMBER</p>
+              <h2 id="account-sidebar-nickname">NSWER</h2>
+              <p class="account-sidebar-username" id="account-sidebar-username">@username</p>
+              <p class="account-sidebar-signature" id="account-sidebar-signature">A PLACE FOR EVERY NSWER</p>
+              <div class="account-sidebar-divider"></div>
+              <p class="account-email-label">REGISTERED EMAIL</p>
+              <p class="account-email-value" id="account-sidebar-email">—</p>
+              <button class="account-logout-button" id="account-logout" type="button">退出登录 <span>↗</span></button>
+            </div>
+            <div class="account-sidebar-note"><span>✦</span><p>你的收藏与个人资料仅对当前账号开放。</p></div>
+          </aside>
+          <div class="account-main-card">
+            <div class="account-tabs" role="tablist" aria-label="个人中心功能">
+              <button class="account-tab active" type="button" data-account-tab="profile" role="tab" aria-selected="true">个人资料</button>
+              <button class="account-tab" type="button" data-account-tab="favorites" role="tab" aria-selected="false">我的收藏</button>
+              <button class="account-tab" type="button" data-account-tab="security" role="tab" aria-selected="false">账号安全</button>
+            </div>
+            <section class="account-tab-panel active" data-account-panel="profile">
+              <div class="account-panel-heading"><div><p class="eyebrow">01 / PROFILE SETTINGS</p><h2>个人资料</h2></div><span class="account-panel-mark">EDIT</span></div>
+              <form id="profile-form" class="account-form">
+                <label class="account-field"><span>昵称 <small>2–16个字符，不可与其他用户重复</small></span><input id="profile-nickname" maxlength="16" required autocomplete="nickname" placeholder="输入你的昵称"></label>
+                <label class="account-field"><span>个性签名 <small>最多80个字符</small></span><textarea id="profile-signature" maxlength="80" rows="3" placeholder="写一句想展示的话"></textarea></label>
+                <div class="account-field"><span>选择头像 <small>仅可使用网站提供的头像库</small></span><div class="avatar-library" id="avatar-library" role="group" aria-label="选择头像"></div></div>
+                <div class="account-form-footer"><p class="account-form-message" id="profile-message" aria-live="polite"></p><button class="account-primary-button" type="submit">保存资料 <span>↗</span></button></div>
+              </form>
+            </section>
+            <section class="account-tab-panel" data-account-panel="favorites" hidden>
+              <div class="account-panel-heading"><div><p class="eyebrow">02 / YOUR COLLECTION</p><h2>我的收藏</h2></div><span class="account-panel-mark" id="favorite-total">0 ITEMS</span></div>
+              <div class="favorite-switcher" role="tablist" aria-label="收藏类型">
+                <button class="favorite-switch active" type="button" data-favorite-kind="photo">PHOTO <span id="favorite-photo-count">0</span></button>
+                <button class="favorite-switch" type="button" data-favorite-kind="video">VIDEO <span id="favorite-video-count">0</span></button>
+              </div>
+              <div class="account-favorite-grid" id="account-favorite-grid"><div class="account-empty-state">登录后即可同步查看你的收藏</div></div>
+            </section>
+            <section class="account-tab-panel" data-account-panel="security" hidden>
+              <div class="account-panel-heading"><div><p class="eyebrow">03 / ACCOUNT SECURITY</p><h2>账号安全</h2></div><span class="account-panel-mark">SECURE</span></div>
+              <div class="security-summary">
+                <div><span>登录用户名</span><strong id="security-username">—</strong></div>
+                <div><span>绑定邮箱</span><strong id="security-email">—</strong></div>
+                <div><span>注册时间</span><strong id="security-created">—</strong></div>
+              </div>
+              <form id="username-form" class="account-form security-form">
+                <h3>修改用户名</h3>
+                <p class="account-help-text">仅允许英文字母和下划线，5–24位；区分大小写，且首位必须为英文字母。</p>
+                <label class="account-field"><span>新用户名</span><input id="security-new-username" minlength="5" maxlength="24" pattern="[A-Za-z][A-Za-z_]{4,23}" required autocomplete="off" placeholder="NewUsername"></label>
+                <div class="account-form-footer"><p class="account-form-message" id="username-message" aria-live="polite"></p><button class="account-primary-button" type="submit">更新用户名 <span>↗</span></button></div>
+              </form>
+              <form id="password-form" class="account-form security-form">
+                <h3>修改密码</h3>
+                <p class="account-help-text">8–32位，必须包含大写字母、小写字母、数字、特殊字符中的至少三类。</p>
+                <label class="account-field"><span>当前密码</span><input id="password-old" type="password" required autocomplete="current-password" placeholder="输入当前密码"></label>
+                <div class="account-form-two"><label class="account-field"><span>新密码</span><input id="password-new" type="password" required autocomplete="new-password" placeholder="输入新密码"></label><label class="account-field"><span>确认新密码</span><input id="password-confirm" type="password" required autocomplete="new-password" placeholder="再次输入新密码"></label></div>
+                <div class="account-form-footer"><p class="account-form-message" id="password-message" aria-live="polite"></p><button class="account-primary-button" type="submit">修改密码 <span>↗</span></button></div>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-page information-page page-view" id="information" aria-label="信息通知">
+        <div class="page-heading"><div><p class="eyebrow">NSWERWORLD SYSTEM MESSAGES</p><h1>MY <span>INFORMATION</span></h1></div><p class="page-description">系统提醒与账号通知 · 最多保留7天</p></div>
+        <div class="information-toolbar"><div><strong>消息通知</strong><span id="notification-count">0 条消息</span></div><button class="account-ghost-button" id="clear-notifications" type="button">一键清空</button></div>
+        <div class="notification-list" id="notification-list"><div class="account-empty-state">目前还没有系统通知</div></div>
+      </section>
+
       <section class="placeholder-page page-view" id="shopping"><div class="placeholder-card"><p class="eyebrow">COMING SOON</p><h1>SHOPPING</h1><p>待开发区域</p></div></section>
     </main>
   </div>
+
+  <div class="auth-modal" id="auth-modal" aria-hidden="true">
+    <div class="auth-modal-backdrop" data-auth-close></div>
+    <section class="auth-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="auth-close" type="button" aria-label="关闭" data-auth-close>×</button>
+      <div class="auth-brand"><span class="auth-brand-kicker">NSWERWORLD MEMBER SYSTEM</span><h2 id="auth-title">WELCOME <span>BACK</span></h2><p>每一位 NSWER，都有自己的位置。</p></div>
+      <div class="auth-switcher" role="tablist" aria-label="登录或注册">
+        <button class="auth-switch active" type="button" data-auth-view="login">LOGIN</button>
+        <button class="auth-switch" type="button" data-auth-view="register">REGISTER</button>
+      </div>
+      <div class="auth-config-warning" id="auth-config-warning" hidden>账号服务尚未连接。请先完成 CloudBase 环境配置，再开放注册与登录。</div>
+      <form id="auth-login-form" class="auth-form" data-auth-panel="login">
+        <label class="auth-field"><span>USERNAME</span><input id="login-username" required autocomplete="username" placeholder="输入用户名"></label>
+        <label class="auth-field"><span>PASSWORD</span><input id="login-password" type="password" required autocomplete="current-password" placeholder="输入密码"></label>
+        <button class="auth-forgot-link" type="button" data-auth-view="forgot">忘记密码？</button>
+        <p class="auth-message" id="login-message" aria-live="polite"></p>
+        <button class="auth-submit" type="submit">SIGN IN <span>↗</span></button>
+      </form>
+      <form id="auth-register-form" class="auth-form" data-auth-panel="register" hidden>
+        <label class="auth-field"><span>EMAIL ADDRESS</span><input id="register-email" type="email" required autocomplete="email" placeholder="用于接收验证码"></label>
+        <label class="auth-field"><span>USERNAME</span><input id="register-username" minlength="5" maxlength="24" pattern="[A-Za-z][A-Za-z_]{4,23}" required autocomplete="username" placeholder="5–24位英文字母或下划线"></label>
+        <label class="auth-field"><span>NICKNAME</span><input id="register-nickname" minlength="2" maxlength="16" required placeholder="设置你的昵称"></label>
+        <div class="auth-form-two"><label class="auth-field"><span>PASSWORD</span><input id="register-password" type="password" required autocomplete="new-password" placeholder="至少8位"></label><label class="auth-field"><span>CONFIRM</span><input id="register-confirm" type="password" required autocomplete="new-password" placeholder="再次输入密码"></label></div>
+        <button class="auth-code-button" id="register-send-code" type="button">发送邮箱验证码</button>
+        <label class="auth-field auth-code-field"><span>EMAIL VERIFICATION CODE</span><input id="register-code" inputmode="numeric" maxlength="8" autocomplete="one-time-code" placeholder="输入邮箱收到的验证码" disabled></label>
+        <p class="auth-message" id="register-message" aria-live="polite"></p>
+        <button class="auth-submit" id="register-submit" type="submit" disabled>CREATE ACCOUNT <span>↗</span></button>
+      </form>
+      <form id="auth-forgot-form" class="auth-form" data-auth-panel="forgot" hidden>
+        <p class="auth-forgot-intro">输入注册邮箱，我们会发送密码重置验证码。</p>
+        <label class="auth-field"><span>REGISTERED EMAIL</span><input id="forgot-email" type="email" required autocomplete="email" placeholder="输入注册邮箱"></label>
+        <button class="auth-code-button" id="forgot-send-code" type="button">发送重置验证码</button>
+        <label class="auth-field"><span>VERIFICATION CODE</span><input id="forgot-code" inputmode="numeric" maxlength="8" autocomplete="one-time-code" placeholder="输入验证码" disabled></label>
+        <label class="auth-field"><span>NEW PASSWORD</span><input id="forgot-password" type="password" autocomplete="new-password" placeholder="8–32位，四类字符中至少三类" disabled></label>
+        <label class="auth-field"><span>CONFIRM PASSWORD</span><input id="forgot-confirm" type="password" autocomplete="new-password" placeholder="再次输入新密码" disabled></label>
+        <p class="auth-message" id="forgot-message" aria-live="polite"></p>
+        <button class="auth-submit" type="submit" id="forgot-submit" disabled>RESET PASSWORD <span>↗</span></button>
+        <button class="auth-forgot-link auth-back-login" type="button" data-auth-view="login">返回登录</button>
+      </form>
+      <p class="auth-legal-note">继续使用即表示你同意遵守 NSWERworld 的社区规则。请勿使用与其他网站相同的密码。</p>
+    </section>
+  </div>
+
   <div class="toast" role="status" aria-live="polite"></div>
-  <script src="script.js?v=home-game-20261207-1"></script>
+  <script src="https://static.cloudbase.net/cloudbase-js-sdk/3.11.2/cloudbase.full.js"></script>
+  <script src="cloudbase-config.js?v=auth-20261207-1"></script>
+  <script src="script.js?v=account-20261207-1"></script>
+  <script src="account.js?v=account-20261207-1"></script>
 </body>
 </html>

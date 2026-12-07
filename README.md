@@ -98,3 +98,8 @@ python -m http.server 8000
 ### GAME guide card backgrounds
 
 The four screenshots in `assets/game/` are used as the backgrounds for the four beginner guide cards, in order: song selection, rhythm gameplay, card collection, and league ranking.
+
+
+## 账号系统（v0.7.0）
+
+本版本新增邮箱验证码注册、用户名密码登录、个人中心、头像库、PHOTO / VIDEO 收藏同步与7天系统通知。接入步骤见 [`ACCOUNT-SETUP.md`](ACCOUNT-SETUP.md)。首次部署前必须在 CloudBase PG 环境中执行 [`database/schema.sql`](database/schema.sql)，并填写 `cloudbase-config.js`。

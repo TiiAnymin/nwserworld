@@ -1,7 +1,7 @@
 {
   "name": "nswerworld",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "private": true,
   "type": "module",
-  "description": "NSWERworld NMIXX fan community with PHOTO, VIDEO and official game guide"
+  "description": "NSWERworld NMIXX fan community with account, favorites, PHOTO, VIDEO and GAME"
 }

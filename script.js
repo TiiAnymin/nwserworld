@@ -4,21 +4,28 @@ const toast = document.querySelector('.toast');
 let toastTimer;
 function showToast(message) { toast.textContent = message; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('show'), 2200); }
 function setPage(name) {
+  if (name !== 'home' && window.NSWERAccount && !window.NSWERAccount.isAuthenticated()) {
+    window.NSWERAccount.openAuth('login', name);
+    return;
+  }
   links.forEach(link => { const active = link.dataset.page === name; link.classList.toggle('active', active); active ? link.setAttribute('aria-current','page') : link.removeAttribute('aria-current'); });
   pages.forEach(page => page.classList.toggle('active-page', page.id === name));
   window.scrollTo({top:0,behavior:'smooth'});
 }
 links.forEach(link => link.addEventListener('click', e => { e.preventDefault(); setPage(link.dataset.page); }));
-document.querySelectorAll('[data-action]').forEach(button => button.addEventListener('click', () => showToast(button.dataset.action === 'personal' ? '个人中心将在后续开发阶段开放' : '信息通知将在后续开发阶段开放')));
+document.querySelectorAll('[data-action]').forEach(button => button.addEventListener('click', () => window.NSWERAccount?.open(button.dataset.action)));
 
 // PHOTO assets are loaded from assets/photo/manifest.json.
 const photos = [];
 const FAVORITES_KEY = 'nswerworld-photo-favorites-v1';
 let savedPhotoIds = new Set();
+let savedVideoIds = new Set();
 try {
   savedPhotoIds = new Set(JSON.parse(localStorage.getItem(FAVORITES_KEY) || '[]').map(Number));
+  savedVideoIds = new Set(JSON.parse(localStorage.getItem('nswerworld-video-favorites-v1') || '[]').map(String));
 } catch (error) {
   savedPhotoIds = new Set();
+  savedVideoIds = new Set();
 }
 let selectedEra = 'ALL';
 let selectedMembers = new Set();
@@ -180,13 +187,12 @@ photoGrid.addEventListener('click', event => {
   if (!button) return;
   event.preventDefault();
   event.stopPropagation();
-  const id = Number(button.dataset.favorite);
-  if (savedPhotoIds.has(id)) savedPhotoIds.delete(id);
-  else savedPhotoIds.add(id);
-  try { localStorage.setItem(FAVORITES_KEY, JSON.stringify([...savedPhotoIds])); } catch (error) {}
-  button.classList.toggle('saved', savedPhotoIds.has(id));
-  button.textContent = savedPhotoIds.has(id) ? '★' : '☆';
-  showToast(savedPhotoIds.has(id) ? '已收藏照片' : '已取消收藏');
+  const id = String(Number(button.dataset.favorite));
+  if (window.NSWERAccount?.isAuthenticated()) {
+    window.NSWERAccount.toggleFavorite('photo', id);
+    return;
+  }
+  showToast('请先登录后使用收藏功能');
 });
 
 document.getElementById('era-options').addEventListener('click', event => {
@@ -225,6 +231,8 @@ let selectedVideoEra = 'ALL';
 let selectedVideoKind = 'ALL';
 
 
+function coverKeyForVideo(video) { return video.youtubeId || video.bvid || ''; }
+
 function videoUrlFor(video) {
   if (video.youtubeId) return `https://www.youtube.com/watch?v=${video.youtubeId}`;
   if (video.bvid) return `https://www.bilibili.com/video/${video.bvid}/`;
@@ -254,7 +262,7 @@ function renderVideos(query = '') {
         </div>
       </a>
       <div class="video-meta">
-        <p>${video.era} · ${video.kind}</p>
+        <div class="video-meta-top"><p>${video.era} · ${video.kind}</p>${coverKeyForVideo(video) ? `<button class="video-favorite ${savedVideoIds.has(coverKeyForVideo(video)) ? 'saved' : ''}" type="button" data-video-favorite="${coverKeyForVideo(video)}" aria-label="收藏视频" title="收藏视频">${savedVideoIds.has(coverKeyForVideo(video)) ? '★' : '☆'}</button>` : ''}</div>
         <h2>${video.title}</h2>
         <span>${video.date || ''} · <a href="${videoUrlFor(video)}" target="_blank" rel="noopener noreferrer">在原平台播放 ↗</a></span>
       </div>
@@ -360,3 +368,36 @@ document.getElementById('video-era-filter').addEventListener('change', event => 
 });
 
 renderVideos();
+
+document.getElementById('video-grid').addEventListener('click', event => {
+  const button = event.target.closest('[data-video-favorite]');
+  if (!button) return;
+  event.preventDefault();
+  event.stopPropagation();
+  if (window.NSWERAccount?.isAuthenticated()) {
+    window.NSWERAccount.toggleFavorite('video', button.dataset.videoFavorite);
+  } else {
+    showToast('请先登录后使用收藏功能');
+  }
+});
+
+window.NSWERMedia = {
+  getPhotos: () => photoAssets,
+  getVideos: () => videoItems,
+  isFavorite: (type, id) => type === 'photo' ? savedPhotoIds.has(Number(id)) : savedVideoIds.has(String(id)),
+  setFavorite: (type, id, saved) => {
+    if (type === 'photo') {
+      const value = Number(id);
+      if (saved) savedPhotoIds.add(value); else savedPhotoIds.delete(value);
+      try { localStorage.setItem(FAVORITES_KEY, JSON.stringify([...savedPhotoIds])); } catch (_) {}
+      renderPhotos();
+    } else {
+      const value = String(id);
+      if (saved) savedVideoIds.add(value); else savedVideoIds.delete(value);
+      try { localStorage.setItem('nswerworld-video-favorites-v1', JSON.stringify([...savedVideoIds])); } catch (_) {}
+      renderVideos(document.getElementById('video-search').value);
+    }
+  },
+  getLocalPhotoFavorites: () => [...savedPhotoIds].map(String),
+  getLocalVideoFavorites: () => [...savedVideoIds].map(String)
+};
