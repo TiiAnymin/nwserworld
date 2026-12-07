@@ -73,3 +73,23 @@ python -m http.server 8000
 ## 可选：导入本地授权图片
 
 `PHOTO-ASSET-IMPORT.md` 说明了本地图片导入方式。导入脚本会把文件追加到现有 manifest，不会覆盖当前图库。
+
+
+## HOME / GAME 更新（0.6.0）
+
+### HOME
+- 首页背景已替换为用户提供的 NMIXX 演唱会现场合照，保留原有品牌标题、公告栏、导航和布局。
+- 背景使用项目内本地文件 `assets/home/nmixx-concert-home.webp`，不依赖第三方图床。
+
+### GAME
+- 新增 SUPERSTAR JYPNATION 官方游戏指引页。
+- 提供全球版 iOS App Store 与 Android Google Play 官方商店入口。
+- 介绍基础节奏玩法、卡牌收集、每周联赛与 NMIXX 相关内容。
+- 明确说明地区商店可用性因账户地区和设备而异；不提供非官方 APK、第三方加速器、Google 服务安装包或绕行地区限制的教程。
+- 页面所链接的全球版官方商店页面由 Dalcomsoft, Inc. 发布，并在艺人介绍中列有 NMIXX。来源及版本核对记录见 `GAME-SOURCES.md`。
+- 本站为非官方粉丝网站，与 JYP Entertainment / Dalcomsoft 无隶属关系。
+
+### 本次修改范围
+- 修改：`index.html`、`styles.css`、`package.json`、`README.md`
+- 新增：`assets/home/nmixx-concert-home.webp`、`GAME-SOURCES.md`
+- 未修改：`script.js`、PHOTO 清单与图片、VIDEO 清单与封面、API、EdgeOne/Vercel 函数、导航结构和 SHOPPING 占位页。
