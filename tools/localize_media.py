@@ -179,7 +179,21 @@ def main() -> int:
         return 2
 
     print("VIDEO: processing 49 entries")
-    covers: dict[str, str] = {}
+    # Preserve previously downloaded covers so a new run only needs to fill
+    # missing entries; it must not discard the 36 already-working local covers.
+    existing_covers: dict[str, str] = {}
+    if VIDEO_INDEX.exists():
+        try:
+            loaded_covers = json.loads(VIDEO_INDEX.read_text(encoding="utf-8-sig"))
+            if isinstance(loaded_covers, dict):
+                existing_covers = {
+                    str(k): str(v) for k, v in loaded_covers.items()
+                    if isinstance(k, str) and isinstance(v, str)
+                }
+        except (OSError, json.JSONDecodeError):
+            existing_covers = {}
+
+    covers: dict[str, str] = dict(existing_covers)
     video_ok = 0
     video_fail = 0
 
@@ -189,6 +203,24 @@ def main() -> int:
         key = youtube_id or bvid
         if not key:
             continue
+
+        existing_local = existing_covers.get(key)
+        if existing_local:
+            existing_file = ROOT / existing_local.lstrip("/")
+            try:
+                existing_bytes = existing_file.read_bytes()
+                if image_extension(existing_bytes[:32]):
+                    rows.append({
+                        "type": "VIDEO", "id": key,
+                        "title": str(video.get("title", "")),
+                        "status": "ALREADY_LOCAL", "local_path": existing_local,
+                        "source": "preserved existing local cover",
+                    })
+                    video_ok += 1
+                    print(f"VIDEO {key}: ALREADY_LOCAL")
+                    continue
+            except OSError:
+                pass
 
         candidates: list[tuple[str, str | None]] = []
         if youtube_id:
@@ -213,6 +245,17 @@ def main() -> int:
                     candidates.append((pic, "https://www.bilibili.com/"))
             except (urllib.error.URLError, TimeoutError, ValueError, OSError):
                 pass
+
+        # If Bilibili's public metadata endpoint is blocked or rate-limited,
+        # use the verified official YouTube counterpart for the thumbnail only.
+        # The Bilibili bvid remains the card's playback destination.
+        cover_youtube_id = str(video.get("coverYoutubeId") or "")
+        if not youtube_id and cover_youtube_id:
+            for quality in ("hqdefault", "maxresdefault", "sddefault"):
+                candidates.append((
+                    f"https://i.ytimg.com/vi/{cover_youtube_id}/{quality}.jpg",
+                    "https://www.youtube.com/",
+                ))
 
         local_path = save_candidates(candidates, VIDEO_DIR / safe_key(key))
         if local_path:
