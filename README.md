@@ -93,3 +93,8 @@ python -m http.server 8000
 - 修改：`index.html`、`styles.css`、`package.json`、`README.md`
 - 新增：`assets/home/nmixx-concert-home.webp`、`GAME-SOURCES.md`
 - 未修改：`script.js`、PHOTO 清单与图片、VIDEO 清单与封面、API、EdgeOne/Vercel 函数、导航结构和 SHOPPING 占位页。
+
+
+### GAME guide card backgrounds
+
+The four screenshots in `assets/game/` are used as the backgrounds for the four beginner guide cards, in order: song selection, rhythm gameplay, card collection, and league ranking.
