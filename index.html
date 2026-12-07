@@ -214,8 +214,8 @@
               </div>
               <form id="username-form" class="account-form security-form">
                 <h3>修改用户名</h3>
-                <p class="account-help-text">仅允许英文字母和下划线，5–24位；区分大小写，且首位必须为英文字母。</p>
-                <label class="account-field"><span>新用户名</span><input id="security-new-username" minlength="5" maxlength="24" pattern="[A-Za-z][A-Za-z_]{4,23}" required autocomplete="off" placeholder="NewUsername"></label>
+                <p class="account-help-text">用户名须为6–24位，以小写英文字母开头，只能包含小写英文字母和下划线。</p>
+                <label class="account-field"><span>新用户名</span><input id="security-new-username" minlength="6" maxlength="24" pattern="[a-z][a-z_]{5,23}" required autocomplete="off" placeholder="new_username"></label>
                 <div class="account-form-footer"><p class="account-form-message" id="username-message" aria-live="polite"></p><button class="account-primary-button" type="submit">更新用户名 <span>↗</span></button></div>
               </form>
               <form id="password-form" class="account-form security-form">
@@ -259,7 +259,7 @@
       </form>
       <form id="auth-register-form" class="auth-form" data-auth-panel="register" hidden>
         <label class="auth-field"><span>EMAIL ADDRESS</span><input id="register-email" type="email" required autocomplete="email" placeholder="用于接收验证码"></label>
-        <label class="auth-field"><span>USERNAME</span><input id="register-username" minlength="5" maxlength="24" pattern="[A-Za-z][A-Za-z_]{4,23}" required autocomplete="username" placeholder="5–24位英文字母或下划线"></label>
+        <label class="auth-field"><span>USERNAME</span><input id="register-username" minlength="6" maxlength="24" pattern="[a-z][a-z_]{5,23}" required autocomplete="username" placeholder="6–24位小写字母或下划线"></label>
         <label class="auth-field"><span>NICKNAME</span><input id="register-nickname" minlength="2" maxlength="16" required placeholder="设置你的昵称"></label>
         <div class="auth-form-two"><label class="auth-field"><span>PASSWORD</span><input id="register-password" type="password" required autocomplete="new-password" placeholder="至少8位"></label><label class="auth-field"><span>CONFIRM</span><input id="register-confirm" type="password" required autocomplete="new-password" placeholder="再次输入密码"></label></div>
         <button class="auth-code-button" id="register-send-code" type="button">发送邮箱验证码</button>
@@ -286,6 +286,6 @@
   <script src="https://static.cloudbase.net/cloudbase-js-sdk/3.11.2/cloudbase.full.js"></script>
   <script src="cloudbase-config.js?v=auth-20261207-1"></script>
   <script src="script.js?v=account-20261207-1"></script>
-  <script src="account.js?v=account-20261207-1"></script>
+  <script src="account.js?v=username-fix-1"></script>
 </body>
 </html>

@@ -70,7 +70,7 @@
   }
 
   function usernameIsValid(username) {
-    return /^[A-Za-z][A-Za-z_]{4,23}$/.test(username);
+    return /^[a-z][a-z_]{5,23}$/.test(username);
   }
 
   function nicknameIsValid(nickname) {
@@ -424,7 +424,7 @@
     if (!requireConfigured()) return;
     const username = $('#login-username').value.trim();
     const password = $('#login-password').value;
-    if (!usernameIsValid(username)) return setMessage('login-message', '请检查用户名格式（5–24位英文字母或下划线，首尾为字母）。', 'error');
+    if (!usernameIsValid(username)) return setMessage('login-message', '用户名须为6–24位，以小写英文字母开头，只能包含小写英文字母和下划线。', 'error');
     const button = $('#auth-login-form .auth-submit');
     button.disabled = true;
     button.classList.add('loading');
@@ -449,7 +449,7 @@
     const password = $('#register-password').value;
     const confirm = $('#register-confirm').value;
     if (!email) return setMessage('register-message', '请填写有效邮箱。', 'error');
-    if (!usernameIsValid(username)) return setMessage('register-message', '用户名须为5–24位英文字母或下划线，首位必须为英文字母。', 'error');
+    if (!usernameIsValid(username)) return setMessage('register-message', '用户名须为6–24位，以小写英文字母开头，只能包含小写英文字母和下划线。', 'error');
     if (!nicknameIsValid(nickname)) return setMessage('register-message', '昵称长度须为2–16个字符。', 'error');
     if (!passwordIsValid(password)) return setMessage('register-message', '密码须为8–32位，并包含四类字符中的至少三类。', 'error');
     if (password !== confirm) return setMessage('register-message', '两次输入的密码不一致。', 'error');
@@ -623,7 +623,7 @@
     setMessage('username-message', '');
     if (!currentUser || !auth) return;
     const username = $('#security-new-username').value.trim();
-    if (!usernameIsValid(username)) return setMessage('username-message', '用户名须为5–24位英文字母或下划线，首尾为字母。', 'error');
+    if (!usernameIsValid(username)) return setMessage('username-message', '用户名须为6–24位，以小写英文字母开头，只能包含小写英文字母和下划线。', 'error');
     if (username === currentUsername()) return setMessage('username-message', '新用户名与当前用户名相同。', 'error');
     const button = $('#username-form .account-primary-button');
     button.disabled = true;
